@@ -17,4 +17,4 @@ I am studying in the third year of my bachelor's degree in Computer Engineering 
 ## Extra
 You can see the extremely confidential footage of my birb over here.
 
-[![Watch the video](https://img.youtube.com/vi/2U0QgAZIMd0/hqdefault.jpg)](https://www.youtube.com/watch?v=2U0QgAZIMd0)]
+[![Watch the video](https://img.youtube.com/vi/2U0QgAZIMd0/hqdefault.jpg)](https://www.youtube.com/watch?v=2U0QgAZIMd0)
