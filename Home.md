@@ -11,7 +11,7 @@ _coming soon_
 ## Group Members
 * [Sena Mumcu]()
 * [Serdar Akol]()
-* [Karahan Sarıtaş]()
+* [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F)
 * [Furkan Keskin]()
 * [Serhat Hebun Şimşek]()
 * [Elif Bayraktar]()
