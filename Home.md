@@ -21,7 +21,7 @@ _coming soon_
 * [Sinem Koçoğlu]()
 
 ## Communication Plan
-Our plan and mediums to communicate with each other can be accessed from this page : [Our Communication Plan]()
+Our plan and mediums to communicate with each other can be accessed from this page : [Our Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 
 ## Meeting Notes
 You can access any of our meeting notes from the below links.
