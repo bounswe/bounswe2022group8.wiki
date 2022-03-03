@@ -23,12 +23,13 @@ _coming soon_
 ## Communication Plan
 Our plan and mediums to communicate with each other can be accessed from this page : [Our Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 
-## Meeting Notes
-You can access any of our meeting notes from the below links.
 
 ## Personal Efforts
 The work done by each team member for each week can be accessed from this page : [Weekly Personal Efforts]()
 
+
+## Meeting Notes
+You can access any of our meeting notes from the below links.
 ### CmpE 352
 * [Meeting Notes #0 (02.03.2022)]()
 *
