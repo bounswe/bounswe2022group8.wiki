@@ -9,3 +9,9 @@ Here you can find the list of our favourite Github repositories. For each reposi
 * I've used this repository to implement various algorithms in Java and watched videos on Youtube. That's also why I selected it as my favourite Github repository.
 
 _Karahan Sarıtaş_
+
+## [Java Algorithms Implementation - phishman3579](https://github.com/phishman3579/java-algorithms-implementation)
+* This repository belongs to Justin Wetherell, who is Lead Software Engineer at Nasdaq in US and has more than 15 years of experience.
+* I have discovered this repository while I was searching for implementation of Edmonds-Karp Algorithm. I like the implementation at this repository very much because it is simpler and more understandable than implementations in other good websites such as geekforgeeks. Besides, this repository has many other algorithm implementations in java and 4k stars.
+
+_Sinem Koçoğlu_
