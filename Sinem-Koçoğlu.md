@@ -1,5 +1,5 @@
 # About
-I am a third grade Computer Engineering Student in Boğaziçi University.
+I am a third grade Computer Engineering Student at Boğaziçi University.
 
 # Skills
 * Java
