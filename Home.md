@@ -18,7 +18,7 @@ _coming soon_
 * [Doğukan Türksoy]()
 * [Mustafa Cihan]()
 * [Metehan Dündar]()
-* [Sinem Koçoğlu]()
+* [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
 ## Communication Plan
 Our plan and mediums to communicate with each other can be accessed from this page : [Our Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
