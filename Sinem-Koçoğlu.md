@@ -7,6 +7,11 @@ I am a third grade Computer Engineering Student at Boğaziçi University.
 * Data Structures & Algorithms
 * Python
 
+# Interests
+* Travel
+* Spanish and Latin Culture
+* History
+
 # Contact Info
 Mail: sinemkocoglu560@gmail.com
 
