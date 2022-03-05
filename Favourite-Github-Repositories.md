@@ -19,6 +19,6 @@ _Sinem Koçoğlu_
 ## [DeepFaceLab - iperov](https://github.com/iperov/DeepFaceLab)
 *  This repository is the current dominant deepfake framework for face-swapping. It provides the necessary tools as well as an easy-to-use way to conduct high-quality face-swapping. You can find more explanations [here](https://arxiv.org/abs/2005.05535).
 * I have discovered this repository last year while I was searching for ways and tools to generate deepfake videos for my internship. I like this repository very much because it made my task way easier. It was really easy to implement. 
-* I think this repository's README.md page is really funny. There are several examples of face swapping of 'famous' politicians, it has a meme zone. Although there isn't a written explanation for the implementation, there are a lot of youtube videos for tutorials and examples that you can easily follow, which I prefer to written explanation. There is also a discord group for communication.
+* I think this repository's README.md page is really funny. There are several examples of face swapping of 'famous' politicians and it has a meme zone. Although there isn't a written explanation for the implementation, there are a lot of youtube videos for tutorials and examples that you can easily follow, which I prefer to written explanation. There is also a discord group for communication.
 
 _Sena Mumcu_   
