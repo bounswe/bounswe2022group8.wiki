@@ -50,7 +50,7 @@ _Serdar Akol_
 
 *Elif Bayraktar*
 
-##[Coding Interview University](https://github.com/jwasham/coding-interview-university#what-is-it)
+## [Coding Interview University](https://github.com/jwasham/coding-interview-university#what-is-it)
 * A complete study program to get a jot at FAANG companies. Anything related to software engineering and competitive programming can be found in this repository.
 * There are so many subjects you can choose from. There are readings about parallel programming, graphs, algorithms, competitive programming and also readings about math topics.
 * The repo is sponsored by OSS Capital and Gitpod. 
