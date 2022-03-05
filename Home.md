@@ -25,7 +25,7 @@ Our plan and mediums to communicate with each other can be accessed from this pa
 
 
 ## Personal Efforts
-The work done by each team member for each week can be accessed from this page : [Weekly Personal Efforts](https://github.com/bounswe/bounswe2022group8/wiki/Personal-Weekly-Efforts)
+The work done by each team member for each week can be accessed from this page : [Weekly Personal Efforts](https://github.com/bounswe/bounswe2022group8/wiki/Weekly-Personal-Efforts)
 
 
 ## Meeting Notes 🗒️ 
