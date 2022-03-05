@@ -2,17 +2,20 @@
 
 
 ## Group members
-* [Serdar Akol]()
-* [Sena Mumcu]()
-* [Karahan Sarıtaş]()
-* [Mustafa Cihan]()
+* [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
+* [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
+* [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F)
+* [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Cihan)
 * [Serhat Hebun Şimşek]()
-* [Elif Bayraktar]()
-* [Doğukan Türksoy]()
+* [Elif Bayraktar](https://github.com/bounswe/bounswe2022group8/wiki/Elif-Bayraktar)
+* [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Do%C4%9Fukan-T%C3%BCrksoy)
 * [Furkan Keskin]()
 * [Metehan Dündar]()
-* [Sinem Koçoğlu]()
+* [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
+## Research
+* [Favourite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
+* ...
 
 ## Timesheet
 * [Serdar Akol]()
