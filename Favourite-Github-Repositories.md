@@ -65,3 +65,13 @@ so we could say it is very beginner friendly.
 * It has 32.9k stars, 14.1k forks and with over 2.5k contributors it is getting new features and fixes frequently.
 
 _Serhat Hebun Şimşek_
+
+## [Stockfish Chess Engine](https://github.com/official-stockfish/Stockfish)
+* This was the repository that first got me interested in AI. I wanted to understand the basic principles of a chess engine and to see the implementation. Even though ideas behind the implementation are complicated, the code is written in a beautiful way and it is definitely beneficial to ponder.
+* Stockfish 14.1(latest release) is currently the strongest chess engine in the world.
+* It is merely the community effort that created the world's strongest chess engine. 
+* It includes a wiki page that explains techniques used in Stockfish with a lot of background information.
+* It has 5.9k stars and 2k forks. Thanks to the active community, the engine has been continuously developed over the last decade.
+* Lastly it is fascinating that the world's strongest chess engine is an open source project and freely available to everyone. With its assistance, every chess enthusiast can improve their game more efficiently.
+
+_Furkan Keskin_
