@@ -38,3 +38,14 @@ _Doğukan Türksoy_
 * I have met this library when I was doing my internship on a Machine learning project then started actively studying the github repository for the Cmpe481 course. I was studying their implementation of the machine learning algorithms. Its documentation is excellent and [the webpage](https://scikit-learn.org/stable/) is also quite useful and helped me a lot on my course projects. I think this project is certainly user-friendly and a good starting point for learning machine-learning algorithms.
 
 _Serdar Akol_
+
+## [free-programming-books - EbookFoundation](https://github.com/EbookFoundation/free-programming-books)
+
+- Although this might not be the most original of GitHub repositories it is one of the most useful nonetheless.
+- This repository includes a plethora of free online resources including books, courses and interactive tutorials, for various programming languages.
+- The README page has a link to a very concise how-to page and has a very intuitive design for categorizing the resources, which is great for guiding the admittedly less experienced people in the right direction.
+- It also has a very detailed contribution guide for users with different levels of experience.
+- Even though understanding a certain level of English is considered necessary for programming, this repository caters to people from many different countries who might not be as comfortable as they wish in a foreign language, as it contains links to resources in many different languages.
+- Lastly it has a large and growing community with 221000+ stars, 6900+ commits, 1900+ contributors and 47100+ forks; hence the library of resources is frequently updated.  
+
+*Elif Bayraktar*
