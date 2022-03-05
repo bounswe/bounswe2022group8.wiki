@@ -24,7 +24,7 @@
 * [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa)
 * [Serhat Hebun Şimşek](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serhat)
 * [Elif Bayraktar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Elif)
-* [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Dogukan)
+* [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Doğukan)
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Furkan)
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Metehan)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem)
