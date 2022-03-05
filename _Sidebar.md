@@ -31,5 +31,5 @@
 
 
 ## Meeting Notes
-* Week1 (01.03.2022)
+* [Week1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes)
 * ...
