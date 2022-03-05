@@ -9,7 +9,7 @@
 * [Serhat Hebun Şimşek]()
 * [Elif Bayraktar](https://github.com/bounswe/bounswe2022group8/wiki/Elif-Bayraktar)
 * [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Do%C4%9Fukan-T%C3%BCrksoy)
-* [Furkan Keskin]()
+* [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Furkan-Keskin)
 * [Metehan Dündar]()
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
