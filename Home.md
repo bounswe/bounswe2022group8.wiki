@@ -17,7 +17,7 @@ _coming soon_
 * [Elif Bayraktar]()
 * [Doğukan Türksoy]()
 * [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Cihan)
-* [Metehan Dündar]()
+* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
 ## Communication Plan
