@@ -22,3 +22,11 @@ _Sinem Koçoğlu_
 * I think this repository's README.md page is really funny. There are several examples of face swapping of 'famous' politicians and it has a meme zone. Although there isn't a written explanation for the implementation, there are a lot of youtube videos for tutorials and examples that you can easily follow, which I prefer to written explanation. There is also a discord group for communication.
 
 _Sena Mumcu_   
+
+## [openzeppelin-contracts - OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-contracts)
+* This repository has been created for Ethereum smart contracts and it has ERC20 and ERC721 implementations. 
+* Almost all code in the repo written in JavaScript and Solidity, a language established to write smart contracts.
+* The repository has over 300 contributors , over 8k forks and over 16k stars. Also they have a good README.md file explaining its usage.
+* When I'm taking our university's Cmpe483: Blockchain Programming course in 2021 Fall, our NFT project was based on Open Zeppelin's ERC721 implementation.
+
+_Doğukan Türksoy_
