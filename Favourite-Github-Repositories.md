@@ -57,3 +57,11 @@ _Serdar Akol_
 * Lastly repo has 212k stars and 57k forks. 
 
 _Mustafa Cihan_
+
+## [pandas - pandas-dev](https://github.com/pandas-dev/pandas)
+* When I first came across Pandas was I trying to display my projects data in a structured and pretty way for my Analysis of Alghorithms class and I've been using it from time to time with ease when I am dealing with a data project.
+* Its README page is documented in a organized and systematic fashion which is easy to understand with certain links to pandas [website](https://pandas.pydata.org/). When I first met with Pandas, I wasn't familiar with Github but even without knowing the core principles of github I could use their README page and implement it in my project without having any hard times
+so we could say it is very beginner friendly. 
+* It has 32.9k stars, 14.1k forks and with over 2.5k contributors it is getting new features and fixes frequently.
+
+_Serhat Hebun Şimşek_
