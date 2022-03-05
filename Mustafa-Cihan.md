@@ -14,7 +14,7 @@ Hi! I am Mustafa Cihan. I am a junior Computer Engineering student at Bogazici U
 * Unity
 
 ## Contact
-* [Email](mailto:mustafacihan889@gmail.com)
+* Email: mustafacihan889@gmail.com
 * [Github](https://github.com/mustafa-cihan)
 * [Linkedin](https://www.linkedin.com/in/mustafa-cihan/)
 
