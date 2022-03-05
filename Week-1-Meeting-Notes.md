@@ -16,7 +16,7 @@
 - [ ] Mustafa Cihan
 - [ ] Metehan Dundar
 - [x] Furkan Keskin
-- [ ] Sinem Kocoglu
+- [x] Sinem Kocoglu
 - [x] Serhat Hebun Simsek
 - [ ] Dogukan Turksoy
 
