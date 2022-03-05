@@ -49,3 +49,11 @@ _Serdar Akol_
 - Lastly it has a large and growing community with 221000+ stars, 6900+ commits, 1900+ contributors and 47100+ forks; hence the library of resources is frequently updated.  
 
 *Elif Bayraktar*
+
+##[Coding Interview University](https://github.com/jwasham/coding-interview-university#what-is-it)
+* A complete study program to get a jot at FAANG companies. Anything related to software engineering and competitive programming can be found in this repository.
+* There are so many subjects you can choose from. There are readings about parallel programming, graphs, algorithms, competitive programming and also readings about math topics.
+* The repo is sponsored by OSS Capital and Gitpod. 
+* Lastly repo has 212k stars and 57k forks. 
+
+_Mustafa Cihan_
