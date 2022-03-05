@@ -1,12 +1,9 @@
 # Details
-
-📅 **Date:** 01 March 2022
-
-📍 **Location:** Discord
-
-✏️ **Note Taker:** Karahan Saritas
-
-⌚ **Duration:** 1 hour
+ 
+📅 **Date:** 01 March 2022  <br>
+📍 **Location:** Discord  <br>
+✏️ **Note Taker:** Karahan Saritas  <br>
+⌚ **Duration:** 1 hour <br>
 
 🙋 **Attendees:**
 - [x] Sena Mumcu
