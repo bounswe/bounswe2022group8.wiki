@@ -18,16 +18,16 @@
 * ...
 
 ## Timesheet
-* [Serdar Akol]()
-* [Sena Mumcu]()
-* [Karahan Sarıtaş]()
-* [Mustafa Cihan]()
-* [Serhat Hebun Şimşek]()
-* [Elif Bayraktar]()
-* [Doğukan Türksoy]()
-* [Furkan Keskin]()
-* [Metehan Dündar]()
-* [Sinem Koçoğlu]()
+* [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serdar)
+* [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sena)
+* [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Karahan)
+* [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa)
+* [Serhat Hebun Şimşek](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serhat)
+* [Elif Bayraktar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Elif)
+* [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Dogukan)
+* [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Furkan)
+* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Metehan)
+* [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem)
 
 
 ## Meeting Notes
