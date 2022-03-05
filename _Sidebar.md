@@ -10,7 +10,7 @@
 * [Elif Bayraktar](https://github.com/bounswe/bounswe2022group8/wiki/Elif-Bayraktar)
 * [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Do%C4%9Fukan-T%C3%BCrksoy)
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Furkan-Keskin)
-* [Metehan Dündar]()
+* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dundar)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
 ## Research
