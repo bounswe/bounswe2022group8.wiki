@@ -30,3 +30,11 @@ _Sena Mumcu_
 * When I'm taking our university's Cmpe483: Blockchain Programming course in 2021 Fall, our NFT project was based on Open Zeppelin's ERC721 implementation.
 
 _Doğukan Türksoy_
+
+## [Scikit-Learn / sklearn](https://github.com/scikit-learn/scikit-learn)
+* This is the repository of the open-source machine learning library Scikit-learn, which is built on Scipy.
+* This python programming library project started as a Google Summer of Code project in June 2007 and written mostly in Python, Cython and C++.
+* It has over 2000 contributors, close to 50k stars and 22.7k forks. It has still 1.7k open issues but for a project like this huge, it is quite understandable.
+* I have met this library when I was doing my internship on a Machine learning project then started actively studying the github repository for the Cmpe481 course. I was studying their implementation of the machine learning algorithms. Its documentation is excellent and [the webpage](https://scikit-learn.org/stable/) is also quite useful and helped me a lot on my course projects. I think this project is certainly user-friendly and a good starting point for learning machine-learning algorithms.
+
+_Serdar Akol_
