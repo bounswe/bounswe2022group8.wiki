@@ -16,7 +16,7 @@ _coming soon_
 * [Serhat Hebun Şimşek]()
 * [Elif Bayraktar]()
 * [Doğukan Türksoy]()
-* [Mustafa Cihan]()
+* [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Cihan)
 * [Metehan Dündar]()
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
