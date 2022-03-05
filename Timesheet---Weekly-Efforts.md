@@ -34,25 +34,25 @@
 |  :----: |  :----:        |  :----:   |  :----: |
 
 
-# Elif B
+# Elif Bayraktar
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  :----: |  :----:        |  :----:   |  :----: |
 
 
-# Hebun
+# Serhat Hebun Şimşek
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  :----: |  :----:        |  :----:   |  :----: |
 
 
-# Karahan
+# Karahan Sarıtaş
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  :----: |  :----:        |  :----:   |  :----: |
 
 
-# Serdar Akol
+# Doğukan Türksoy
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  :----: |  :----:        |  :----:   |  :----: |
