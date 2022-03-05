@@ -1,5 +1,5 @@
 ## [Home](https://github.com/bounswe/bounswe2022group8/wiki)
-
+* [Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 
 ## Group members
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
