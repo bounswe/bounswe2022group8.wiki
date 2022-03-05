@@ -41,7 +41,7 @@ You can access any of our meeting notes from the below links.
 
 ## Research
 You can find our research findings about various topics throughout the semester.
-* [Favorite Github Repositories]()
+* [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
 *
 *
 *
