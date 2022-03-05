@@ -1,4 +1,4 @@
-This page is created to help us become familiar some of the Markdown tricks which may become very handy for our wiki page. Click on the <b>edit</b> button to see syntax of each property. Syntax of the properties will be explicitly written and new properties will be added later on.
+This page is created to help us become familiar with some of the Markdown tricks which may become very useful for our wiki page. Click on the <b>edit</b> button to see syntax of each property. Syntax of the properties will be explicitly written and new properties will be added later on.
 
 ---
 ### Table <br>
