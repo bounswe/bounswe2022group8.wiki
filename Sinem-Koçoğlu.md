@@ -3,8 +3,6 @@ I am a third grade Computer Engineering Student at Boğaziçi University.
 
 # Skills
 * Java
-* OOP
-* Data Structures & Algorithms
 * Python
 
 # Interests
