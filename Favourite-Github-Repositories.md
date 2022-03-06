@@ -75,3 +75,11 @@ _Serhat Hebun Şimşek_
 * Lastly it is fascinating that the world's strongest chess engine is an open source project and freely available to everyone. With its assistance, every chess enthusiast can improve their game more efficiently.
 
 _Furkan Keskin_
+
+## [Cloud Gaming](https://github.com/giongto35/cloud-game)
+* This repository gave my group a lot of useful ideas when we tried to make our own cloud gaming server.
+* It was a term project for the course of CMPE48A.
+* Thanks to the cloud, you only need to have stable internet to play the game, no matter how bad your hardware is.
+* It was really fun to do, cause we couldn't wait to play Minecraft on our own server.
+
+_Metehan Dündar_
