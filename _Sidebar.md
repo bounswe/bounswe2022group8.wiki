@@ -15,6 +15,7 @@
 
 ## Research
 * [Favourite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
+* [Git Guide](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)
 * ...
 
 ## Timesheet
