@@ -8,4 +8,4 @@
 |  1 | 30 minutes        |  Wiki |  Selected a Github repository as favourite and added it to wiki|
 | 1 | 30 minutes | Communication |Created Discord Channel for communication|
 |  1 | 2 hours       |  Learning | Watched educational Git video suggested by our lecturer |
-|  1 | 2   hours    |  Project Planning |  Attended weekly meetings |
+|  1 | 1 hour 30 minutes  |  Project Planning |  Attended weekly meetings |
