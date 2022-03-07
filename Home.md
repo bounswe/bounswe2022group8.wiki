@@ -15,7 +15,7 @@ _coming soon_
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Furkan-Keskin)
 * [Serhat Hebun Şimşek](https://github.com/bounswe/bounswe2022group8/wiki/Serhat-Hebun-%C5%9Eim%C5%9Fek)
 * [Elif Bayraktar]()
-* [Doğukan Türksoy]()
+* [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Do%C4%9Fukan-T%C3%BCrksoy)
 * [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Cihan)
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
