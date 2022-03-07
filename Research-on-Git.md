@@ -6,14 +6,34 @@ Git is the most popular version control system in the world. A version control s
 _to be continued_
 
 # Useful Git Commands
-* ..
-* ..
+
+## Setup
+First, set up your environment to use Git.<br>
+* ```git config --global user.name "name"”```: Configure your Git user name. <br>
+* ```git config --global user.email "email address"```: Configure your Git email address you will be using.<br>
+* ```git config --global color.ui auto```: Set automatic command line coloring for Git for easy reviewing.<br>
+
+## Init
+Initialize your working directory.<br>
+* ```git init```: Initialize an existing directory as a Git repository.
+* ```git clone [url]```: Retrieve an entire repository from a hosted location via URL.
+
+## Commit and Push
+These are the most commonly used Git commands while working on a repository.<br>
+* ```git status```: Show modified files in the directory for your next commit.
+* ```git add [file]```: Add a file to commit.
+* ```git commit -m “[describe what you did briefly]”```: Commit the modified files, in other words commit the staged content as a new commit snapshot.
+* ```git push```: Push the committed files to the repository.
+* ```git pull```: Fetch the updated content in the remote repository to your local environment.
+
+
 
 # Useful Video Tutorials on Git and Github
-* .. 
-* ..
+* 
+*
 
 # Miscellaneous
 * [An interactive playground to learn git branching](https://learngitbranching.js.org/)
+* [Github Docs on Git](https://docs.github.com/en/get-started/using-git/about-git)
 # References 🧾 
 ..
