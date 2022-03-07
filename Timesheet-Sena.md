@@ -8,3 +8,4 @@
 |  1 | 1 hour      |  Wiki  |  Did research in Github repositories, then added my favorite to our wiki page.|
 |  1 | 2 hours      | Learning  |  Watched tutorial to learn how to use Github as suggested. |
 |  1 | 15 minutes   |  Documentation  |  Documented my weekly effort to my personal timesheet|
+|  1 | 1 hour 10 minutes   |  Documentation  | Created a Wiki page for group members' research on Git and added some explanation about git and GitHub |
