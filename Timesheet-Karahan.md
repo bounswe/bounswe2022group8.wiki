@@ -7,5 +7,6 @@
 | 1 | 30 minutes | Wiki | Created a Markdown guide for common tricks | 
 |  1 | 30 minutes        |  Wiki |  Selected a Github repository as favourite and added it to wiki|
 | 1 | 30 minutes | Communication |Created Discord Channel for communication|
-|  1 | 2 hours       |  Learning | Watched educational Git video suggested by our lecturer |
+| 1 | 30 minutes | Wiki & Learning | Construction of Git Research page |
+|  1 | 2 hours       |  Learning | Made research on Git and watched the video suggested by the lecturer |
 |  1 | 1 hour 30 minutes  |  Project Planning |  Attended weekly meetings |
