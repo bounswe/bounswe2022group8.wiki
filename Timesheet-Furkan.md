@@ -5,4 +5,5 @@
 |  1 |  1 hour   | Wiki   |  Created my personal wiki page |
 |  1 |  1.5 hours   | Research   |  Researched for interesting github repos  |
 |  1 |  30 minutes   | Wiki   |  Chose my favourite github repo and added it to wiki page |
+|  1 |  1 hour   | Wiki   | Customized labels |
 |  1 |  1 hour   | Project Planning   |  Attended a weekly meeting |
