@@ -9,8 +9,8 @@ _to be continued_
 
 ## Setup
 First, set up your environment to use Git.<br>
-* ```git config --global user.name "name"”```: Configure your Git user name. <br>
-* ```git config --global user.email "email address"```: Configure your Git email address you will be using.<br>
+* ```git config --global user.name "[name]"”```: Configure your Git user name. <br>
+* ```git config --global user.email "[email]"```: Configure your Git email address you will be using.<br>
 * ```git config --global color.ui auto```: Set automatic command line coloring for Git for easy reviewing.<br>
 
 ## Init
@@ -20,20 +20,29 @@ Initialize your working directory.<br>
 
 ## Commit and Push
 These are the most commonly used Git commands while working on a repository.<br>
-* ```git status```: Show modified files in the directory for your next commit.
+* ```git status```: Shows the status of changes as untracked, modified, or staged.
 * ```git add [file]```: Add a file to commit.
 * ```git commit -m “[describe what you did briefly]”```: Commit the modified files, in other words commit the staged content as a new commit snapshot.
 * ```git push```: Push the committed files to the repository.
 * ```git pull```: Fetch the updated content in the remote repository to your local environment.
 
+## Branch & Merge
+* ```git branch```: List your branches. Currently active branch will be marked with a ```*```.
+* ```git branch [branch]```: Create a new branch with the given branch name.
+* ```git checkout [branch]```: Change your currently active branch to the branch with the given name.
+* ```git merge [branch]```: Merge the history of the specified branch the into currently active one.
+* ```git log```: Shows the commit history of the current branch.
 
 
 # Useful Video Tutorials on Git and Github
-* 
-*
+* [Git For Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=58s)
+* [Git - Command Line Basics](https://www.youtube.com/watch?v=HVsySz-h9r4)
 
 # Miscellaneous
 * [An interactive playground to learn git branching](https://learngitbranching.js.org/)
-* [Github Docs on Git](https://docs.github.com/en/get-started/using-git/about-git)
+* [Git Documentation](https://git-scm.com/docs)
+
 # References 🧾 
-..
+* [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+* [Github Docs](https://docs.github.com/en/get-started/using-git/about-git)
+* [Git - 50 Git Commands You Should Know](https://www.freecodecamp.org/news/git-cheat-sheet/)
