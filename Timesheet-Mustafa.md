@@ -7,4 +7,4 @@
 |  1 |  30 mins        |  Wiki   |  Created personal wiki page. |
 |  1 |  1 hour        |  Wiki   |  Discovered the repos in the GitHub. Selected one as a favorite. |
 |  1 |  15 mins        |  Wiki   |  Created the entry for favorite GitHub repo. |
-|  1 |  45 mins        |  Documentation   |  Filled the timesheet table and wrote the weekly report. |
+|  1 |  1.5 mins        |  Documentation   |  Filled the timesheet table and wrote the weekly report. |
