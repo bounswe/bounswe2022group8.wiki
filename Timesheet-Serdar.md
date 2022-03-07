@@ -7,3 +7,4 @@
 |  1 | 1        |  Research|  studying the github pages and writing about my favourite github repository|
 |  1 | 1.5        |  Git| watching the Git for ages 4 and up video |
 |  1 | 2        |  Project Planning |  weekly meetings |
+|  1 | 1.5        |  Research |  benchmarking Trello vs Monday, creating accounts and studying the tools of the services |
