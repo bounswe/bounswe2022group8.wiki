@@ -35,10 +35,10 @@
 | Task No | Task           | Assignee  | Deadline|
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Creating a communication plan page and documenting our communication plan| Karahan Saritas| 05.03.2020 @19.00|
-|2        | Customizing issues, creating new labels for issues| Sena Mumcu| 04.03.2020 @19.00|
+|2        | Customizing issues, creating new labels for issues| Sena Mumcu - Furkan Keskin| 04.03.2020 @19.00|
 |3        | Creating and customizing personal wiki pages| Everybody | 05.03.2020 @19.00|
 |4        | Researching different repositories and adding your favorite to wiki page| Everybody| 07.03.2020 @23.59|
-|5        | Adding meeting notes to wiki| Sena Mumcu| 05.03.2020 @19.00|
+|5        | Adding meeting notes to wiki| Sena Mumcu | 05.03.2020 @19.00|
 |6        | Tracking personal effort and documenting it on Personal Effort wiki page| Everybody| 07.03.2020 @23.59|
 |7        | Creating a Trello page| Serdar Akol| 05.03.2020 @19.00|
 |8        | Creating a personal effort sheet| Serdar Akol| 05.03.2020 @19.00|
