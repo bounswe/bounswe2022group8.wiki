@@ -1,4 +1,4 @@
-## [Home](https://github.com/bounswe/bounswe2022group8/wiki)
+## [Home](https://github.com/bounswe/bounswe2022group8/wiki) 🏠 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 * [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)
 ## Group members
@@ -13,7 +13,7 @@
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
-## Research
+## Research 🔍 
 * [Favourite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
 * [Research on Git](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)
 * ...
