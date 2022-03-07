@@ -41,6 +41,7 @@ These are the most commonly used Git commands while working on a repository.<br>
 * [Git For Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=58s)
 * [Git - Command Line Basics](https://www.youtube.com/watch?v=HVsySz-h9r4)
 * [Git vs. Github: What's the difference?](https://www.youtube.com/watch?v=wpISo9TNjfU)
+* [Github Tutorial For Beginners](https://www.youtube.com/watch?v=0fKg7e37bQE) -Very good introduction to git&github. -Explains the motivation behind git. -Gives easy to understand practical examples.
 
 # Miscellaneous 👾 
 * [An interactive playground to learn git branching](https://learngitbranching.js.org/)
@@ -50,3 +51,4 @@ These are the most commonly used Git commands while working on a repository.<br>
 * [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 * [Github Docs](https://docs.github.com/en/get-started/using-git/about-git)
 * [Git - 50 Git Commands You Should Know](https://www.freecodecamp.org/news/git-cheat-sheet/)
+* [An Intro to Git and GitHub for Beginners (Tutorial)](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners) -Concise yet intuitive explanations. -Step by step instructions with visuals of the code. -Could be a great starting point to follow along, when trying one's hand at git. -Also offers additional advice and links at the end for common difficulties and further improvement.
