@@ -12,7 +12,9 @@ _Karahan Sarıtaş_
 
 ## [Java Algorithms Implementation - phishman3579](https://github.com/phishman3579/java-algorithms-implementation)
 * This repository belongs to Justin Wetherell, who is a Lead Software Engineer at Nasdaq in the US and has more than 15 years of experience.
-* I have discovered this repository while I was searching for the implementation of the Edmonds-Karp Algorithm. I like the implementation at this repository very much because it is simpler and more understandable than implementations in other good websites such as geekforgeeks. Besides, this repository has many other algorithm implementations in java and 4k stars.
+* I have discovered this repository while I was searching for the implementation of the Edmonds-Karp Algorithm. I like the implementation at this repository very much because it is simpler and more understandable than implementations in other good websites such as geekforgeeks. 
+* This repository has many other algorithm implementations about graphs and 9 different sorting methods in java, which makes it very useful for those learning data structures & algorithms.
+* It has 4k stars and 1.7k forks.
 
 _Sinem Koçoğlu_
 
