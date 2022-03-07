@@ -7,3 +7,4 @@
 | 1    | 20            | Wiki                  | Adding my personal favorite Github [Repo](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
 | 1    | 15            | Wiki                  | Editing Week 1 Timesheet
 | 1    | 20           | Meeting                | Attended Week 1 Meeting [#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232)
+| 1    | 30            | Research              | Research about how to use Git Bash 
