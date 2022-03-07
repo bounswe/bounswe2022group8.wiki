@@ -1,5 +1,6 @@
 # Mustafa Cihan
 | Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
 |  1 |  30 mins        |  Project Planning   |  Attended a weekly meeting.  |
 |  1 |  15 mins        |  Research   |  Did a little research about issues and assigning issues. |
 |  1 |  1.5 hours       |  Wiki/Research   |  Researched the importance of Wiki page and markdown. |
