@@ -8,7 +8,10 @@ We are Computer Engineering students in Boğaziçi University who are taking CMP
 ## Project Description
 _coming soon_
 
+
 ## Group Members
+![Screenshot 2022-03-09 200748](https://user-images.githubusercontent.com/71488784/157839805-ce97b7ee-57a4-47dd-8f38-d0176a2354ff.jpg)
+
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F)
