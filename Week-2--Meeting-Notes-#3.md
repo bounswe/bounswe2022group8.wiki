@@ -37,11 +37,11 @@
 # Action Items
 | Task No | Task           | Assignee  | Deadline|
 |  :----: |  :----:        |  :----:   |  :----: |
-|1        | Adding group photo to wiki| Sena Mumcu | 14.03.2020 @23.59|
+|1        | Adding group photo to wiki| Sena Mumcu | 13.03.2020 @18.00|
 |2        | Adding meeting notes to wiki| Sinem Kocoglu | 14.03.2020 @23.59|
 |3        | Changing the timesheet layout| Dogukan Turksoy | 14.03.2020 @23.59|
 |4        | Creating research page for similar art community platforms | Sena Mumcu | 13.03.2022 @17.00|
 |5        | Investigating similar art community platforms for our research page | Everybody | 13.03.2022 @17.00|
-|6        | Researching (functional) system requirements | Serhat Hebun Simsek, Dogukan Turksoy, Sinem Kocoglu | 13.03.2022 @17.00|
-|7        | Researching (functional) user requirements | Karahan Saritas, Serdar Akol, Metehan Dundar | 13.03.2022 @17.00|
-|8        | Researching non-functional requirements | Furkan Keskin, Sena Mumcu, Mustafa Cihan, Elif Bayraktar | 13.03.2022 @17.00|
+|6        | Researching (functional) system requirements | Serhat Hebun Simsek, Dogukan Turksoy, Sinem Kocoglu | 13.03.2022 @18.00|
+|7        | Researching (functional) user requirements | Karahan Saritas, Serdar Akol, Metehan Dundar | 13.03.2022 @18.00|
+|8        | Researching non-functional requirements | Furkan Keskin, Sena Mumcu, Mustafa Cihan, Elif Bayraktar | 13.03.2022 @18.00|
