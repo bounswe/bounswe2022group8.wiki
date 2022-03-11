@@ -5,7 +5,7 @@ Welcome to the wiki page of Boğaziçi University SWE 2022 Group 8. This reposit
 ## Who We Are 🎒
 We are Computer Engineering students in Boğaziçi University who are taking CMPE 352 course in Spring 2022 semester and are planning to take its follow-up course CMPE 451 in Fall 2022.
 
-## Project Description
+## Project Description 💻
 _coming soon_
 
 
