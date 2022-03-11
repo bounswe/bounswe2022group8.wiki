@@ -42,8 +42,8 @@ You can access any of our meeting notes from the below links.
 *
 *
 
-## Research
-You can find our research findings about various topics throughout the semester.
+## Research 🔍
+You can find our research findings on various topics throughout the semester.
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
 * [Research on Git](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)
 * [Research on Art Community Platforms 🎨](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms)
