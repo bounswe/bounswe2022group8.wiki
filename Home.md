@@ -2,14 +2,14 @@
 
 Welcome to the wiki page of Boğaziçi University SWE 2022 Group 8. This repository is expected to be composed of our group work in [Cmpe 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [Cmpe 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451).
 
-## Who We Are
+## Who We Are 🎒
 We are Computer Engineering students in Boğaziçi University who are taking CMPE 352 course in Spring 2022 semester and are planning to take its follow-up course CMPE 451 in Fall 2022.
 
 ## Project Description
 _coming soon_
 
 
-## Group Members
+## Group Members 👨‍💻
 ![Screenshot 2022-03-09 200748](https://user-images.githubusercontent.com/71488784/157839805-ce97b7ee-57a4-47dd-8f38-d0176a2354ff.jpg)
 
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
@@ -23,11 +23,11 @@ _coming soon_
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
-## Communication Plan
+## Communication Plan 💬
 Our plan and mediums to communicate with each other can be accessed from this page : [Our Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 
 
-## Personal Efforts
+## Personal Efforts 📝
 The work done by each team member for each week can be accessed from this page : [Weekly Personal Efforts](https://github.com/bounswe/bounswe2022group8/wiki/Weekly-Personal-Efforts)
 
 
