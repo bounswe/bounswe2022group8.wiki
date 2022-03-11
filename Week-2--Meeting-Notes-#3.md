@@ -39,7 +39,7 @@
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Adding group photo to wiki| Sena Mumcu | 14.03.2020 @23.59|
 |2        | Adding meeting notes to wiki| Sinem Kocoglu | 14.03.2020 @23.59|
-|3        | Changing the timesheet layout| Dogukan Turksoy | 14.03.2020 @23.00|
+|3        | Changing the timesheet layout| Dogukan Turksoy | 14.03.2020 @23.59|
 |4        | Creating research page for similar art community platforms | Sena Mumcu | 13.03.2022 @17.00|
 |5        | Investigating similar art community platforms for our research page | Everybody | 13.03.2022 @17.00|
 |6        | Researching (functional) system requirements | Serhat Hebun Simsek, Dogukan Turksoy, Sinem Kocoglu | 13.03.2022 @17.00|
