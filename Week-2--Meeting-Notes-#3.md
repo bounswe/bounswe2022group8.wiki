@@ -25,7 +25,7 @@
 5. Assign tasks for requirements
 
 # Discussion
-1. We discussed how we use issues more efficiently went through labels.
+1. We discussed how we can use issues more efficiently and went through issue labels.
 2. Decided to split the timesheet into weeks.
 3. The project description was reviewed in detail and each step was brainstormed.
 4. For requirements, examples from previous years were examined.
