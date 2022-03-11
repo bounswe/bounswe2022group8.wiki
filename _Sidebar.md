@@ -1,7 +1,7 @@
 ## [Home](https://github.com/bounswe/bounswe2022group8/wiki) 🏠 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 * [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)
-## Group members
+## Group members 
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
 * [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F)
@@ -18,7 +18,7 @@
 * [Research on Git](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)
 * [Research on Art Community Platforms 🎨](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms)
 
-## Timesheet
+## Timesheet 📝
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serdar)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sena)
 * [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Karahan)
@@ -31,7 +31,7 @@
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem)
 
 
-## Meeting Notes
+## Meeting Notes 🗒️
 * [Week1 -  Meeting #1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
 * [Week1 - Meeting #2 (05.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232)
 * ...
