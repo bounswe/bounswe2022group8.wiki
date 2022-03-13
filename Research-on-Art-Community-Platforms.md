@@ -73,7 +73,7 @@ _Serhat Hebun Şimşek_
 
 _Doğukan Türksoy_
 
-## [Culture Inside](http://www.cultureinside.com/) + [UGallery](https://www.ugallery.com/)
+## [Pixiv](http://www.pixiv.net/)
 
 ### About
 * will be filled
