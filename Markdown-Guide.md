@@ -1,6 +1,29 @@
 This page is created to help us become familiar with some of the Markdown tricks which may become very useful for our wiki page. Click on the <b>edit</b> button to see syntax of each feature. This page is still under progress. Syntax of the feature will be explicitly written and new feature will be added later on.
 
 ---
+### Listing <br>
+<details>
+    <summary> 1.1. User Requirements</summary>
+    
+* 1.1.1. Registration and Login
+    * 1.1.1.1. Users shall be able to sign up the application using their first name, last name, e-mail, username and password. E-mail and username shall be unique for each account. 
+    * 1.1.1.2. Users should be able to sign up with their Google accounts. 
+* 1.1.2. Guests
+    * 1.1.2.1. Guests shall be able to examine the art items in the website, read the comments and discussion in the forum without having to create an account.
+
+    </details>
+Syntax:
+```
+<details>
+    <summary> 1.1. User Requirements</summary>
+* 1.1.1. 
+    * 1.1.1.1. 
+    * 1.1.1.2. 
+* 1.1.2. 
+    * 1.1.2.1. 
+    </details>
+```
+
 ### Table <br>
 
 | Week          | Assignment    |
