@@ -49,3 +49,17 @@ They can also meet art critics, art lovers and other people working in the art m
 * Work in progress
 
 _Serhat Hebun Şimşek_
+
+## [Eames Fine Art](https://www.eamesfineart.com/)
+
+### About
+* eamesfineart.com is the website of Eames Fine Art Gallery and Eames Fine Art Print Room located in London, England.
+* They are accepting modern and contemporary works from all over the world.
+### Features
+* 
+*
+* 
+### Note
+* In contrast to the website we examined during our meeting, it provides different registration systems for artists, galleries, collectors and art enthusiasts. Because of that an art enthusiast cannot contribute to the artworks present in the system. I believe this is a good example to show the difference between such concepts. Arthibition is somewhat a more boutique place for artists to show their artworks.
+
+_Doğukan Türksoy_
