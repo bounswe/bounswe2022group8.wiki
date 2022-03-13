@@ -103,3 +103,44 @@ _Metehan Dündar_
 * If third parties are interested in licensing exclusive rights, EyeEm will ask the artist separately for his/hers consent and will therefore contact the artist.
 
 _Sena Mumcu_
+
+## [Instagram](https://www.instagram.com/) 
+
+### About
+* Although no introduction is needed; Instagram is a free photo and video sharing app available on iPhone and Android.
+### Features & Notes
+* It has a very good example of user-artist identification, similar to our app. Anyone can view or share their art and get verified if they reach a certain level of recognition.
+* It also has similar comment features to discuss specific art items.
+* Although I am unclear about the annotation feature, the save option is a good example of bookmarking, for work one may want to go back to in the future. 
+* The advanced recommendation and geotagging features are also very similar.
+
+_Elif Bayraktar_
+
+## [Etsy](https://www.etsy.com/) 
+
+### About
+* Etsy is a global online marketplace, where people come together to make, sell, buy, and collect unique items. We’re also a community pushing for positive change for small businesses, people, and the planet.
+* There’s no Etsy warehouse – just millions of people selling the things they love. We make the whole process easy, helping you connect directly with makers to find something extraordinary.
+### Features & Notes
+* Although ETSY is not necessarily an art platform, it has some features similar to what we want to implement.
+* This is a global online marketplace for unique items. Even though you can find all kinds of different things here, it is mostly geared towards small businesses where independent people sell handcrafted items. So even though not all of it can be called art there is usually a creative effort involved.
+* The feature that is similar to our project is the selling one. Here artists (e.g. painters) can sell their artwork independent of any gallery. Anyone can sell (or buy) both the original or the ready-to-print copies of their artwork.
+
+_Elif Bayraktar_
+
+## [MasterWorks](https://www.masterworks.io/about/how-it-works) 
+
+### About
+* Masterworks is the first platform for buying and selling shares representing an investment in iconic artworks. Build a diversified portfolio of iconic works of art curated by our industry-leading research team.
+* Our research team uses our proprietary data to determine which artist markets have the most momentum.
+* Our acquisitions team locates what we believe is a good piece, at a fair price, and we purchase the work.
+* We file an offering circular with the Securities and Exchange Commission allowing anyone to invest.
+* Wait until we sell the painting to receive your pro rata proceeds, after our fees or you have the option to seek to sell your shares on our first of its kind secondary market that enables you to buy and sell shares directly to and from other investors.
+### Features & Notes
+* Although this app does not necessarily have a similar purpose to ours it has some great and interesting features, which could add a lot.
+* This website lets you buy and sell shares of iconic artworks. As an alternative to NFT’s which are gaining a lot of popularity. 
+* This is a more environmentally friendly option as the NFT’s have a very high carbon footprint. It makes investing in art more reachable for small scale investors. It is also very profitable for both the sellers and the buyers.
+* Here a knowledgeable team of experts decide on which artworks are a good investment, perhaps in our project we could make use of the popularity data to make recommendations. 
+* Although we are not at the point in the project to come up with additional feature ideas, I thought this was a good one to keep in mind.  
+
+_Elif Bayraktar_
