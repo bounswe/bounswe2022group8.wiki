@@ -65,11 +65,15 @@ _Serhat Hebun Şimşek_
 * eamesfineart.com is the website of Eames Fine Art Gallery and Eames Fine Art Print Room located in London, England.
 * They are accepting modern and contemporary works from all over the world.
 ### Features
-* 
-*
-* 
+* Website has detailed artist profiles which you can examine his/her works with their prices , exhibitions and publications.
+* You can buy art works from website without using another website or application. 
+* Website has a blog that consists of reviews, curations and Q&A sessions with artists.
+* Search results contain artist names, works, exhibitions... everything you can get from the website.
 ### Note
-* In contrast to the website we examined during our meeting, it provides different registration systems for artists, galleries, collectors and art enthusiasts. Because of that an art enthusiast cannot contribute to the artworks present in the system. I believe this is a good example to show the difference between such concepts. Arthibition is somewhat a more boutique place for artists to show their artworks.
+* It's not a collaborative platform, but it has a perfect front-end design that inspire our design ideas.
+
+
+
 
 _Doğukan Türksoy_
 
