@@ -38,7 +38,8 @@ This tool enables users to have easy sales management, organizing contacts and n
 * Without logining in, one can send a request for an artwork to the artist and offer a price, then they can be informed by the artist about the price.
 * They have great "How to" tutorials for the users.
 ### Notes
-* It should be considered that this project is serving tools rather than an interactive community platform.
+* It should be considered that this project is serving tools rather than an interactive community platform. It mainly aims ease of business management for artists by additionally providing virtual promoting.
+
 _Serdar Akol_
 
 
