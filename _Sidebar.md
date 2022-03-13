@@ -2,7 +2,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 * [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)
 ## Project 💻
-* [Elevator Speech](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform)
+* [Elevator Pitch](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform)
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions)
 ## Group members 👨‍💻
