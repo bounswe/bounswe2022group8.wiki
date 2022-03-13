@@ -29,7 +29,7 @@ _Serdar Akol_
 * Doodle Addicts is a popular art community for illustrators, painters, lettering artists and more. It has reached 30.000 artists by providing martketplace where artists can sell their items, resources which artists benefit from, art discussions, and drawing challenges.
 * Artists can also be hired if they are available for hire.
 ### Features
-* There is a plus memberships which costs $5/month and provides unlimited uploads, weekly drawing prompts, "Hire Me" badge, priority placement, no ads, selling art, personalized dashboard, project features, red mark next to the artist name.
+* There is a plus membership which costs $5/month and provides unlimited uploads, weekly drawing prompts, "Hire Me" badge, priority placement, no ads, selling art, personalized dashboard, project features, red mark next to the artist name.
 * Trending, most recent shared, most favorite, most viewed, or curated galeries can be followed in the section od Discover Art.
 * Drawing challenges are organized to make artists improve their skills and the winner is selected by voting of users.
 * Drawings can be seen without signing up, but you have to register to follow artists, vote in drawing challenges etc.
@@ -88,11 +88,18 @@ _Metehan Dündar_
 
 ### About
 * EyeEm is a global art community focused on photography, which aims to connect engaged creators with leading brands to provide original content. This platform connects 8 million creators at the moment with brands. 
-* The web and mobile applications are available in English and German
-* 
+* The web and mobile applications are available in English and German.
+* The photographers can sell their art and the brands can find original photos or book a photoshoot if they can't find the image they wanted.
 ### Features
-..
+* Users can view photos published by photographers without registering, they can search for photos with words and filter or sort their search with different criteria such as the format of the image, min. resolution, color, number of people, releases, date published and price. 
+* Users can join the community as a photographer, sell their photos, get booked for shoots, and also get awarded with EyeEm awards and join EyeEm awards exhibitions.  
+* A brand can view the photos published by all photographers and license photos. 
+* There is an EyeEm magazine feature that serves as a digital magazine, in which different articles about photography, exhibitions are published.  
+* The community arranges photo weeks with 32.000 visitors and world-class artists.
+* There are also visual trends reports every year, which guides brands through their licensing process and helps them to stay relevant. 
 ### Note 
-..
+* This platform focuses on only photography while our art community platform aims to create a more diverse community. 
+* With respect to content that the artist added to the EyeEm market, the artist grants to EyeEm the non-exclusive, transferable right to offer such content for licensing through Eyeem and our distribution partners worldwide. 
+* If third parties are interested in licensing exclusive rights, EyeEm will ask the artist separately for his/hers consent and will therefore contact the artist.
 
 _Sena Mumcu_
