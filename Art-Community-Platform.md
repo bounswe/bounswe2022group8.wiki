@@ -1,1 +1,1 @@
-will be updated
+Altough, it is hard to identify a phenomenon as an art piece, Art can be potrayed as a wide diverse range of human activity. But for sure, the resulting product or the performance involves creative, imaginative talent. The unstoppable urge to tell a story, to express one's emotions or to explain a conceptual idea through art have also never stopped in the pandemic conditions, but evolved. Definitions of what constitues art have gained new definitions and dimensions.
