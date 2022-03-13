@@ -30,10 +30,15 @@ This tool helps users to create their high-quality 3D virtual exhibitions of the
 
 #### Art.Augmented
 This is an application for IOS and Android devices. Users can present their art and exhibitions wherever they want to present and share. They just need to download the application and stick the 2d-barcode to the places where the augmented reality presentation going to take place. 
-
 #### Art.Office
 This tool enables users to have easy sales management, organizing contacts and noting information on customers.
 
+### Features
+* Besides the main tools, on this website one can easily search for an artist, an exhibitor, an exhibition itself or an art piece. One can visit the virtual exhibitions.
+* Without logining in, one can send a request for an artwork to the artist and offer a price, then they can be informed by the artist about the price.
+* They have great "How to" tutorials for the users.
+### Notes
+* It should be considered that this project is serving tools rather than an interactive community platform.
 _Serdar Akol_
 
 
