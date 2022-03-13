@@ -21,10 +21,18 @@ _Karahan Sarıtaş_
 * KUNSTMATRIX is a tool that enables artists to create 3D showcases, virtual exhibitions and art installations.
 * With their services, one can digitally present their art pieces, manage their art and promote to customers or organize public virtual exhibitions.
 * They have 4 main tools: Art.Depot, Art.Spaces, Art.Augmented and Art.Office
+
 #### Art.Depot 
 This is a database that enables artists to organize and categorize their art items. It also provides a complete overview of their portfolio.
-#### Art.Space 
 
+#### Art.Space 
+This tool helps users to create their high-quality 3D virtual exhibitions of their art. These exhibitions can also be shared and embedded into artists website or blog. They have a wide range of virtual architectural spaces. Users can also customize their exhibition spaces such as selecting the color of the walls etc.
+
+#### Art.Augmented
+This is an application for IOS and Android devices. Users can present their art and exhibitions wherever they want to present and share. They just need to download the application and stick the 2d-barcode to the places where the augmented reality presentation going to take place. 
+
+#### Art.Office
+This tool enables users to have easy sales management, organizing contacts and noting information on customers.
 
 _Serdar Akol_
 
