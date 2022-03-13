@@ -33,3 +33,31 @@
     * 1.1.3.12. Users shall be able to create new tags.
 
     </details>
+
+<details>
+    <summary> 1.2. System Requirements</summary>
+    
+* 1.2.1. Notification
+    * 1.2.1.1. Artists should notify its followers via this platform about physical exhibitions they open.
+* 1.2.2. Search
+    * 1.2.2.1. The system should allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
+    * 1.2.2.2. Text used in titles and the body of the entries in the discussion forums can be searchable semantically.
+* 1.2.3. Recommendation
+    * 1.2.3.1. The platform should also track users’ activities, and based on the history, the platform may recommend similar artworks or artists of the users’ interests.
+    * 1.2.3.2. The platform should recommend any other events of the users’ interests based on their geotag history.
+* 1.2.4. Payment System
+    * 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists can sell their items via this platform.
+    * 1.2.4.2  The system shall offer a payment system which enables artists to sell their works.
+* 1.2.5. Verification 
+    * 1.2.5.1  If the artist claim for verified account, the system should verify them based on its artistic values that contribute to the platform.
+* 1.2.6. Location 
+    * 1.2.6.1. The system shall be able to track users' location.
+    * 1.2.6.2  The system should be able to keep and process users location history
+* 1.2.7. Annotation
+    * 1.2.7.1 The system shall provide an annotation system with text or image for users.
+    * 1.2.7.2  Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
+* 1.2.8. Level System
+    * 1.2.8.1 System shall provide a level-based system to users according to their interactions and popularity.
+* 1.2.9. Copyright Requirements 
+    * 1.2.9.1 The system should be able to issue copyright claims on demand.
+    </details>
