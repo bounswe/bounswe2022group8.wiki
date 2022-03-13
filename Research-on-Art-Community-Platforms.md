@@ -29,15 +29,7 @@ _Serdar Akol_
 * Doodle Addicts is a popular art community for illustrators, painters, lettering artists and more. It has reached 30.000 artists by providing martketplace where artists can sell their items, resources which artists benefit from, art discussions, and drawing challenges.
 * Artists can also be hired if they are available for hire.
 ### Features
-* There is a plus memberships which costs $5/month and provides 
-        ** unlimited uploads 
-        ** weekly drawing prompts
-        ** "Hire Me" badge, priority placement
-        ** no ads
-        ** selling art
-        ** personalized dashboard
-        ** project features
-        ** red mark next to the artist name.
+* There is a plus memberships which costs $5/month and provides unlimited uploads, weekly drawing prompts, "Hire Me" badge, priority placement, no ads, selling art, personalized dashboard, project features, red mark next to the artist name.
 * Trending, most recent shared, most favorite, most viewed, or curated galeries can be followed in the section od Discover Art.
 * Drawing challenges are organized to make artists improve their skills and the winner is selected by voting of users.
 * Drawings can be seen without signing up, but you have to register to follow artists, vote in drawing challenges etc.
