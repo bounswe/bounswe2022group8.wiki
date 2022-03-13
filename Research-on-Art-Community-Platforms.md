@@ -37,14 +37,9 @@ This tool enables users to have easy sales management, organizing contacts and n
 * Besides the main tools, on this website one can easily search for an artist, an exhibitor, an exhibition itself or an art piece. One can visit the virtual exhibitions.
 * Without logining in, one can send a request for an artwork to the artist and offer a price, then they can be informed by the artist about the price.
 * They have great "How to" tutorials for the users.
+* Free version of the service includes only 10 artwork at a time without public exhibition. Professional package includes 500 artworks and 50 public 3D exhibitions for 60 USD/Month. For further information [pricing](https://www.kunstmatrix.com/en/pricing) should be checked.
 ### Notes
 * It should be considered that this project is serving tools rather than an interactive community platform. It mainly aims ease of business management for artists by additionally providing virtual promoting.
-
-_Serdar Akol_
-
-
-### - [artsonia](https://www.artsonia.com/)
-will be filled
 
 _Serdar Akol_
 
