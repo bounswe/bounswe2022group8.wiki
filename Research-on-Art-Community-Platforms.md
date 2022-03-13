@@ -16,7 +16,9 @@ Here you can find different websites similar to our art community platform proje
 
 _Karahan Sarıtaş_
  
-## Few Platforms
+## How about Kunst.Matrix + Artsonia
 ### - [Kunst.Matrix / Art.Spaces](https://www.kunstmatrix.com/en)
+will be filled
 ### - [artsonia](https://www.artsonia.com/)
+will be filled
 _Serdar Akol_
