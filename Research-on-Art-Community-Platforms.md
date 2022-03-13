@@ -26,7 +26,12 @@ _Serdar Akol_
 
 ## [Doodle Addicts](https://www.doodleaddicts.com/)
 ### About
-coming soon
+* Doodle Addicts is a popular art community for illustrators, painters, lettering artists and more. It has reached 21.000 artists by providing martketplace where artists can sell their items, resources which artists benefit from, art discussions, and drawing challenges.
+* Artists can also be hired if they are available for hire.
+### Features
+* ...
+*
+*
 
 _Sinem Koçoğlu_
 
