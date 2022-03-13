@@ -29,3 +29,18 @@ _Serdar Akol_
 coming soon
 
 _Sinem Koçoğlu_
+
+## [Artmajeur](https://www.artmajeur.com/en/)
+### About
+* Artmajeur is an online art platform which links artists with art lovers and buyers. But it isn't just an art shop. It's also a vibrant community of artists who create, make, and stitch the arts.
+They can also meet art critics, art lovers and other people working in the art market to discuss culture and inquire about major exhibitions.
+### Features
+* Users can create a profile as an artist, an art lover or a multi-artist account such as an art gallery, an art agent etc. 
+* There is an art gallery tab which you can browse galleries. Each gallery has information about the artists, presentation page which contains an introduction to the gallery and the location of the gallery, artworks page where you can view the artworks and it's reviews. 
+* Users can leave a comment on the artwork or share it on a different platform. 
+* It has a built-in search feature which is an AI-powered visual searchIt also has intelligent filters and geographic search. 
+* Users can also browse exclusive collections and Art majeur magazine.  
+### Important Notes
+* Work in progress
+
+_Serhat Hebun Şimşek_
