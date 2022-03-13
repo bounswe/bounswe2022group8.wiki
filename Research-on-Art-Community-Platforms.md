@@ -26,12 +26,29 @@ _Serdar Akol_
 
 ## [Doodle Addicts](https://www.doodleaddicts.com/)
 ### About
-* Doodle Addicts is a popular art community for illustrators, painters, lettering artists and more. It has reached 21.000 artists by providing martketplace where artists can sell their items, resources which artists benefit from, art discussions, and drawing challenges.
+* Doodle Addicts is a popular art community for illustrators, painters, lettering artists and more. It has reached 30.000 artists by providing martketplace where artists can sell their items, resources which artists benefit from, art discussions, and drawing challenges.
 * Artists can also be hired if they are available for hire.
 ### Features
-* ...
-*
-*
+* There is a plus memberships which costs $5/month and provides 
+        ** unlimited uploads 
+        ** weekly drawing prompts
+        ** "Hire Me" badge, priority placement
+        ** no ads
+        ** selling art
+        ** personalized dashboard
+        ** project features
+        ** red mark next to the artist name.
+* Trending, most recent shared, most favorite, most viewed, or curated galeries can be followed in the section od Discover Art.
+* Drawing challenges are organized to make artists improve their skills and the winner is selected by voting of users.
+* Drawings can be seen without signing up, but you have to register to follow artists, vote in drawing challenges etc.
+* Artists can be searched by name,skill, or location.
+* Searching an item on marketplace is also done by all prints, custom, originals, other, stickers, t-shirts, and zines categories.
+* Resources includes guide for beginner artists how to draw in a specific type.
+* In art discussion section, a discussion starts with the question of any user. You have to be a user to leave a comment on it.
+* Users can also share news or create blogs in News + Blog section.
+
+### Notes 
+* Features are similar to those we discussed at latest meeting except plus membership. In Doodle Addicts, I think plus membership is somehow necessary to become more active. Otherwise, users can just discover artworks, upload limited items, participate in drawing challenges, and comment on artworks. Also, when we check most popular artists, most of them are plus members.
 
 _Sinem Koçoğlu_
 
