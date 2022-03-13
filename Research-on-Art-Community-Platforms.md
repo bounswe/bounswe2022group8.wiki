@@ -148,3 +148,13 @@ _Elif Bayraktar_
 * Although we are not at the point in the project to come up with additional feature ideas, I thought this was a good one to keep in mind.  
 
 _Elif Bayraktar_
+
+## [OpenSea](https://opensea.io/)
+
+### About
+* will be filled
+### Features & Notes
+* will be filled
+
+_Furkan Keskin_
+
