@@ -72,3 +72,14 @@ _Serhat Hebun Şimşek_
 * In contrast to the website we examined during our meeting, it provides different registration systems for artists, galleries, collectors and art enthusiasts. Because of that an art enthusiast cannot contribute to the artworks present in the system. I believe this is a good example to show the difference between such concepts. Arthibition is somewhat a more boutique place for artists to show their artworks.
 
 _Doğukan Türksoy_
+
+## [Culture Inside](http://www.cultureinside.com/) + [UGallery](https://www.ugallery.com/)
+
+### About
+* will be filled
+### Features
+* will be filled
+### Note
+* will be filled
+
+_Metehan Dündar_
