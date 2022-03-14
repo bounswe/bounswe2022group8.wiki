@@ -21,5 +21,13 @@
 
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
+|  2 |  1.5 hours |  Learning |  Attended PS. |
+|  2|  10 minutes|  Wiki & README |  Added group photo to README and Wiki page. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/22)|
+|  2 |  15 minutes |  Wiki |  Created a research page for research on different art community platforms (related [issue](https://github.com/bounswe/bounswe2022group8/issues/23)). |
+|  2 |  1 hour |  Research & Wiki |  Did a research on different art community platforms and wrote about my favorite on [Research on Art Community Platforms](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/24)). |
+|  2 |  1 hour 15 minutes  |  Meeting |  Attended to Meeting [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233). |
+|  2 |  1 hour 45 minutes |  Meeting |  Attended to Meeting [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)) |
+|  2 |  1.5 hours |  Research and Requirement Analysis |  Did a research about non-functional availability and privacy requirements for our [project](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform) and added discussed requirements to [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/38)). |
+|  2 |  15 minutes |  Personal Effort Tracking |  Added my timesheet for week 2. |
 
 </details>
