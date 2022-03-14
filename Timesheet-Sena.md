@@ -19,5 +19,7 @@
 <details>
     <summary> Week 2 </summary>
 
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
 
 </details>
