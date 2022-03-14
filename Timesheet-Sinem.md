@@ -1,4 +1,7 @@
 # Sinem Koçoğlu
+<details>
+    <summary> Week 1 </summary>
+
 | Week | Hours spent         | Task Type| Task Description |
 | :----: |  :----:        |  :----:   |  :----: |
 |  1 |  1.5       | Project Planning|  Attending weekly meetings on discord |
@@ -7,6 +10,11 @@
 |  1 |  2       |  Learning   |  Watching the video "Git For Ages 4 And Up" |
 |  1 |  20 minutes        |  Documentation   |  Editing my personal effort timesheet |
 
+</details>
+
+<details>
+    <summary> Week 2 </summary>
+
 | Week | Hours spent         | Task Type| Task Description |
 | :----: |  :----:        |  :----:   |  :----: |
 |  2 |  2.5       | Project Planning|  Attending weekly meetings on discord |
@@ -14,3 +22,5 @@
 |  2 |  1        |  Research   |  Doing research on art community platforms |
 |  2 |  45 minutes       |  Research  |  By reviewing previous years, preparing draft for system requirements to edit at the meeting |
 |  2 |  1        |  Documentation   |  Documenting weekly meeting notes #3 on wiki|
+
+</details>
