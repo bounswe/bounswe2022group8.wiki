@@ -1,4 +1,8 @@
 # Karahan Sarıtaş
+
+<details>
+    <summary> Week 1 </summary>
+
 | Week | Time Spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  1 | 1 hour       |  Wiki   |  Created the [wiki](https://github.com/bounswe/bounswe2022group8/wiki) page |
@@ -10,3 +14,10 @@
 | 1 | 30 minutes | Wiki & Learning | Construction of [Git Research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git) |
 |  1 | 2 hours       |  Learning | Made research on Git and watched the video suggested by the lecturer |
 |  1 | 1 hour 30 minutes  |  Project Planning |  Attended weekly meetings |
+
+</details>
+
+<details>
+    <summary> Week 2 </summary>
+
+</details>
