@@ -18,5 +18,9 @@
 
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
+| 1 | 1   | Research     | Searching for similar websites to our project|
+| 1 | 1   | Wiki         | Writing about a similar website|
+| 1 | 1   | Research     | Finding and specifying the user-related function requirements|
+| 1 | 3   | Communication| Project and task planning with my teammates |
 
 </details>
