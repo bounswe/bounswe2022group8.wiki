@@ -1,4 +1,7 @@
 # Sena Mumcu
+<details>
+    <summary> Week 1 </summary>
+
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  1 | 1 hour 30 minutes       |  Project Planning  |  Attended weekly meetings |
@@ -10,3 +13,11 @@
 |  1 | 2 hours      | Learning  |  Watched tutorial to learn how to use Github as suggested. |
 |  1 | 15 minutes   |  Documentation  |  Documented my weekly effort to my personal timesheet.|
 |  1 | 1 hour 10 minutes   |  Documentation  | Created a Wiki page for group members' research on Git and added some explanation about git and GitHub. See [here](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git). |
+
+</details>
+
+<details>
+    <summary> Week 2 </summary>
+
+
+</details>
