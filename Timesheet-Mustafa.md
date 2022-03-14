@@ -19,6 +19,9 @@
 
 | Week | Time Spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
-|  2 |  75 mins        |  Project Planning   |  Attended a weekly meeting. |
+|  2 |  75 mins        |  Project Planning   |  Attended to first weekly meeting. |
+|  2 |  2.5 hours        |  Project Planning   |  Attended to second weekly meeting. |
+|  2 |  2 hours        |  Project Planning   |  Specified the [non-functional requirements](https://github.com/bounswe/bounswe2022group8/issues/26) |
+|  2 |  1 hours        |  Project Planning   |  Added the [accessibility requirements](https://github.com/bounswe/bounswe2022group8/issues/37) |
 
 </details>
