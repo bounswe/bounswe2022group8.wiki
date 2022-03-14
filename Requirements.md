@@ -1,7 +1,14 @@
 # Glossary 
-* **User**: A person who opens and uses the application or website as logged in.
+* **User/Content Creator**: A person who opens and uses the application or website as logged in.
 * **Guest**: A person who opens and uses the application or website without signing in.
 * **Tag**: A string which can be used to identify an art item or search for semantically related art items.
+* **Art Item**: A visual(?) piece of art belonging to a specific user, possibly having a copyright.
+* **Exhibition**: A (3D?) page containing a collection of art items belonging to either a single or multiple users.
+* **(Discussion) Forum**: A page where users discuss about specific art items and/or art related topics.
+* **Verified**: A specification granted to selected users based on the artistic value criteria.
+* **Level**: Each user belongs to a specific level group, levels are based on user's interaction with the platform and popularity.
+* **Interaction**: A quality of users, measured by number of comments/shares on the platform.
+* **Popularity**: A quality of users, measured by the number of followers, owned copyrighted items and partaken art exhibitions.
 
 # Requirements
 
@@ -60,4 +67,20 @@
     * 1.2.8.1 System shall provide a level-based system to users according to their interactions and popularity.
 * 1.2.9. Copyright Requirements 
     * 1.2.9.1 The system should be able to issue copyright claims on demand.
+    </details>
+
+# 2. Non-Functional Requirements
+<details>
+    <summary> 2.1 Portability Requirements</summary>
+    
+* 2.1.1 The system is mainly a web application with necessary API implementations.
+* 2.1.2 The system shall also have a native Android application that supports the same functionalities.
+
+    </details>
+<details>
+    <summary> 2.2 Performance Requirements</summary>
+    
+* 2.2.1 The system shall respond to requests within 2 seconds (Except possibly at the payment stage).
+* 2.2.2 The system should support up to 5000 requests per second.
+
     </details>
