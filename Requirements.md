@@ -90,7 +90,7 @@
     
 * 2.3.1 The system shall be accessible on Android Platforms and web platforms.
 * 2.3.2 The system shall be compatible on popular Android Platforms and popular web platforms.
-* 2.3.3 The system shall comply with (Web Content Accessibility Guidelines)[https://www.w3.org/WAI/standards-guidelines/] proposed by W3C.
+* 2.3.3 The system shall comply with [W3C Accessibility Standards](https://www.w3.org/WAI/standards-guidelines/) proposed by W3C.
 * 2.3.4 The systems UI shall be accessible by any user regardless any disability.
     * 2.3.4.1. Interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
     * 2.3.4.2. Interface should take maximum advantage of the available accessibility features such as leverage color, contrast and visual hierarchy.
