@@ -96,14 +96,19 @@ _Serhat Hebun Şimşek_
 
 _Doğukan Türksoy_
 
-## [Pixiv](http://www.pixiv.net/) + [Artstation](https://www.artstation.com/) 
+## [Artstation](https://www.artstation.com/)
 
 ### About
-* will be filled
+* ArtStation is a website where users may share and discover art. It has over a million members and reaches over 150 countries across the world, making it an ideal platform for artists to share their work with the world while also receiving inspiration from other artists.
+* On the same site, artists may post unique artwork and share it with the world, as well as examine intriguing works by other artists.
 ### Features
-* will be filled
+* ArtStation is a fantastic resource for both professional and amateur digital artists, with several membership levels that allow you to share your work in whatever way you wish.
+* You may give artworks that you like a 'Thumbs Up,' which is similar to a Facebook-like feature. ArtStation, on the other hand, does not allow you to leave comments on artworks or contact directly with other artists.
+* The ArtStation Forums are brimming with creative artists who want to help and encourage one another by providing criticism on their work and teaming up to enter contests.
+* Users subscribe to and follow certain users they like to see new artworks emerge in their feed every day and to receive notifications when they upload new pieces.
+* On the site, there are several courses covering anything from sculpting to digital painting to sketching manga characters.
 ### Note
-* will be filled
+* Artstation offers various capabilities that our system must have as well, such as photo uploading, forum discussion, and art sales. There are a lot of similarities, however, you can't comment on artworks and it doesn't have an "exhibition" element. The most intriguing aspect is that the website also has an instructional section for newcomers.
 
 _Metehan Dündar_
 
