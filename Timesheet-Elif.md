@@ -1,4 +1,7 @@
 # Elif Bayraktar
+<details>
+    <summary> Week 1 </summary>
+
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  1 |  3 to 3,5 hours     |  git/github   |  Learned about general workings of git and github through these videos [vid 1](https://www.youtube.com/watch?v=1ffBJ4sVUb4  "git for ages 4 and up"), [vid 2](https://www.youtube.com/watch?v=YshvUGgF_3o "for creating issues"), [vid 3](https://www.youtube.com/watch?v=UPsCXqxxJUA "for creating issue templates"), [vid 4](https://www.youtube.com/watch?v=0fKg7e37bQE) and these pages [page 1](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners "good first time git tutorial to follow") , [page 2](https://www.hosting.com.tr/blog/github-nedir/). |
@@ -10,3 +13,13 @@
 |  1 |  1.2 hours        |  project planning   |  Attended 2 meetings [first meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231) and [second meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232). |
 |  1 |  1 hour        |  learning   |  Attended PS. |
 |  1 |  1.5 hours        |  documentation   |  Wrote this very list and the Time-Tracking report. Took a bit long to put together all the links :sweat_smile: .|
+
+</details>
+
+<details>
+    <summary> Week 2 </summary>
+
+| Week | Hours spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+
+</details>
