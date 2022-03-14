@@ -21,5 +21,14 @@
 
 | Week | Hours spent | Task Type             | Task Description |
 |  :----: |  :----:       |  :----:   |  :----: |
+|  2 |  1.5 to 2 hours  |  research & documentation   |  Researched various websites as examples and wrote about 3 of my favorites to the [Research about Art Page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms) |
+|  2 |  1 hour    |  studying   |  I studied the project description in detail and made a list of  questions to be discussed in the meeting and the PS. |
+|  2 |  1 hour       |  documentation   |  Took notes during meeting#4 and organized them by creating a [wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)). Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/31) that I've created. |
+|  2 |  1 hours       |  research & documentation   |  Researched Non-Functional requirements and added my part to the [requirements wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Requirements). Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/32) that I have created. |
+|  2 |  45 minutes       |  documentation   |  Made additions to the [glossary](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) and created the related [issue](https://github.com/bounswe/bounswe2022group8/issues/35)|
+|  2 |  1.5 hours       |  learning   |  Attended PS. |
+|  2 |  3 hours       |  project planning   |  Attended 2 meetings. [Meeting#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) and [Meeting#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)) |
+|  2 |  35 minutes       |  documentation   |  Wrote this list.  |
+
 
 </details>
