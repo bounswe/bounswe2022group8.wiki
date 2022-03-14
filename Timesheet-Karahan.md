@@ -3,24 +3,31 @@
 <details>
     <summary> Week 1 </summary>
 
-| Week | Time Spent         | Task Type| Task Description |
-|  :----: |  :----:        |  :----:   |  :----: |
-|  1 | 1 hour       |  Wiki   |  Created the [wiki](https://github.com/bounswe/bounswe2022group8/wiki) page |
-|  1 | 30 minutes       |  Wiki   |  Created the [communication plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan) |
-|  1 | 30 minutes        |  Wiki   |  Created my [personal wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F) |
-| 1 | 30 minutes | Wiki | Created a [Markdown guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide) for common tricks | 
-|  1 | 30 minutes        |  Wiki |  Selected a [Github repository](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories#algorithms---williamfiset) as favourite and added it to wiki|
-| 1 | 30 minutes | Communication |Created Discord Channel for communication|
-| 1 | 30 minutes | Wiki & Learning | Construction of [Git Research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git) |
-|  1 | 2 hours       |  Learning | Made research on Git and watched the video suggested by the lecturer |
-|  1 | 1 hour 30 minutes  |  Project Planning |  Attended weekly meetings |
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+ |  Wiki  |   Created the [wiki](https://github.com/bounswe/bounswe2022group8/wiki) page     |  1 hour  |
+  |  Wiki   |  Created the [communication plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)      |  30 minutes |
+ |  Wiki  |  Created my [personal wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F)         | 30 minutes |
+ | Wiki |  Created a [Markdown guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide) for common tricks |  30 minutes  | 
+ |  Wiki | Selected a [Github repository](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories#algorithms---williamfiset) as favourite and added it to wiki  | 30 minutes   |
+ | Communication| Created Discord Channel for communication  |  30 minutes|
+| Wiki & Learning | Construction of [Git Research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)  | 30 minutes |
+ |  Learning  |  Made research on Git and  <br>watched the video suggested by the lecturer.      |  2 hours |
+ |  Project Planning | Attended weekly meetings     | 1 hour 30 minutes |
 
 </details>
 
 <details>
     <summary> Week 2 </summary>
 
-| Week | Time Spent         | Task Type| Task Description |
-|  :----: |  :----:        |  :----:   |  :----: |
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+ |  Wiki & Project Planning |  Prepared a draft for [user requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements). (related [issue](https://github.com/bounswe/bounswe2022group8/issues/21))    |  2 hours 30 minutes  |
+  |  Wiki & Research |  Examined a similar website to our project in order to <br>become familiar with some concepts. <br>Added my research finding [here](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms#arthibition). (related [issue](https://github.com/bounswe/bounswe2022group8/issues/19))    |  1 hour |
+ |  Communication  | Made minor modifications on our Discord <br>channel to work in a more organized way.        | 15 minutes |
+ | Wiki & Project Planning |  Added new features to [Markdown guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)<br> and written down the syntax of the features explicitly. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/11))|  30 minutes  | 
+ | Wiki & Project Planning | Gathered some questions as to the requirements <br>and added them to the [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions) section. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/30))  | 30 minutes   |
+ | Communication| Created Discord Channel for communication  |  30 minutes|
+ |  Project Planning | Attended weekly meetings [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) and [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)). We discussed about the <br>requirements of the project <br>and collected some questions to ask.     | 3 hours|
 
 </details>
