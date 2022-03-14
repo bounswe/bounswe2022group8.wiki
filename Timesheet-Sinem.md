@@ -21,6 +21,6 @@
 |  2 |  45 minutes        |  Wiki  | Documenting my research on art community platform in wiki |
 |  2 |  1        |  Research   |  Doing research on art community platforms |
 |  2 |  45 minutes       |  Research  |  By reviewing previous years, preparing draft for system requirements to edit at the meeting |
-|  2 |  1        |  Documentation   |  Documenting weekly meeting notes #3 on wiki|
+|  2 |  1.5        |  Documentation   |  Documenting weekly meeting notes #3 and system requirements on wiki|
 
 </details>
