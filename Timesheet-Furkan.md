@@ -25,7 +25,7 @@
 |  2 |  1.5 hours |  Research and Requirement Analysis |  Researched about non-functional security and annotation requirements for our [project](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform) and added discussed requirements to [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/34)). |
 |  2 |  1 hour 15 minutes  |  Meeting |  Attended to Meeting [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233). |
 |  2 |  1 hour 45 minutes |  Meeting |  Attended to Meeting [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)) |
-|  2 |  2 hours |  Research & Wiki |  Researched a variety of art community platforms and wrote about my favorite on [Research on Art Community Platforms](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/24)). |
+|  2 |  1.5 hours |  Research & Wiki |  Researched a variety of art community platforms and wrote about my favorite on [Research on Art Community Platforms](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/19)). |
 
 
 </details>
