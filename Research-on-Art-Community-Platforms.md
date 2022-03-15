@@ -73,8 +73,9 @@ They can also meet art critics, art lovers and other people working in the art m
 * Users can leave a comment on the artwork or share it on a different platform. 
 * It has a built-in search feature which is an AI-powered visual searchIt also has intelligent filters and geographic search. 
 * Users can also browse exclusive collections and Art majeur magazine.  
-### Important Notes
-* Work in progress
+### Notes
+* The site doesn't have a forum function or any way to provide discussions about art since the comment section is also barely used. 
+* The site doesn't have bidding options or exhibitions and the user system is different in contrast to what we've discussed about the project.
 
 _Serhat Hebun Şimşek_
 
