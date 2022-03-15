@@ -19,6 +19,15 @@
 
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
+|  2 | 2 hours     |  Wiki   |  [elevator pitch page writing](https://github.com/bounswe/bounswe2022group8/issues/28) |
+|  2 | 20 minutes        |  Wiki   |  [rearranging](https://github.com/bounswe/bounswe2022group8/issues/27) the sidebar menu and adding the links  |
+|  2 | 1.5  hours     |  Project   |  tracking project, observing what other members done and have searched |
+|  2 | 3 hours   |  Research| [researching similar projects](https://github.com/bounswe/bounswe2022group8/issues/19) and their tools and submitting my [report](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms#kunstmatrix-artspaces)|
+|  2 | 2        |  Brainstorming |  brainstorming about the project and requirement elicitation, getting lost on "How?" questions|
+|  2 | 1 hours     |  Course Study | reviewing weekly lesson topics |
+|  2 | 3 hours       |  Meetings |  weekly meetings [First Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) [Second Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)) |
+|  2 |  15 minutes |  Personal Effort Tracking |  Added my timesheet for week 2. |
+
 
 </details>
 
