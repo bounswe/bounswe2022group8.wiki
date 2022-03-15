@@ -177,9 +177,18 @@ _Elif Bayraktar_
 ## [OpenSea](https://opensea.io/)
 
 ### About
-* will be filled
+* OpenSea is the world's first and largest NFT marketplace where you can buy and sell digital artworks and products via nft tokens.
+* OpenSea build tools that allow consumers to trade their items freely, creators to launch new digital works, and developers to build rich, integrated marketplaces for their digital items.
 ### Features & Notes
-* will be filled
+* OpenSea has a nice and simple interface that we definitely aim to achieve.
+* In OpenSea you can browse by category. This is one of the systems we are considering to build our tagging system on.
+* There is a trending section in the website so that you can see the most popular and in demand art pieces.
+* It has a wide range of art categories from photography to music, sports to experience. 
+* It has a ranking system essentially similar to our level system, which ranks collections by their market volume.
+* You can see the entire trading history of an art piece from creation to the last owner. 
+* Even though NFTs are intrinsically connected to cryptos you do not necessarily need them. You just bring what you have and they will make it work. 
+* Users and partners can create NFTs for free at any time. However, OpenSea charges a small fee for every transaction that happens on OpenSea.
+
 
 _Furkan Keskin_
 
