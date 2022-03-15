@@ -103,7 +103,7 @@
     <summary> 2.4 Availability</summary>
 
 * 2.4.1 The project shall be available in English. 
-* 2.4.2 The project shall support Chromo, Safari, Firefox browsers.
+* 2.4.2 The project shall support Chrome, Safari, Firefox browsers.
 * 2.4.3 The mobile application shall be available for Android KitKat and later (99.4%).
 * 2.4.4 The system shall have 99% of uptime.
 * 2.4.5 In the case of an unexpected error, the system should recover in under 1 hour.
