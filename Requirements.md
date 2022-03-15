@@ -72,21 +72,21 @@
 
 # 2. Non-Functional Requirements
 <details>
-    <summary> 2.1 Portability Requirements</summary>
+    <summary> 2.1 Portability</summary>
     
 * 2.1.1 The system is mainly a web application with necessary API implementations.
 * 2.1.2 The system shall also have a native Android application that supports the same functionalities.
 
     </details>
 <details>
-    <summary> 2.2 Performance Requirements</summary>
+    <summary> 2.2 Performance</summary>
     
 * 2.2.1 The system shall respond to requests within 2 seconds (Except possibly at the payment stage).
 * 2.2.2 The system should support up to 5000 requests per second.
 
     </details>
 <details>
-    <summary> 2.3 Accessibility Requirements</summary>
+    <summary> 2.3 Accessibility</summary>
     
 * 2.3.1 The system shall be accessible on Android Platforms and web platforms.
 * 2.3.2 The system shall be compatible with popular Android Platforms and popular web platforms.
@@ -99,7 +99,7 @@
 
     </details>
 <details>
-    <summary> 2.4 Availability Requirements</summary>
+    <summary> 2.4 Availability</summary>
 
 * 2.4.1 The project shall be available in English. 
 * 2.4.2 The project shall support Chromo, Safari, Firefox browsers.
@@ -109,9 +109,29 @@
 
     </details>
 <details>
-    <summary> 2.5 Privacy Requirements</summary>
+    <summary> 2.5 Privacy</summary>
 
 * 2.5.1 The project shall follow the rules defined by GDPR/KVKK.
 * 2.5.2 The system shall secure the private data of users, such as their contact and payment method, according to the law of the protection of personal data.
 * 2.5.3 The copyright of artwork published should be protected. 
     </details>
+<details>
+    <summary> 2.6 Security</summary>
+
+* 2.6.1 User passwords shall be at least 8 characters long and include both letters and numbers.
+* 2.6.2 User passwords shall be stored in a database using SHA-256 hashing function.
+* 2.6.3 The system shall run frequent and regular backups.
+* 2.6.4 The system should be secure against malicious attacks. 
+* 2.6.5 Users shall be able to sell their products using a secure money transfer system.
+* 2.6.6 The website shall be able to work with up to date softwares.
+    </details>
+<details>
+    <summary> 2.7 Annotations</summary>
+
+* 2.7.1 Annotations shall comply with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and follow [W3C 
+standards](https://www.w3.org/standards/).
+
+
+
+
+
