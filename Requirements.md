@@ -10,6 +10,8 @@
 * **Interaction**: A quality of users, measured by the number of comments/shares on the platform.
 * **Popularity**: A quality of users, measured by the number of followers, owned copyrighted items, and partaken art exhibitions.
 * **User Interface**: User Interface (UI) is the space where interactions between users and the system occur.
+* **Comment**: A text or an image responding to an art item posted by the user/content creator.
+* **Profile**: A page with particular information about the user/content creator.
 
 # Requirements
 
