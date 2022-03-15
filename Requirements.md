@@ -90,12 +90,11 @@
     
 * 2.3.1 The system shall be accessible on Android Platforms and web platforms.
 * 2.3.2 The system shall be compatible with popular Android Platforms and popular web platforms.
-* 2.3.3 The system shall comply with [W3C Accessibility Standards](https://www.w3.org/WAI/standards-guidelines/) proposed by W3C.
-* 2.3.4 The systems UI shall be accessible by any user regardless of any disability.
-    * 2.3.4.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
-    * 2.3.4.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy.
-    * 2.3.4.3. The interface should resize itself automatically according to the screen size of users' devices.
-    * 2.3.4.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness.
+* 2.3.3 The systems UI shall be accessible by any user regardless of any disability.
+    * 2.3.3.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
+    * 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy.
+    * 2.3.3.3. The interface should resize itself automatically according to the screen size of users' devices.
+    * 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness.
 
     </details>
 <details>
