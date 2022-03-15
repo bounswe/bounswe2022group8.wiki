@@ -26,7 +26,7 @@
 |  2 | 2        |  Brainstorming |  brainstorming about the project and requirement elicitation, getting lost on "How?" questions|
 |  2 | 1 hours     |  Course Study | reviewing weekly lesson topics |
 |  2 | 3 hours       |  Meetings |  weekly meetings [First Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [Second Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)) |
-|  2 |  15 minutes |  Personal Effort Tracking |  Added my timesheet for week 2. |
+|  2 |  25 minutes |  Personal Effort Tracking |  Added my timesheet for week 2. |
 
 
 </details>
