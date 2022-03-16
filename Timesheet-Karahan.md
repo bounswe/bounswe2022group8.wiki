@@ -14,7 +14,7 @@
 | Wiki & Learning | Construction of [Git Research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)  | 30 minutes |
  |  Learning  |  Made research on Git and  <br>watched the video suggested by the lecturer.      |  2 hours |
  |  Project Planning | Attended weekly meetings     | 1 hour 30 minutes |
-
+ | Learning| Attended PS | 1 hour 30 minutes |
 </details>
 
 <details>
@@ -29,5 +29,6 @@
  | Wiki & Project Planning | Gathered some questions as to the requirements <br>and added them to the [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions) section. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/30))  | 30 minutes   |
  | Communication| Created Discord Channel for communication  |  30 minutes|
  |  Project Planning | Attended weekly meetings [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) and [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)). We discussed about the <br>requirements of the project <br>and collected some questions to ask.     | 3 hours|
+ | Learning| Attended PS | 1 hour 30 minutes |
 
 </details>
