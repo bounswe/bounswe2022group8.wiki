@@ -6,7 +6,7 @@
 * [Project Description](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
 * Scenarios and Mockups
     * [Art Follower](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-1)
-    * [Artist]()
+    * [Artist](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)
     * [Collaboration]()
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions)
