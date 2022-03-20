@@ -5,7 +5,7 @@
 * [Elevator Pitch](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform)
 * [Project Description](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
 * Scenarios and Mockups
-    * [Art Follower]()
+    * [Art Follower](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-1)
     * [Artist]()
     * [Collaboration]()
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
