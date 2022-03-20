@@ -31,3 +31,13 @@
  | Learning| Attended PS | 1 hour 30 minutes |
 
 </details>
+
+<details>
+    <summary> Week 3 </summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+ | Project planning | Attended weekly meeting | 1 hour 20 minutes |
+ |  Learning | Attended PS | 1 hour 30 minutes |
+
+</details>
