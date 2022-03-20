@@ -7,7 +7,7 @@
 * Scenarios and Mockups
     * [Art Follower](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-1)
     * [Artist](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)
-    * [Collaboration]()
+    * [Collaboration](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3)
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions)
 ## Group members 👨‍💻
