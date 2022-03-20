@@ -37,8 +37,11 @@
 
 
 ## Meeting Notes 🗒️
-* [Week1 -  Meeting #1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
+* [Week1 - Meeting #1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
 * [Week1 - Meeting #2 (05.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232)
 * [Week2 - Meeting #3 (09.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233)
 * [Week2 - Meeting #4 (13.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022))
+* [Week3 - Meeting #5 (20.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235)
 * ...
+
+
