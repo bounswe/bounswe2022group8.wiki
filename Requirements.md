@@ -41,6 +41,7 @@
     * 1.1.3.8. Users shall be able to recognize as a verified account if their **artistic values** are enough, on-demand. (?)
     * 1.1.3.11. Users shall be able to mute or enable notifications.
     * 1.1.3.12. Users shall be able to create new tags.
+    * 1.1.3.13. Users shall be able to send private messages to other users.
 
     </details>
 
