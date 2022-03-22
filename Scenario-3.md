@@ -13,21 +13,27 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 * Currently he is logged in to the system.
 
 ### Actions
-**1.** Ivan Aivazovsky is at the main page.
+**1.** Ivan Aivazovsky has logged in to his account. Right now he is at the homepage, viewing the latest artworks dropped on his timeline. At the right of the screen, he can see the suggested artworks based on his activity. On the top-right corner, it says he has three unread messages in his inbox. It can be also seen that platform recommends artworks based on Ivan's latest activity.
 
-![1](https://user-images.githubusercontent.com/98259272/159545779-783c7c40-f7ac-4adb-8e1b-a07285b952c6.png)
 
-**2.** He checks his inbox.
+![pg1](https://user-images.githubusercontent.com/44376034/159562655-819381fe-a08a-4310-bdbd-a070f7be2e2b.png)
 
-![2](https://user-images.githubusercontent.com/98259272/159545831-ff8ea961-29cb-4fad-a44b-85aa90a92bdb.png)
 
-**3.** He chats with Lev Logario to hold a collaborative exhibition.
+**2.** By clicking on the dialog box, he opens a pop-up that shows the unread messages. He moves forward to open the private chat with Lev Lagorio. To do so, he clicks on the message. <br> <br>
 
-![3](https://user-images.githubusercontent.com/98259272/159545868-a393ecd3-5447-4fc9-b35a-3d7608b89fa7.png)
+![pg2](https://user-images.githubusercontent.com/44376034/159562657-25e75398-5bc1-4100-a435-f741ed96dd22.png)
 
-**4.** After they decide, he create a collection and publishes exhibition by adding Lev Logario as collaborator and setting date, time and notification preferences. 
 
-![4](https://user-images.githubusercontent.com/98259272/159545888-7e778b77-a37d-491e-be6e-06838e56bde2.png)
+**3.** He writes to Lev to let him know that he is going to open the online gallery and add him as a collaborator. He sends the message and then leaves the chat. <br> <br>
+
+
+![pg3](https://user-images.githubusercontent.com/44376034/159562666-9d495447-df5a-4bb9-b927-9fb05aec5f17.png)
+
+
+**4.** After letting him know, he navigates to the Gallery section. He creates a collection and publishes exhibition by adding Lev Logario as a collaborator. He sets starting date, ending date and notification preferences for his followers. He adds tags and names his gallery as "Landscapes". He could have chosen the physical exhibition option, however he wants to open an online exhibition. <br> <br>
+
+
+![pg4](https://user-images.githubusercontent.com/44376034/159562669-a3e36135-8ee2-43a4-8a9d-b6d8ea6538eb.png)
 
 
 ### Acceptance Criteria
