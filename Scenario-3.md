@@ -15,19 +15,19 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 ### Actions
 **1.** Ivan Aivazovsky is at the main page.
 
-_Photo will be added..._
+![1](https://user-images.githubusercontent.com/98259272/159545779-783c7c40-f7ac-4adb-8e1b-a07285b952c6.png)
 
 **2.** He checks his inbox.
 
-_Photo will be added..._
+![2](https://user-images.githubusercontent.com/98259272/159545831-ff8ea961-29cb-4fad-a44b-85aa90a92bdb.png)
 
 **3.** He chats with Lev Logario to hold a collaborative exhibition.
 
-_Photo will be added..._
+![3](https://user-images.githubusercontent.com/98259272/159545868-a393ecd3-5447-4fc9-b35a-3d7608b89fa7.png)
 
-**4.** After they decided, he create a collection and publishes exhibition by adding Lev Logario as collaborator and setting date, time and notification preferences. 
+**4.** After they decide, he create a collection and publishes exhibition by adding Lev Logario as collaborator and setting date, time and notification preferences. 
 
-_Photo will be added..._
+![4](https://user-images.githubusercontent.com/98259272/159545888-7e778b77-a37d-491e-be6e-06838e56bde2.png)
 
 
 ### Acceptance Criteria
