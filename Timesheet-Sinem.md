@@ -28,8 +28,8 @@
 <details>
     <summary> Week 3 </summary>
 
-| Week | Hours spent         | Task Type| Task Description |
-| :----: |  :----:        |  :----:   |  :----: |
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
 |  1.5       | Project Planning|  Attending weekly meetings on discord |
 |  1.5        |  PS  | Attending PS |
 
