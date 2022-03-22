@@ -14,7 +14,7 @@
 | Wiki & Learning | Construction of [Git Research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)  | 30 minutes |
  |  Learning  |  Made research on Git and  <br>watched the video suggested by the lecturer.      |  2 hours |
  |  Project Planning | Attended weekly meetings     | 1 hour 30 minutes |
- | Learning| Attended PS | 1 hour 30 minutes |
+ | Learning| Attended PS. | 1 hour 30 minutes |
 </details>
 
 <details>
@@ -28,7 +28,7 @@
  | Wiki & Project Planning |  Added new features to [Markdown guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)<br> and written down the syntax of the features explicitly. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/11))|  30 minutes  | 
  | Wiki & Project Planning | Gathered some questions as to the requirements <br>and added them to the [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions) section. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/30))  | 30 minutes   |
  |  Project Planning | Attended weekly meetings [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) and [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)). We discussed about the <br>requirements of the project <br>and collected some questions to ask.     | 3 hours|
- | Learning| Attended PS | 1 hour 30 minutes |
+ | Learning| Attended PS. | 1 hour 30 minutes |
 
 </details>
 
@@ -37,7 +37,9 @@
 
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
- | Project planning | Attended weekly meeting | 1 hour 20 minutes |
- |  Learning | Attended PS | 1 hour 30 minutes |
+ |  Scenarios & Mockups | Developed persona, story, preconditions and acceptance criteria <br>for the third scenario. Scenario can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3). (related [issue](https://github.com/bounswe/bounswe2022group8/issues/40))  |  2 hours |
+| Scenarios & Mockups | Designed the visual material for specific actions. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/40)) | 4 hours |
+ | Project planning | Attended weekly meeting [#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235). We discussed about different scenario options. | 1 hour 20 minutes |
+ |  Learning | Attended PS. | 1 hour 30 minutes |
 
 </details>
