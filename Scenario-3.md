@@ -17,8 +17,7 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 ### Acceptance Criteria
 * Users shall be able to log in to the application using their credentials, username, and password. **(1.1.3.1)**
 * Users shall be able to send private messages to other users. **(1.1.3.13)**
-* Users shall be able to add other users as friend. **(?)**
-* Users shall be able to hold online galleries collaboratively with others. **(?)**
-* Users shall be able to notify their followers via this platform about online exhibitions they open. **(?)**
+* Users shall be able to hold online galleries collaboratively with others. **(1.1.3.14)**
+* Users shall be able to notify their followers via this platform about exhibitions they open. **(1.2.1.1)**
 * The system shall be accessible on web platforms. **(2.3.1)**
 * The interface of the system should have clear layouts with distinct buttons, menus, and calls to action. **(2.3.3.1)**
