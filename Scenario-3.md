@@ -12,7 +12,23 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 * Ivan Aivazovsky has already registered to the platform.
 * Currently he is logged in to the system.
 
-... steps ...
+### Actions
+**1.** Ivan Aivazovsky is at the main page.
+
+_Photo will be added..._
+
+**2.** He checks his inbox.
+
+_Photo will be added..._
+
+**3.** He chats with Lev Logario to hold a collaborative exhibition.
+
+_Photo will be added..._
+
+**4.** After they decided, he create a collection and publishes exhibition by adding Lev Logario as collaborator and setting date, time and notification preferences. 
+
+_Photo will be added..._
+
 
 ### Acceptance Criteria
 * Users shall be able to log in to the application using their credentials, username, and password. **(1.1.3.1)**
