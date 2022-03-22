@@ -6,3 +6,9 @@
 * Mostly works on seascapes, called as [marine art](https://en.wikipedia.org/wiki/Marine_art).
 * Loves to hang out in art community platforms and share his artworks.
 * Apparently has some obsession with seas.
+### Story
+Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](https://en.wikipedia.org/wiki/Lev_Lagorio), who is known primarily for his seascapes and maritime scenes. He wants to let his followers know that they are going to hold an exhibition. He aims to increase the popularity of his artwork by the help of our art community platform.
+### Preconditions
+* Ivan Aivazovsky has already registered to the platform.
+* Currently he is logged in to the system.
+* He must have Lev Lagorio as **friend** so that he can add him as **collaborator** to his online gallery.
