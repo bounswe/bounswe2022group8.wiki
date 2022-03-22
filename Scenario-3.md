@@ -11,7 +11,6 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 ### Preconditions
 * Ivan Aivazovsky has already registered to the platform.
 * Currently he is logged in to the system.
-* He must have Lev Lagorio as **friend** so that he can add him as **collaborator** to his online gallery.
 
 ... steps ...
 
