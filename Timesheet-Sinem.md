@@ -30,8 +30,8 @@
 
 | Week | Hours spent         | Task Type| Task Description |
 | :----: |  :----:        |  :----:   |  :----: |
-|  3 |  1.5       | Project Planning|  Attending weekly meetings on discord |
-|  1 |  1.5        |  PS  | Attending PS |
+|  1.5       | Project Planning|  Attending weekly meetings on discord |
+|  1.5        |  PS  | Attending PS |
 
 
 </details>
