@@ -26,19 +26,27 @@ Being a verified account holder and a constant user of the app, he logs into his
 ![2](https://user-images.githubusercontent.com/73854258/159691251-7528f454-abf8-4d09-96c1-36984995baae.png)
 
 
-**3.** Charles, who has been scrolling from collection to collection on the site for a while, is startled by a notification that comes out of nowhere. Scarlett Johansson made an offer to his latest item! He immediately clicks on the notification. 
+
+**3.** Since our beloved artist Charles requested copyright, his work is scanned in the system for copyright issues. Then, it is accepted and successfully added to the artist's collection.
+
+
+![extra](https://user-images.githubusercontent.com/73854258/159714721-d9b00fca-256b-4a72-a3f4-b97e367f21d9.png)
+
+
+
+**4.** Charles, who has been scrolling from collection to collection on the site for a while, is startled by a notification that comes out of nowhere. Scarlett Johansson made an offer to his latest item! He immediately clicks on the notification. 
 
 
 ![3](https://user-images.githubusercontent.com/73854258/159693260-2629a550-7417-4583-9791-a49075ebe138.png)
 
 
-**4.** Charles's unique work, Magical Smile of the Old Sun, was well liked by the people, and he could clearly see that on its offers page. Moreover, Miss Scarlett has just made an offer that he can't refuse, so he clicked on it to see the details of the offer.
+**5.** Charles's unique work, Magical Smile of the Old Sun, was well liked by the people, and he could clearly see that on its offers page. Moreover, Miss Scarlett has just made an offer that he can't refuse, so he clicked on it to see the details of the offer.
 
 
 ![4](https://user-images.githubusercontent.com/73854258/159694968-6dcbf480-5d7a-4174-98dd-50f94c7b8765.png)
 
 
-**5.** After considering the details of the offer for a while, Charles succumbed to his love of English teachers and immediately accepted the offer.
+**6.** After considering the details of the offer for a while, Charles succumbed to his love of English teachers and immediately accepted the offer.
 
 
 
