@@ -1,6 +1,5 @@
-# Question & Answers
+Here you can find our questions related to the requirement elicitations and answers collected during the customer meetings. 
 
-Here you can find our questions related to the requirement elicitations and answers collected during the customer meetings.
 #### 1. Are users allowed to create new tags?
 > Yes, users shall be allowed to create new tags provided that they exceed a certain level. Tags should be case insensitive.
 #### 2. What is the difference between _level_ and _popularity_ metrics?
