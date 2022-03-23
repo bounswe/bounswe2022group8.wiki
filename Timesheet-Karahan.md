@@ -37,6 +37,7 @@
 
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
+| Research | Examined the projects of last year to have a concrete idea about scenarios and mockups. | 30 minutes |
  |  Scenarios & Mockups | Developed persona, story, preconditions and acceptance criteria <br>for the third scenario. Scenario can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3). (related [issue](https://github.com/bounswe/bounswe2022group8/issues/40))  |  2 hours |
 | Scenarios & Mockups | Designed the visual material for specific actions. (related [issue](https://github.com/bounswe/bounswe2022group8/issues/40)) | 4 hours |
  | Project planning | Attended weekly meeting [#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235). We discussed about different scenario options. | 1 hour 20 minutes |
