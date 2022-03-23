@@ -34,7 +34,7 @@ Being a verified account holder and a constant user of the app, he logs into his
 
 
 
-**4.** Charles, who has been scrolling from collection to collection on the site for a while, is startled by a notification that comes out of nowhere. Scarlett Johansson made an offer to his latest item! He immediately clicks on the notification. 
+**4.** Charles, who has been scrolling from collection to collection on the site for a while, is startled by a notification that comes out of nowhere. Scarlett Johansson made an offer to his item! He immediately clicks on the notification. 
 
 
 ![3](https://user-images.githubusercontent.com/73854258/159693260-2629a550-7417-4583-9791-a49075ebe138.png)
