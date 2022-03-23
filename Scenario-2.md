@@ -15,6 +15,36 @@ Being a verified account holder and a constant user of the app, he logs into his
 * Perenyi already has an account.
 * He has his notifications on.
 ## Actions  
+**1.** Charles, who wants to leave his past behind and produce original works of art, opens the site he is already a verified member of and is once again enchanted by the beauty of the site's interface.
+
+
+![1](https://user-images.githubusercontent.com/73854258/159688699-85ea9cdb-c8c7-4bd9-bcdc-618411903bb6.png)
+
+**2.** After logging into the system, he immediately gets to work introducing his latest work of art to his followers. He enters "Add Art Item" page and starts describing his beautiful artwork. He enters the title, adds tags to make it easier for people to find his work and fills the fields for the marketing part. Finally, after describing his work with his own words, he uploads the item to the system.
+
+
+![2](https://user-images.githubusercontent.com/73854258/159691251-7528f454-abf8-4d09-96c1-36984995baae.png)
+
+
+**3.** Charles, who has been scrolling from collection to collection on the site for a while, is startled by a notification that comes out of nowhere. Scarlett Johansson made an offer to his latest item! He immediately clicks on the notification. 
+
+
+![3](https://user-images.githubusercontent.com/73854258/159693260-2629a550-7417-4583-9791-a49075ebe138.png)
+
+
+**4.** Charles's unique work, Magical Smile of the Old Sun, was well liked by the people, and he could clearly see that on its offers page. Moreover, Miss Scarlett has just made an offer that he can't refuse, so he clicked on it to see the details of the offer.
+
+
+![4](https://user-images.githubusercontent.com/73854258/159694968-6dcbf480-5d7a-4174-98dd-50f94c7b8765.png)
+
+
+**5.** After considering the details of the offer for a while, Charles succumbed to his love of English teachers and immediately accepted the offer.
+
+
+
+![5](https://user-images.githubusercontent.com/73854258/159695418-0ef0bda1-0128-49ca-ac2c-0883bb941e4b.png)
+
+
 
 ## Acceptance Criteria
 * He manages to log into his account. ([Requirement](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) 1.1.1.3)
