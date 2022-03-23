@@ -46,6 +46,7 @@
 * [Week2 - Meeting #3 (09.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233)
 * [Week2 - Meeting #4 (13.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022))
 * [Week3 - Meeting #5 (20.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235)
+* [Week4 - Meeting #6 (23.03.2022) Customer Meeting - I](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%235---Customer-Meeting-I)
 * ...
 
 
