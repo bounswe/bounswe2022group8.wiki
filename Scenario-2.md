@@ -40,7 +40,7 @@ Being a verified account holder and a constant user of the app, he logs into his
 ![3](https://user-images.githubusercontent.com/73854258/159693260-2629a550-7417-4583-9791-a49075ebe138.png)
 
 
-**5.** Charles's unique work, Magical Smile of the Old Sun, was well liked by the people, and he could clearly see that on its offers page. Moreover, Miss Scarlett has just made an offer that he can't refuse, so he clicked on it to see the details of the offer.
+**5.** Charles' unique work, Magical Smile of the Old Sun, was well liked by the people, and he could clearly see that on its offers page. Moreover, Miss Scarlett has just made an offer that he can't refuse, so he clicked on it to see the details of the offer.
 
 
 ![4](https://user-images.githubusercontent.com/73854258/159694968-6dcbf480-5d7a-4174-98dd-50f94c7b8765.png)
