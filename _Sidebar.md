@@ -9,7 +9,7 @@
     * [Artist](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)
     * [Collaboration](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3)
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
-* [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions)
+* [Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers)
 ## Group members 👨‍💻
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
