@@ -42,5 +42,7 @@
 |  3 | 30  minutes     |  Wiki | [Adding mockup section to the side bar and creating the pages](https://github.com/bounswe/bounswe2022group8/issues/42)|
 |  3 | 30  minutes     |  Meeting notes|  adding [meeting notes](https://github.com/bounswe/bounswe2022group8/issues/41) to the wiki|
 |  3 | 30  minutes     | Personal Effort | Tracking and entering the weekly personal effort to the wiki |
+|  3 | 1.5  hours | Problem Session | Joining the problem session |
+
 
 </details>
