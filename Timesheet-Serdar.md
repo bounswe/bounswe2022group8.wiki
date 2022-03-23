@@ -31,3 +31,16 @@
 
 </details>
 
+<details>
+    <summary> Week 3 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+|  3 | 1.5 hours     |  Weekly Meeting   | [Week 3 Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235) |
+|  3 | 2.5 hours        |  Scenarios and Mockups   |  [writing](https://github.com/bounswe/bounswe2022group8/issues/45) [first scenario](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User) to the wiki  |
+|  3 | 30  minutes     |  Project   |  tracking project, observing what other members done and have searched |
+|  3 | 30  minutes     |  Wiki | [Adding mockup section to the side bar and creating the pages](https://github.com/bounswe/bounswe2022group8/issues/42)|
+|  3 | 30  minutes     |  Meeting notes|  [adding meeting notes to the wiki](https://github.com/bounswe/bounswe2022group8/issues/41)|
+|  3 | 30  minutes     | Personal Effort | Tracking and entering the weekly personal effort to the wiki |
+
+</details>
