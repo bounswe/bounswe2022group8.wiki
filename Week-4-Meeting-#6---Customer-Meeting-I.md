@@ -35,7 +35,7 @@ Prior to our conversation with the customer, we had a chance to hold our weekly 
  
 # Question & Answers
 1. Are users allowed to create new tags?
-> Yes, users shall be allowed to create new tags provided that they exceed a certain level. Tags should be case insensitive.
+> Yes, users shall be allowed to create new tags provided that they satisfy the _level_ requirements. Tags should be case insensitive.
 2. What is the difference between _level_ and _popularity_ metrics?
 > Purpose of the _level_ system is to encourage people to interact with the community. _Level_ of a user can be calculated based on number of artworks he shared, number of comments, posts on the forum, exhibitions etc. On the other hand, _popularity_ is evaluated when a user wants to have its account verified. Only the users who meets the _level_ criteria can apply for the verified accounts. _Popularity_ can be calculated based on creative activity such as posting an art item, number of comments on your art items or number of comments on your profile etc.
 3. Is this a nonprofit application? Should we aim to make money from this application?
