@@ -32,3 +32,16 @@
 
 
 </details>
+<details>
+    <summary> Week 3 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  20 minutes  |  research   |  Went through some scenario/mockup examples from previous years. |
+
+|  2 hours 15 minutes       |  documentation/design   |  Wrote this list.  |
+|  2 hours 15 minutes       |  documentation/design   |  Wrote this list.  |
+|  2 hours 15 minutes       |  documentation/design   |  Wrote this list.  |
+
+</details>
+
