@@ -37,11 +37,14 @@
 
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
-|  20 minutes  |  research   |  Went through some scenario/mockup examples from previous years. |
+|  30 minutes  |  research   |  Went through some scenario/mockup examples from previous years. |
+|  2 hours 15 minutes       |  documentation/design   |  Designed the pages for Add Art Item and Successful Addition for [scenario 2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2).  |
+|  20 minutes       |  documentation   |  Created the [issue](https://github.com/bounswe/bounswe2022group8/issues/44) for the second scenario.  |
+|  1.5 hours       |  documentation/design   |  Added the persona, preconditions and the acceptance criteria for  [scenario 2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2).  |
+|  1.5 hours       |  learning |  Attended PS.  |
+|  1.5 hours       |  project planning   |  Attended  [Meeting#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235) |
+|  16 minutes       |  documentation   |  Wrote this list.  |
 
-|  2 hours 15 minutes       |  documentation/design   |  Wrote this list.  |
-|  2 hours 15 minutes       |  documentation/design   |  Wrote this list.  |
-|  2 hours 15 minutes       |  documentation/design   |  Wrote this list.  |
 
 </details>
 
