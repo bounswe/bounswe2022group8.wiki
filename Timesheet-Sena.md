@@ -31,3 +31,15 @@
 |  2 |  15 minutes |  Personal Effort Tracking |  Added my timesheet for week 2. |
 
 </details>
+
+<details>
+    <summary> Week 3 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+| 2 hours       |  Scenarios & Mockups   |  Created and designed UI templates using [uizard.io](https://uizard.io/product/?utm_source=google_traffic_lo_fi&utm_medium=cpc&utm_campaign={Search_traffic_lo-fi}&utm_content=132345831247&utm_term=&gclid=Cj0KCQjw8_qRBhCXARIsAE2AtRbiIr7-AnK2q1VhQy7NvCC0GZr7eHM5BosPdQ29xSy_txVQeW8BT4gaAuFEEALw_wcB) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/43)). |
+|  2 hours |  Learning |  Attended this week's lecture. |
+|1 hour 20 minutes|Project Planning| Attended this week's [meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235)|
+|5 minutes | Documentation| Edited my personal timesheet for week 3|
+
+</details>
