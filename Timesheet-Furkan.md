@@ -19,13 +19,26 @@
 
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
-|  2 |  2 hours |  Wiki & Documentation |  Took notes for Meeting [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/20))|
+|  2 |  2 hours |  Wiki & Documentation |  Took notes for Meeting [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/20)).|
 |  2 |  1.5 hours |  Learning |  Attended PS. |
 |  2 |  3 hours |  Research and Requirement Analysis | Went over lecture slides and project description several times, took notes for the team discussion and investigated the requirements from previous years' repositories. |
 |  2 |  1.5 hours |  Research and Requirement Analysis |  Researched about non-functional security and annotation requirements for our [project](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform) and added discussed requirements to [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/34)). |
 |  2 |  1 hour 15 minutes  |  Meeting |  Attended to Meeting [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233). |
-|  2 |  1 hour 45 minutes |  Meeting |  Attended to Meeting [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)) |
+|  2 |  1 hour 45 minutes |  Meeting |  Attended to Meeting [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)). |
 |  2 |  1.5 hours |  Research & Wiki |  Researched a variety of art community platforms and wrote about my favorite on [Research on Art Community Platforms](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms) (related [issue](https://github.com/bounswe/bounswe2022group8/issues/19)). |
 
+</details>
+
+<details>
+    <summary> Week 3 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+|  3 |  1.5 hours |  Learning |  Attended PS. |
+|  3 |  85 minutes  |  Meeting |  Attended to Meeting [#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235). |
+|  3 |  7 hours |  Design |  Designed [Scenario 2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)'s website UI for the mock up meeting (related [issue](https://github.com/bounswe/bounswe2022group8/issues/44)). |
+|  3  | 30 minutes | Requirement Analysis | Reviewed [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) after what we learned in class. |
+|  3 |  1 hour |  Design |  Wrote actings for [Scenario 2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2) and added UI frames (related [issue](https://github.com/bounswe/bounswe2022group8/issues/44)).|
 
 </details>
+
