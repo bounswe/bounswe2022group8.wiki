@@ -2,8 +2,8 @@
 * **User/Content Creator**: A person who opens and uses the application or website as logged in.
 * **Guest**: A person who opens and uses the application or website without signing in.
 * **Tag**: A string which can be used to identify an art item or search for semantically related art items.
-* **Art Item**: A visual(?) piece of art belonging to a specific user, possibly having copyright.
-* **Exhibition**: A (3D?) page containing a collection of art items belonging to either a single or multiple users.
+* **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
+* **Exhibition**: A special event containing a collection of art items belonging to either a single or multiple users.
 * **(Discussion) Forum**: A page where users discuss specific art items and/or art-related topics.
 * **Verified**: A specification granted to selected users based on the artistic value criteria.
 * **Level**: Each user belongs to a specific level group, levels are based on the user's interaction with the platform and popularity.
@@ -12,6 +12,9 @@
 * **User Interface**: User Interface (UI) is the space where interactions between users and the system occur.
 * **Comment**: A text or an image responding to an art item posted by the user/content creator.
 * **Profile**: A page with some information about that particular user/content creator.
+* **Homepage**: Introductory page for a user when he logs in to the system. It includes artworks of followed users and personalized recommendations based on the activity history.
+
+
 
 # Requirements
 
