@@ -31,7 +31,7 @@
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
 |  1.5       | Project Planning|  Attending weekly meetings on discord |
-|  1.5        |  PS  | Attending PS |
+|  1.5        |  PS  | Attending PS for the customer meeting|
 | 30 minutes        |  Scenarios & Mockups  | Review and contribution for the [third scenario](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3). (related [issue](https://github.com/bounswe/bounswe2022group8/issues/40)) |
 |  2        |   Mockups | Creating visual material for the third scenario. |
 
