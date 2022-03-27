@@ -55,6 +55,6 @@ Prior to our conversation with the customer, we had a chance to hold our weekly 
 | Task No | Task           | Assignee  | Deadline|
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Adding meeting notes to wiki| Karahan Sarıtaş | 27.03.2022 @20:00|
-|2        | Updating the [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions) section based on the explanations of the customer. | Karahan Sarıtaş | 27.03.2022 @23.59|
+|2        | Updating the [Questions](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) section based on the explanations of the customer. | Karahan Sarıtaş | 27.03.2022 @23.59|
 |3        | Reviewing the requirements and making necessary <br>updates according to the result of our customer meeting. | Everyone | 29.03.2022 @23.59|
 
