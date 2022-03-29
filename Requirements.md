@@ -128,8 +128,7 @@
 * 2.6.2 User passwords shall be stored in a database using SHA-256 hashing function.
 * 2.6.3 The system shall run frequent and regular backups.
 * 2.6.4 The system should be secure against malicious attacks. 
-* 2.6.5 Users shall be able to sell their products using a secure money transfer system.
-* 2.6.6 The website shall be able to work with up to date softwares.
+* 2.6.5 The website shall be able to work with up to date softwares.
     </details>
 <details>
     <summary> 2.7 Annotations</summary>
