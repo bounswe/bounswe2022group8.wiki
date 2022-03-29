@@ -26,3 +26,15 @@
 | 2 | 15 mins | Documentation | Created my timesheet for week 2 |
 
 </details>
+<details>
+    <summary> Week 3 </summary>
+
+| Week | Hours spent | Task Type | Task Description |
+|  :----:  |  :----:  |  :----:  |  :----:  |
+| 3 | 1.5 | Project Planning | Attended to [Meeting#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235) |
+| 3 | 30 mins | Research | Looking up previous years mockup and scenarios |
+| 3 | 2.5  | Design | Creating designs for the [first scenario](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User). ([related issue](https://github.com/bounswe/bounswe2022group8/issues/45))|
+| 3 | 15 mins | Documentation | Created my timesheet for week 3 |
+
+
+</details>
