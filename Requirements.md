@@ -1,18 +1,27 @@
 # Glossary 
-* **User/Content Creator**: A person who opens and uses the application or website as logged in.
-* **Guest**: A person who opens and uses the application or website without signing in.
-* **Tag**: A string which can be used to identify an art item or search for semantically related art items.
+* **User**: A person who opens and uses the application or website. A user can be registered or unregistered. 
+* **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in.
+* **Registered user**: A registered user is the user of the application or website who has previously registered.
+* **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
-* **Exhibition**: A special event containing a collection of art items belonging to either a single or multiple users.
-* **(Discussion) Forum**: A page where users discuss specific art items and/or art-related topics.
-* **Verified**: A specification granted to selected users based on the artistic value criteria.
-* **Level**: Each user belongs to a specific level group, levels are based on the user's interaction with the platform and popularity.
+* **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
+* **Tag**: A string which can be used to identify an art item or search for semantically related art items.
+* **Type**: A string that defines the category of the art item.
+* **Description**: An entry, statement that gives details about the art item, written by the owner of the work.
+* **Exhibition**: A special event containing a collection of art items belonging to either a single or multiple users. An exhibition can be hold either online or offline. An offline exhibition takes place in a physical location specified by the organizer of the exhibition, whereas an online exhibition takes place on the online platform.
+* **(Discussion) Forum**: A page where users discuss specific art items and/or art-related topics. (_will be updated_)
 * **Interaction**: A quality of users, measured by the number of comments/shares on the platform.
-* **Popularity**: A quality of users, measured by the number of followers, owned copyrighted items, and partaken art exhibitions.
+* **Level**: Each user belongs to a specific level group, levels are based on the user's _interaction_ with the platform.
+* **Popularity**: A quality of users, measured by the number of followers, owned copyrighted items, and partaken art exhibitions. (_then what is artistic value?_)
+* **Verified**: A specification granted to selected users based on the _artistic value_ criteria.
 * **User Interface**: User Interface (UI) is the space where interactions between users and the system occur.
-* **Comment**: A text or an image responding to an art item posted by the user/content creator.
-* **Profile**: A page with some information about that particular user/content creator.
+* **Comment**: A written remark expressing an opinion or reaction under an art item.
 * **Homepage**: Introductory page for a user when he logs in to the system. It includes artworks of followed users and personalized recommendations based on the activity history.
+* **Profile page**:  A page that gives information about the user. Profile page contains all the art items shared by the user. 
+* **Attendee**: A user who attends an online/offline exhibition.
+* **Collaborator**: A user who works jointly with other collaborators in an exhibition.
+* **Exhibition Organizer**: A user who organizes/publishes an online/offline exhibition. Exhibition organizer can change settings of the exhibition, and can invite other users as collaborators. An exhibition organizer can hold the exhibition solo or collaboratively with other users, who will be called as _collaborators_.
+* **Bid**: Making an offer for a copyrighted art item, offered for purchase by the owner of the item.
 
 
 
