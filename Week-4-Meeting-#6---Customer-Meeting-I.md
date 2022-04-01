@@ -2,7 +2,7 @@
 
 📅 **Date:** 23 March 2022 <br>
 📍 **Location:** Zoom <br>
-✏️ **Note Taker:** Karahan Sarıtaş & Furkan Keskin<br>
+✏️ **Note Taker:** Karahan Sarıtaş <br>
 ⌚ **Duration:** 1 hour 45 minutes <br>
 
 This meeting was a customer meeting held during the PS hours. Attendance was not mandatory. <br>
