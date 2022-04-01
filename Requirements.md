@@ -60,10 +60,8 @@
 * 1.1.3.5. Users shall be able to change visibility of their art items. If the visibility is set to private, then only the followers of the user shall be able to examine his art items.
 * 1.1.3.6. Users shall be able to mute or enable notifications.
 * 1.1.3.7. Users shall be able to create new tags.
-* 1.1.3.8. Users shall be able to send private messages to other users.
-* 1.1.3.9. Users shall be able to organize online/offline exhibitions. 
-* 1.1.3.10. Users shall be able to see their level based on their interaction in the application. Interaction shall be measured according to the number of comments and shares they did on the platform. (_are they allowed to see?_)
-* 1.1.3.11. Users shall be able to see their popularity metric based on the number of followers they have, copyrighted items, and art exhibitions they hold. (_are they allowed to see?_)
+* 1.1.3.8. Users shall be able to see their level based on their interaction in the application. Interaction shall be measured according to the number of comments and shares they did on the platform. (_are they allowed to see?_)
+* 1.1.3.9. Users shall be able to see their popularity metric based on the number of followers they have, copyrighted items, and art exhibitions they hold. (_are they allowed to see?_)
 
 </details>
    
@@ -75,6 +73,7 @@
 * 1.1.4.3. Users shall be able to like any art item. (_what about dislike?_)
 * 1.1.4.4. Users shall be able to make comments on art items. (_should we add like/dislike for comments_)
 * 1.1.4.5. Users shall be able to attend an online/offline exhibition.
+* 1.1.4.6. Users shall be able to send private message to other users.
  
 </details>
 
