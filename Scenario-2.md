@@ -56,17 +56,17 @@ Being a verified account holder and a constant user of the app, he logs into his
 
 ## Acceptance Criteria
 * He manages to log into his account. ([Requirement](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) 1.1.1.3)
-* User manages to add a new art item with his specific requirements such as being for sale. (Requirement ?, Requirement 1.2.4.1, Requirement 1.1.3.12)
+* User manages to add a new art item with his specific requirements such as being for sale. (Requirement ?, Requirement 1.2.4.1, Requirement 1.1.3.7)
 * He makes a copyright request during item addition. (Requirement 1.2.9.1)
-* He gets notification for the received offer.(Requirement 1.1.3.11)
+* He gets notification for the received offer.(Requirement 1.1.3.6)
 * He manages to accept the offer. (Requirement 1.2.4.1)
 * Users having bid on that painting receive a notification, to have a chance to raise the current offer. (Requirement 1.1.3.11, Requirement 1.2.4 ?)
 
 ### Requirements Mentioned Above
     * 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
     * 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists can sell their items via this platform.
-    * 1.1.3.11. Users shall be able to mute or enable notifications.
-    * 1.1.3.12. Users shall be able to create new tags
+    * 1.1.3.6. Users shall be able to mute or enable notifications.
+    * 1.1.3.7. Users shall be able to create new tags
     * 1.2.9.1 The system should be able to issue copyright claims on demand.
     * 1.2.1. Notification
     * 1.2.4. Payment System
