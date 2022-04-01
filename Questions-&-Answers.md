@@ -3,7 +3,7 @@ Here you can find our questions related to the requirement elicitations and answ
 #### 1. Are users allowed to create new tags?
 > Yes, users shall be allowed to create new tags provided that they exceed a certain level. Tags should be case insensitive.
 #### 2. What is the difference between _level_ and _popularity_ metrics?
-> Purpose of the _level_ system is to encourage people to interact with the community. _Level_ of a user can be calculated based on _number of artworks_ he shared and _number of comments_ he made. On the other hand, _popularity_ is evaluated when a user wants to have its account verified. Only the users who meets the _level_ criteria can apply for the verified accounts. _Popularity_ can be calculated based on the _number of comments_ on your art items, _number of copyrighted art items_ and _number of exhibitions_ participated.
+> Purpose of the _level_ system is to encourage people to interact with the community. _Level_ of a user can be calculated based on the _interaction_ within the community. _Interaction_ will be measured according to the _number of artworks_ he shared and _number of comments_ he made. On the other hand, _popularity_ is evaluated when a user wants to have its account verified. Only the users who meet the _level_ criteria can apply for the verified accounts. _Popularity_ can be calculated based on the _number of comments_ on your art items, _number of copyrighted art items_ and _number of exhibitions_ participated.
 #### 3. Is this a nonprofit application? Should we aim to make money from this application?
 > We aim to create a nonprofit art community platform. Features like premium membership are not appropriate. 
 #### 4. How should we deal with a selling operation?
