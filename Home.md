@@ -6,9 +6,8 @@ Welcome to the wiki page of Boğaziçi University SWE 2022 Group 8. This reposit
 We are Computer Engineering students in Boğaziçi University who are taking CMPE 352 course in Spring 2022 semester and are planning to take its follow-up course CMPE 451 in Fall 2022.
 
 ## Project Description 💻
-[Art Community Platform Project](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
 
-_to be continued_
+We are developing an online art community platform where users can share their art items, comment and discuss about them and make exhibitions solo or collaboratively. Our motivation is to provide both collaborative and single user activity. More details can be found here: [Art Community Platform Project](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
 
 
 ## Group Members 👨‍💻
@@ -26,11 +25,11 @@ _to be continued_
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 
 ## Communication Plan 💬
-Our plan and mediums to communicate with each other can be accessed from this page : [Our Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
+Our plan and mediums to communicate with each other can be accessed from this page: [Our Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 
 
 ## Personal Efforts 📝
-The work done by each team member for each week can be accessed from this page : [Weekly Personal Efforts](https://github.com/bounswe/bounswe2022group8/wiki/Weekly-Personal-Efforts)
+The work done by each team member for each week can be accessed from this page: [Weekly Personal Efforts](https://github.com/bounswe/bounswe2022group8/wiki/Weekly-Personal-Efforts)
 
 
 ## Meeting Notes 🗒️ 
@@ -42,11 +41,11 @@ You can access any of our meeting notes from the below links.
 * [Week 2 - Meeting Notes #4 🗒️  (13.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022))
 * [Week 3 - Meeting Notes #5 🗒️  (20.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235)
 * [Week 4 - Meeting Notes #6 🗒️  (23.03.2022)  Customer Meeting - I](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)
-*
+
 
 ## Research 🔍
 You can find our research findings on various topics throughout the semester.
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
 * [Research on Git](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)
 * [Research on Art Community Platforms 🎨](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms)
-*
+
