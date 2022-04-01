@@ -51,7 +51,7 @@
 
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
-|  1 | 1 hour 45 mins        |  PS. Weekly Meeting | [PS/weekly meeting] (https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)  |
+|  1 | 1 hour 45 mins        |  PS. Weekly Meeting | [PS/weekly meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)  |
 
 </details>
 
