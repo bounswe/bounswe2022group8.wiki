@@ -34,7 +34,7 @@
 <summary> 1.1.1. Registration/Login </summary>
 
 
-* 1.1.1.1. Users shall be able to sign up for the application using their first name, last name, e-mail, username and password. E-mail and username shall be unique for each account. 
+* 1.1.1.1. Users shall be able to sign up for the application using their e-mail, username and password. E-mail and username shall be unique for each account. 
 * 1.1.1.2. Users should be able to sign up with their Google accounts. 
 * 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
 * 1.1.1.4. Users shall be able to safely log out.
@@ -46,7 +46,9 @@
 <details>
 <summary>  1.1.2. Guest Users</summary>
 
-* 1.1.2.1. Guests shall be able to examine the art items on the website, read the comments and discussion in the forum without having to create an account.
+* 1.1.2.1. Guests shall be able to view the publicly visible art items on the platform.
+* 1.1.2.2. Guests shall be able to read the comments.
+* 1.1.2.3. Guests shall be able to view other users' profiles.
 </details>
 
 <details>
