@@ -28,22 +28,31 @@
 # Requirements
 
 # 1. Functional Requirements
+ ### 1.1. User Requirements
+   
 <details>
-    <summary> 1.1. User Requirements</summary>
-    
-* 1.1.1. Registration and Login
-    * 1.1.1.1. Users shall be able to sign up for the application using their first name, last name, e-mail, username and password. E-mail and username shall be unique for each account. 
-    * 1.1.1.2. Users should be able to sign up with their Google accounts. 
-    * 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
-    * 1.1.1.4. Users shall be able to safely log out.
-    * 1.1.1.5. Users shall be able to reset their passwords when logged in.
-    * 1.1.1.6. Users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
-    * 1.1.1.7. Users shall be able to safely delete their accounts. The deletion procedure should give a limited amount of time for the user to recover his account. Within this interval, data of the user activity shall be preserved. 
+<summary> 1.1.1. Registration/Login </summary>
 
-* 1.1.2. Guests
-    * 1.1.2.1. Guests shall be able to examine the art items on the website, read the comments and discussion in the forum without having to create an account.
-* 1.1.3. Profile Management
-    * 1.1.3.1. Users shall be able to enrich their profile by providing a short description, location, profile picture, website link, and Twitter link.
+
+* 1.1.1.1. Users shall be able to sign up for the application using their first name, last name, e-mail, username and password. E-mail and username shall be unique for each account. 
+* 1.1.1.2. Users should be able to sign up with their Google accounts. 
+* 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
+* 1.1.1.4. Users shall be able to safely log out.
+* 1.1.1.5. Users shall be able to reset their passwords when logged in.
+* 1.1.1.6. Users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
+* 1.1.1.7. Users shall be able to safely delete their accounts. The deletion procedure should give a limited amount of time for the user to recover his account. Within this interval, data of the user activity shall be preserved. 
+</details>
+
+<details>
+<summary>  1.1.2. Guest Users</summary>
+
+* 1.1.2.1. Guests shall be able to examine the art items on the website, read the comments and discussion in the forum without having to create an account.
+</details>
+
+<details>
+<summary> 1.1.3. Profile Management</summary>
+
+* 1.1.3.1. Users shall be able to enrich their profile by providing a short description, location, profile picture, website link, and Twitter link.
     * 1.1.3.2. Users shall be able to set which information is visible to the public in their profile.
     * 1.1.3.3. Users shall be able to follow other users. They shall be able to see the users they follow and users they are followed by.
     * 1.1.3.4. Users shall be able to set their visibility to public or private anytime they want. Visibility determines if the profile of a user can be seen by other users. Users with private profiles shall be able to benefit from other features of the application as users with public profiles.
@@ -55,36 +64,73 @@
     * 1.1.3.12. Users shall be able to create new tags.
     * 1.1.3.13. Users shall be able to send private messages to other users.
     * 1.1.3.14. Users shall be able to arrange exhibitions collaboratively with others. 
+</details>
+   
+<details>
+<summary> 1.1.4. User Interaction </summary>
 
-    </details>
+</details>
+
+### 1.2. System Requirements
+    
+<details>
+<summary> 1.2.1. Notification </summary>
+
+* 1.2.1.1. Artists should notify their followers via this platform about physical exhibitions they open.
+</details>
 
 <details>
-    <summary> 1.2. System Requirements</summary>
-    
-* 1.2.1. Notification
-    * 1.2.1.1. Artists should notify their followers via this platform about physical exhibitions they open.
-* 1.2.2. Search
-    * 1.2.2.1. The system should allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
-    * 1.2.2.2. Text used in titles and the body of the entries in the discussion forums can be searchable semantically.
-* 1.2.3. Recommendation
-    * 1.2.3.1. The platform should also track users’ activities, and based on the history, the platform may recommend similar artworks or artists of the users’ interests.
-    * 1.2.3.2. The platform should recommend any other events of the users’ interests based on their geotag history.
-* 1.2.4. Payment System
-    * 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists can sell their items via this platform.
-    * 1.2.4.2  The system shall offer a payment system that enables artists to sell their works.
-* 1.2.5. Verification 
-    * 1.2.5.1  If the artist claim for a verified account, the system should verify them based on its artistic values that contribute to the platform.
-* 1.2.6. Location 
-    * 1.2.6.1. The system shall be able to track users' locations.
-    * 1.2.6.2  The system should be able to keep and process users' location history
-* 1.2.7. Annotation
-    * 1.2.7.1 The system shall provide an annotation system with text or images for users.
+<summary> 1.2.2. Search </summary>
+
+* 1.2.2.1. The system should allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
+* 1.2.2.2. Text used in titles and the body of the entries in the discussion forums can be searchable semantically.
+</details>
+
+<details>
+<summary> 1.2.3. Recommendation </summary>
+
+* 1.2.3.1. The platform should also track users’ activities, and based on the history, the platform may recommend similar artworks or artists of the users’ interests.
+* 1.2.3.2. The platform should recommend any other events of the users’ interests based on their geotag history.
+</details>
+
+<details>
+<summary> 1.2.4. Payment System </summary>
+
+* 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists can sell their items via this platform.
+* 1.2.4.2  The system shall offer a payment system that enables artists to sell their works.
+</details>
+
+<details>
+<summary> 1.2.5. Verification </summary> 
+
+* 1.2.5.1  If the artist claim for a verified account, the system should verify them based on its artistic values that contribute to the platform.
+</details>
+
+<details>
+<summary> 1.2.6. Location </summary> 
+
+* 1.2.6.1. The system shall be able to track users' locations.
+* 1.2.6.2  The system should be able to keep and process users' location history.
+</details>
+
+<details>
+<summary>  1.2.7. Annotation </summary>
+
+* 1.2.7.1 The system shall provide an annotation system with text or images for users.
     * 1.2.7.2  Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
-* 1.2.8. Level System
-    * 1.2.8.1 System shall provide a level-based system to users according to their interactions and popularity.
-* 1.2.9. Copyright Requirements 
-    * 1.2.9.1 The system should be able to issue copyright claims on demand.
-    </details>
+</details>
+<details>
+<summary>  1.2.8. Level System </summary>
+
+* 1.2.8.1 System shall provide a level-based system to users according to their interactions and popularity.
+</details>
+
+<details>
+     <summary> 1.2.9. Copyright Requirements </summary> 
+
+* 1.2.9.1 The system should be able to issue copyright claims on demand.
+
+</details>
 
 # 2. Non-Functional Requirements
 <details>
@@ -93,26 +139,26 @@
 * 2.1.1 The system is mainly a web application with necessary API implementations.
 * 2.1.2 The system shall also have a native Android application that supports the same functionalities.
 
-    </details>
+</details>
 <details>
     <summary> 2.2 Performance</summary>
     
 * 2.2.1 The system shall respond to requests within 2 seconds (Except possibly at the payment stage).
 * 2.2.2 The system should support up to 5000 requests per second.
 
-    </details>
+</details>
 <details>
     <summary> 2.3 Accessibility</summary>
     
 * 2.3.1 The system shall be accessible on Android Platforms and web platforms.
 * 2.3.2 The system shall be compatible with popular Android Platforms and popular web platforms.
 * 2.3.3 The systems UI shall be accessible by any user regardless of any disability.
-    * 2.3.3.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
-    * 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy.
-    * 2.3.3.3. The interface should resize itself automatically according to the screen size of users' devices.
-    * 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness.
+* 2.3.3.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
+* 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy.
+* 2.3.3.3. The interface should resize itself automatically according to the screen size of users' devices.
+* 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness.
 
-    </details>
+</details>
 <details>
     <summary> 2.4 Availability</summary>
 
@@ -122,14 +168,14 @@
 * 2.4.4 The system shall have 99% of uptime.
 * 2.4.5 In the case of an unexpected error, the system should recover in under 1 hour.
 
-    </details>
+</details>
 <details>
     <summary> 2.5 Privacy</summary>
 
 * 2.5.1 The project shall follow the rules defined by GDPR/KVKK.
 * 2.5.2 The system shall secure the private data of users, such as their contact and payment method, according to the law of the protection of personal data.
 * 2.5.3 The copyright of artwork published should be protected. 
-    </details>
+</details>
 <details>
     <summary> 2.6 Security</summary>
 
@@ -138,7 +184,8 @@
 * 2.6.3 The system shall run frequent and regular backups.
 * 2.6.4 The system should be secure against malicious attacks. 
 * 2.6.5 The website shall be able to work with up to date softwares.
-    </details>
+</details>
+
 <details>
     <summary> 2.7 Annotations</summary>
 
