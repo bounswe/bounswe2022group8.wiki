@@ -44,5 +44,15 @@
 |  3 | 30  minutes     | Personal Effort | Tracking and entering the weekly personal effort to the wiki |
 |  3 | 1.5  hours | Problem Session | Joining the problem session |
 
+</details>
+
+<details>
+    <summary> Week 4 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+|  1 | 1 hour 45 mins        |  PS. Weekly Meeting | [PS/weekly meeting] (https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)  |
 
 </details>
+
+
