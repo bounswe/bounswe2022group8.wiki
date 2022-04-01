@@ -54,22 +54,39 @@
 <details>
 <summary> 1.1.3. Profile Management</summary>
 
-* 1.1.3.1. Users shall be able to enrich their profile by providing a short description, location, profile picture, website link, and Twitter link.
-    * 1.1.3.2. Users shall be able to set which information is visible to the public in their profile.
-    * 1.1.3.3. Users shall be able to follow other users. They shall be able to see the users they follow and users they are followed by.
-    * 1.1.3.4. Users shall be able to set their visibility to public or private anytime they want. Visibility determines if the profile of a user can be seen by other users. Users with private profiles shall be able to benefit from other features of the application as users with public profiles.
-    * 1.1.3.5. Users shall be able to see their activity history. Activity history shall include art items they clicked on to examine, liked, or shared and posts they've read on discussion forums.
-    * 1.1.3.6. Users shall be able to see their level based on their interaction in the application. Interaction shall be measured according to the number of comments and shares they did on the platform.
-    * 1.1.3.7. Users shall be able to see their popularity metric based on the number of followers they have, copyrighted items, and art exhibitions they hold.
-    * 1.1.3.8. Users shall be able to recognize as a verified account if their **artistic values** are enough, on-demand. (?)
-    * 1.1.3.11. Users shall be able to mute or enable notifications.
-    * 1.1.3.12. Users shall be able to create new tags.
-    * 1.1.3.13. Users shall be able to send private messages to other users.
-    * 1.1.3.14. Users shall be able to arrange exhibitions collaboratively with others. 
+* 1.1.3.1. Users shall be able to add short descriptions about themselves to their profile page.
+* 1.1.3.2. Users shall be able to change their profile picture.
+* 1.1.3.3. Users shall be able to provide name, surname, age and location.
+* 1.1.3.5. Users shall be able to change visibility of their art items. If the visibility is set to private, then only the followers of the user shall be able to examine his art items.
+* 1.1.3.6. Users shall be able to mute or enable notifications.
+* 1.1.3.7. Users shall be able to create new tags.
+* 1.1.3.8. Users shall be able to send private messages to other users.
+* 1.1.3.9. Users shall be able to organize online/offline exhibitions. 
+* 1.1.3.10. Users shall be able to see their level based on their interaction in the application. Interaction shall be measured according to the number of comments and shares they did on the platform. (_are they allowed to see?_)
+* 1.1.3.11. Users shall be able to see their popularity metric based on the number of followers they have, copyrighted items, and art exhibitions they hold. (_are they allowed to see?_)
+
 </details>
    
 <details>
 <summary> 1.1.4. User Interaction </summary>
+
+* 1.1.4.1. Users shall be able to follow other users. 
+* 1.1.4.2. Users shall be able to upload and share art items.
+* 1.1.4.3. Users shall be able to like any art item. (_what about dislike?_)
+* 1.1.4.4. Users shall be able to make comments on art items. (_should we add like/dislike for comments_)
+* 1.1.4.5. Users shall be able to attend an online/offline exhibition.
+ 
+</details>
+
+<details>
+<summary> 1.1.5. Exhibitions </summary>
+
+* 1.1.5.1. Users shall be able to organize online or physical exhibitions.
+* 1.1.5.2. Exhibition organizers shall be able to add other users as collaborator to the exhibition.
+* 1.1.5.3. Users shall be able to participate in an exhibition as a content creator.
+* 1.1.5.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
+* 1.1.5.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition.
+* 1.1.5.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
 
 </details>
 
@@ -78,21 +95,21 @@
 <details>
 <summary> 1.2.1. Notification </summary>
 
-* 1.2.1.1. Artists should notify their followers via this platform about physical exhibitions they open.
+* 1.2.1.1. Artists shall be able to notify their followers via this platform about online/offline exhibitions they open.
 </details>
 
 <details>
 <summary> 1.2.2. Search </summary>
 
-* 1.2.2.1. The system should allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
-* 1.2.2.2. Text used in titles and the body of the entries in the discussion forums can be searchable semantically.
+* 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
+* 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
 </details>
 
 <details>
 <summary> 1.2.3. Recommendation </summary>
 
-* 1.2.3.1. The platform should also track users’ activities, and based on the history, the platform may recommend similar artworks or artists of the users’ interests.
-* 1.2.3.2. The platform should recommend any other events of the users’ interests based on their geotag history.
+* 1.2.3.1. The platform shall track users’ activities, and based on the history, the platform may recommend similar artworks or artists of the users’ interests.
+* 1.2.3.2. The platform shall recommend any other events of the users’ interests based on their geotag history.
 </details>
 
 <details>
@@ -119,12 +136,13 @@
 <summary>  1.2.7. Annotation </summary>
 
 * 1.2.7.1 The system shall provide an annotation system with text or images for users.
-    * 1.2.7.2  Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
+* 1.2.7.2  Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
 </details>
 <details>
 <summary>  1.2.8. Level System </summary>
 
-* 1.2.8.1 System shall provide a level-based system to users according to their interactions and popularity.
+* 1.2.8.1. System shall provide a level-based system to users according to their interaction with the community.
+* 1.2.8.2. System shall measure the interaction of a user based on the _number of art items_ shared by the user and _number of comments_ made by him.
 </details>
 
 <details>
