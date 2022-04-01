@@ -44,3 +44,15 @@
  |  Learning | Attended PS. | 1 hour 30 minutes |
 
 </details>
+
+<details>
+    <summary> Week 4 </summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+| Requirements Elicitation | Made contributions to the [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) section.<br> Expanded the glossary and added new requirements. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/35) |  3 hours |
+ | Requirements Elicitation | Modified the [Questions&Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) section in order to <br> reflect the outcomes of our [customer meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I). Related [issue](https://github.com/bounswe/bounswe2022group8/issues/30)|  2 hours |
+| Project Planning & PS | Attended PS. Before the meeting with the customer, we held our weekly meeting.  | 1 hour 45 minutes |
+| Meeting Notes | Documented the meeting notes for Week 4 Meeting [#6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I). <br>Meeting Notes can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I). Related [issue](https://github.com/bounswe/bounswe2022group8/issues/46) | 30 minutes|
+
+</details>
