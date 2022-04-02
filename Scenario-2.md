@@ -60,7 +60,7 @@ Being a verified account holder and a constant user of the app, he logs into his
 * He makes a copyright request during item addition. (Requirement 1.2.9.1)
 * He gets notification for the received offer.(Requirement 1.1.3.6)
 * He manages to accept the offer. (Requirement 1.2.4.1)
-* Users having bid on that painting receive a notification, to have a chance to raise the current offer. (Requirement 1.1.3.11, Requirement 1.2.4 ?)
+* Users having bid on that painting receive a notification, to have a chance to raise the current offer. (Requirement 1.1.3.6, Requirement 1.2.4 ?)
 
 ### Requirements Mentioned Above
     * 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
