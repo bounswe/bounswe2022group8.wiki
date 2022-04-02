@@ -1,7 +1,7 @@
 # Karahan Sarıtaş
 
 <details>
-    <summary> Week 1 </summary>
+    <summary> Week 1 (01.03.22 - 08.03.22) </summary>
 
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
@@ -18,7 +18,7 @@
 </details>
 
 <details>
-    <summary> Week 2 </summary>
+    <summary> Week 2 (08.03.22 - 15.03.22) </summary>
 
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
@@ -33,7 +33,7 @@
 </details>
 
 <details>
-    <summary> Week 3 </summary>
+    <summary> Week 3 (15.03.22 - 22.03.22)</summary>
 
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
@@ -46,13 +46,27 @@
 </details>
 
 <details>
-    <summary> Week 4 </summary>
+    <summary> Week 4 (22.03.22 - 29.03.22)</summary>
 
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
-| Requirements Elicitation | Made contributions to the [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) section.<br> Expanded the glossary and added new requirements. Related issues: [#21](https://github.com/bounswe/bounswe2022group8/issues/21), [#35](https://github.com/bounswe/bounswe2022group8/issues/35) |  3 hours |
+| Requirements Elicitation | Made contributions to the [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) section.<br> Expanded the glossary and added new requirements. Related issues: [#21](https://github.com/bounswe/bounswe2022group8/issues/21), [#35](https://github.com/bounswe/bounswe2022group8/issues/35) |  30 minutes |
  | Requirements Elicitation | Modified the [Questions&Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) section in order to <br> reflect the outcomes of our [customer meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I). Related [issue](https://github.com/bounswe/bounswe2022group8/issues/30)|  2 hours |
 | Project Planning & PS | Attended PS. Before the meeting with the customer, we held our weekly meeting.  | 1 hour 45 minutes |
 | Meeting Notes | Documented the meeting notes for Week 4 Meeting [#6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I). <br>Meeting Notes can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I). Related [issue](https://github.com/bounswe/bounswe2022group8/issues/46) | 30 minutes|
 
 </details>
+
+<details>
+   <summary> Week 5 (29.03.22 - 05.04.22)</summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+| Requirements Elicitation | Added new articles to [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) section and updated some of the existing requirements.<br> Expanded the glossary and added new requirements. Related issues: [#21](https://github.com/bounswe/bounswe2022group8/issues/21), [#35](https://github.com/bounswe/bounswe2022group8/issues/35) |  3 hours |
+ | Requirements Elicitation | Added new questions to the [Questions&Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) section that we asked in the PS. |  30 minutes |
+| PS | Attended PS. Asked further questions to the customer for requirements elicitation phase.  | 1 hour 30 minutes |
+| Project Planning | Attended weekly meeting. We discussed about how we will be designing our use case diagram, <br>class diagram and sequence diagram. Meeting notes can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237).  | 2 hour 30 minutes|
+| Software Design | Designed use case diagram using Lucidchart, <br>in accord with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/47) | 6 hours |
+
+
+</detail>
