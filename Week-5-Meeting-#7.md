@@ -24,11 +24,11 @@
 
 # Discussion
 1. We went over the Software Design assignment document.
-2. We discussed about the projects classes and what fields should they have for the class diagram.
-3. We discussed and decided on how the level system should work with what level unlocks which features for the user. 
+2. We discussed about the projects classes and what fields they should have for the class diagram.
+3. We discussed and decided how the level system should work, which level unlocks which features for the user.
 4. We discussed about use case diagrams and which user types shall be able to use which task.
 5. We decided on which platform(s) to draw the use case, class and sequence diagrams.
-6. We discussed about what scenarios and interactions to showcase on the sequence diagram.
+6. We discussed which scenarios and interactions should be represented in the sequence diagram.
 7. We talked about the requirements and decided that we should work on them after the assignment is over. 
 
 # Action Items
