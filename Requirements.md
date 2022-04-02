@@ -24,7 +24,7 @@
 * **Bid**: Making an offer for a copyrighted art item, offered for purchase by the owner of the item.
 * **Password**: A string that allows registered users to log in their accounts. It is essential for security and uniqueness of accounts.
 * **Annotation**: A Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.
-* **Notification**: A message that notifies a user when another user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user or an art item of the user is sold. In accordance with the recommendation algorithm, the system can also send notifications to users.
+* **Notification**: A message that notifies a user when another user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user or an art item of the user is sold. In accordance with the recommendation algorithm, the system may also send notifications to users.
 
 
 
