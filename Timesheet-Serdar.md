@@ -61,6 +61,6 @@
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
 |  5 | 2 hours 30 minutes  | Weekly Meeting | [Week 5 Meeting #7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)|
-|  5 | 5 hours  | Course Study | Studying the subjects that covers starting from 15.03.2022 lectures till 29.03.2022  |
+|  5 | 5 hours  | Course Study | Studying the subjects that cover lectures starting from 15.03.2022 till 29.03.2022  |
 
 </details>
