@@ -1,7 +1,8 @@
 # Glossary 
 * **User**: A person who opens and uses the application or website. A user can be registered or unregistered. 
-* **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in.
-* **Registered user**: A registered user is the user of the application or website who has previously registered.
+* **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a level 0 user.
+* **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a level 1 user.
+* **Active User**: An active user is a user who can sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item in addition to what a registered user can do. It can also be referred to as a level 2 user.
 * **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
@@ -22,7 +23,7 @@
 * **Collaborator**: A user who works jointly with other collaborators in an exhibition.
 * **Exhibition Organizer**: A user who organizes/publishes an online/offline exhibition. Exhibition organizer can change settings of the exhibition, and can invite other users as collaborators. An exhibition organizer can hold the exhibition solo or collaboratively with other users, who will be called as _collaborators_.
 * **Bid**: Making an offer for a copyrighted art item, offered for purchase by the owner of the item.
-* **Username**: A string that allows registered users to log in their accounts. It will be publicly visible to other users and shall be be unique.
+* **Username**: A string that allows registered users to log in their accounts. It will be publicly visible to other users and shall be unique.
 * **Password**: A string that allows registered users to log in their accounts. It is essential for security and uniqueness of accounts.
 * **Annotation**: A Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.
 * **Notification**: A message that notifies a user when another user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user, an art item of the user is sold or an art item removal is requested to the user. In accordance with the recommendation algorithm, the system may also send notifications to users.
