@@ -24,3 +24,15 @@
 | 1 | 3   | Communication| Project and task planning with my teammates |
 
 </details>
+
+<details>
+    <summary> Week 3 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+| 1 | 1   | Research     | Searching for previous year's projects|
+| 1 | 1   | Studying     | Course material and PS|
+| 1 | 2   | Designing    | Collaboratively designing scenario 2|
+| 1 | 1.5   | Communication| Project and task planning with my teammates |
+
+</details>
