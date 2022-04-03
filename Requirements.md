@@ -115,16 +115,17 @@
 </details>
 
 <details>
-<summary> 1.2.4. Payment System </summary>
+<summary> 1.2.4. Bidding System </summary>
 
-* 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists can sell their items via this platform.
-* 1.2.4.2  The system shall offer a payment system that enables artists to sell their works.
+* 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists who are in level of 2, called active user, can sell their items via this platform.
+* 1.2.4.2  In offers page, offers of artists who are in level of 1,called registered users, are ordered in descending order.
 </details>
 
 <details>
 <summary> 1.2.5. Verification </summary> 
 
-* 1.2.5.1  If the artist claim for a verified account, the system should verify them based on its artistic values that contribute to the platform.
+* 1.2.5.1  If the artist claim for a verified account, the system,moderator, should verify them based on its artistic values that contribute to the platform, which is indicated as popularity.Popularity criteria are number of followers of the artist, number of exhibitions held by the artist, and number of copyrighted items of the artist.
+
 </details>
 
 <details>
@@ -145,6 +146,9 @@
 
 * 1.2.8.1. System shall provide a level-based system to users according to their interaction with the community.
 * 1.2.8.2. System shall measure the interaction of a user based on the _number of art items_ shared by the user and _number of comments_ made by him.
+* 1.2.8.3. Artists shall obtain extra abilities according to their level.
+  * 1.2.8.3.1. Level 0, guest user, shall search and view comments, art items, and user profiles. Level 1, registered user, shall comment, post an art item, follow, like(?), send a private message, delete his/her art item, attend exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest use. Level 2, active user, shall add new custom tags, get copyright for art items, hold exhibition, sell art items and submit a ticket to the system regarding a copyright issue.
+
 </details>
 
 <details>
