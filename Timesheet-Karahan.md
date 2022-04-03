@@ -66,7 +66,8 @@
  | Requirements Elicitation | Added new questions to the [Questions&Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) section that we asked in the PS. |  30 minutes |
 | PS | Attended PS. Asked further questions to the customer for requirements elicitation phase.  | 1 hour 30 minutes |
 | Project Planning | Attended weekly meeting. We discussed about how we will be designing our use case diagram, <br>class diagram and sequence diagram. Meeting notes can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237).  | 2 hour 30 minutes|
-| Software Design | Designed use case diagram using Lucidchart, <br>in accord with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/47) | 7 hours |
+| Software Design | Contributed to the _use case diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/47) | 7 hours |
+| Software Design | Contributed to the _class diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/49) | 45 minutes |
 
 
 </detail>
