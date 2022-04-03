@@ -51,8 +51,16 @@
 
 | Week | Hours spent         | Task Type| Task Description |
 |  :----: |  :----:        |  :----:   |  :----: |
-|  1 | 1 hour 45 mins        |  PS. Weekly Meeting | [PS/weekly meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)  |
+|  4 | 1 hour 45 mins        |  PS. Weekly Meeting | [PS/weekly meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)  |
 
 </details>
 
+<details>
+    <summary> Week 5 </summary>
 
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+|  5 | 2 hours 30 minutes  | Weekly Meeting | [Week 5 Meeting #7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)|
+|  5 | 5 hours  | Course Study | Studying the subjects that covers starting from 15.03.2022 lectures till 29.03.2022  |
+
+</details>
