@@ -147,7 +147,7 @@
 * 1.2.8.1. System shall provide a level-based system to users according to their interaction with the community.
 * 1.2.8.2. System shall measure the interaction of a user based on the _number of art items_ shared by the user and _number of comments_ made by him.
 * 1.2.8.3. Artists shall obtain extra abilities according to their level.
-  * 1.2.8.3.1. Level 0, guest user, shall search and view comments, art items, and user profiles. Level 1, registered user, shall comment, post an art item, follow, like(?), send a private message, delete his/her art item, attend exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest use. Level 2, active user, shall add new custom tags, get copyright for art items, hold exhibition, sell art items and submit a ticket to the system regarding a copyright issue.
+  * 1.2.8.3.1. Level 0, guest user, shall search and view comments, art items, and user profiles. Level 1, registered user, shall comment, post an art item, follow, like(?), send a private message, delete his/her art item, attend exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest user. Level 2, active user, shall add new custom tags, get copyright for art items, hold exhibition, sell art items and submit a ticket to the system regarding a copyright issue in addition to actions of registered user.
 
 </details>
 
