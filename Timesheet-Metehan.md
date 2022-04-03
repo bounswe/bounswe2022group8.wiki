@@ -36,3 +36,14 @@
 | 1 | 1.5   | Communication| Project and task planning with my teammates |
 
 </details>
+
+<details>
+    <summary> Week 4 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+| 1 | 1   | Studying     | Course material and PS|
+| 1 | 1   | Requirements and Questions | Thinking about our missing points|
+| 1 | 0.5   | Communication| Reading meeting notes |
+
+</details>
