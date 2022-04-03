@@ -45,7 +45,7 @@
 
 | Week | Hours spent | Task Type | Task Description |
 |  :----:  |  :----:  |  :----:  |  :----:  |
-| 3 | 30 mins | Studying | Reading and catching up with [Week 4 Customer Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I) |
+| 3 | 30 mins | Study| Reading and catching up with [Week 4 Customer Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I) |
 
 
 
