@@ -52,7 +52,7 @@
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
-|  4       | Project Planning|  Attending weekly meetings on discord |
+|  4.5       | Project Planning|  Attending weekly meetings on discord |
 |  1.5         |  PS  | Attending PS |
 | 4        |  Software Design  | Contribution to Class Diagram as discussed in the meeting [related issue ](https://github.com/bounswe/bounswe2022group8/issues/49)|
 |  1        |   Software Design and Requirement Elicitation | Review Use Case Diagram to add missing requirements.[issue for requirements](https://github.com/bounswe/bounswe2022group8/issues/33) |
