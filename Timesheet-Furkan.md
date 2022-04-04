@@ -42,3 +42,18 @@
 
 </details>
 
+<details>
+     <summary> Week 4 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+|  4 |  1 hour 45 minutes |  Project Planning |  Attended PS. Asked questions to the Customer and took notes. Also attended our [weekly meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I) before meeting the customer. |
+|  4 |  30 minutes  |  Requirements Elicitation  |  Added new terms to glossary. |
+
+
+
+
+
+</details>
+
+
