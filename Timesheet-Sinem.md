@@ -31,8 +31,31 @@
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
 |  1.5       | Project Planning|  Attending weekly meetings on discord |
-|  1.5        |  PS  | Attending PS for the customer meeting|
+|  1         |  PS  | Attending PS |
 | 30 minutes        |  Scenarios & Mockups  | Review and contribution for the [third scenario](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3). (related [issue](https://github.com/bounswe/bounswe2022group8/issues/40)) |
 |  2        |   Mockups | Creating visual material for the third scenario. |
+
+</details>
+
+<details>
+    <summary> Week 4 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|  45 minutes       | Project Planning|  Holding weekly meeting on PS |
+|  1        |  PS  | Attending PS for the customer meeting|
+
+</details>
+
+<details>
+    <summary> Week 5 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|  4       | Project Planning|  Attending weekly meetings on discord |
+|  1.5         |  PS  | Attending PS |
+| 4        |  Software Design  | Contribution to Class Diagram as discussed in the meeting [related issue ](https://github.com/bounswe/bounswe2022group8/issues/49)|
+|  1        |   Software Design and Requirement Elicitation | Review Use Case Diagram to add missing requirements.[issue for requirements](https://github.com/bounswe/bounswe2022group8/issues/33) |
+
 
 </details>
