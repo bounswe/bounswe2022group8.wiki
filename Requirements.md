@@ -2,7 +2,7 @@
 * **User**: A person who opens and uses the application or website. A user can be registered or unregistered. 
 * **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a level 0 user.
 * **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a level 1 user.
-* **Active User**: An active user is a user who can sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item in addition to what a registered user can do. It can also be referred to as a level 2 user.
+* **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a level 2 user.
 * **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
@@ -26,13 +26,13 @@
 * **Username**: A string that allows registered users to log in their accounts. It will be publicly visible to other users and shall be unique.
 * **Password**: A string that allows registered users to log in their accounts. It is essential for security and uniqueness of accounts.
 * **Annotation**: A Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.
-* **Notification**: A message that notifies a user when another user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user, an art item of the user is sold or an art item removal is requested to the user. In accordance with the recommendation algorithm, the system may also send notifications to users.
+* **Notification**: A message that notifies a registered user when another registered user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user, an art item of the user is sold or an art item removal is requested to the user. In accordance with the recommendation algorithm, the system may also send notifications to users.
 * **UserID**: Unique identification numbers of users appearing in the system.
-* **Transaction**: Exchange of art item(s) and money based on trust between two registered or active users. 
-* **Ticket**: A request sent to an admin for help with a problem with copyright or transaction issues. 
-* **Message**: A piece of information that a user sends to another user through chatting system. When a message is sent, message receiver gets a notification. Only registered or active users can send messages.
+* **Transaction**: Exchange of art item(s) and money based on trust between two active users. 
+* **Ticket**: A request sent to an admin for help with a problem with copyright or transaction issues by an active user. 
+* **Message**: A piece of information that a registered user sends to another registered user through chatting system. When a message is sent, message receiver gets a notification. 
 * **Chat**: User-to-user messaging interface that also keeps track of conversation history.
-* **Follower**: A registered or active user following another user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
+* **Follower**: A registered user following another registered user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
 
 
 # Requirements
