@@ -28,7 +28,11 @@
 * **Annotation**: A Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.
 * **Notification**: A message that notifies a user when another user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user, an art item of the user is sold or an art item removal is requested to the user. In accordance with the recommendation algorithm, the system may also send notifications to users.
 * **UserID**: Unique identification numbers of users appearing in the system.
-
+* **Transaction**: Exchange of art item(s) and money based on trust between two registered or active users. 
+* **Ticket**: A request sent to an admin for help with a problem with copyright or transaction issues. 
+* **Message**: A piece of information that a user sends to another user through chatting system. When a message is sent, message receiver gets a notification. Only registered or active users can send messages.
+* **Chat**: User-to-user messaging interface that also keeps track of conversation history.
+* **Follower**: A registered or active user following another user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
 
 
 # Requirements
