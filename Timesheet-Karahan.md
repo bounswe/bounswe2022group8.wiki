@@ -65,9 +65,11 @@
 | Requirements Elicitation | Added new articles to [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) section and updated some of the existing requirements.<br> Expanded the glossary and added new requirements. Related issues: [#21](https://github.com/bounswe/bounswe2022group8/issues/21), [#35](https://github.com/bounswe/bounswe2022group8/issues/35) |  3 hours |
  | Requirements Elicitation | Added new questions to the [Questions&Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) section that we asked in the PS. |  30 minutes |
 | PS | Attended PS. Asked further questions to the customer for requirements elicitation phase.  | 1 hour 30 minutes |
-| Project Planning | Attended weekly meeting. We discussed about how we will be designing our use case diagram, <br>class diagram and sequence diagram. Meeting notes can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237).  | 2 hour 30 minutes|
-| Software Design | Contributed to the _use case diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/47) | 7 hours |
-| Software Design | Contributed to the _class diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/49) | 45 minutes |
+| Project Planning | Attended weekly meeting-7. We discussed about how we will be designing our use case diagram, <br>class diagram and sequence diagram. Meeting notes can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237).  | 2 hour 30 minutes|
+| Software Design | Contributed to the _use case diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/47) | 10 hours |
+| Software Design | Contributed to the _class diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/49) | 6 hours |
+| Software Design | Contributed to the _sequence diagram_ using Lucidchart,<br> worked on _Making a comment_ use case. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/50) | 3 hours |
 
+Overall, whole software design procedure took unexpected amount of time and effort. 
 
 </detail>
