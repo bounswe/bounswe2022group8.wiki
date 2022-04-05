@@ -39,3 +39,13 @@
 |2        | Reviewing the use case diagram| Everybody | 06.04.2022 @17:00|
 |3        | Reviewing the class diagram| Everybody | 06.04.2022 @17:00|
 |4        | Creating, finalizing, and reviewing the sequence diagram| Everybody | 06.04.2022 @17:00|
+|5| Creating sequence diagram for signing up| Dogukan Turksoy| 06.04.2022 @17.00|
+|6| Creating sequence diagram for signing in| Sena Mumcu| 06.04.2022 @17.00|
+|7| Creating sequence diagram for following a user| Furkan Keskin| 06.04.2022 @17.00|
+|8| Creating sequence diagram for sharing an art item | Serdar Akol| 06.04.2022 @17.00|
+|9| Creating sequence diagram for commenting on art item| Karahan Saritas| 06.04.2022 @17.00|
+|10| Creating sequence diagram for bidding for an art item| Elif Bayraktar| 06.04.2022 @17.00|
+|11| Creating sequence diagram for sending a private message| Metehan Dundar| 06.04.2022 @17.00|
+|12| Creating sequence diagram for creating a copyright ticket| Hebun Simsek| 06.04.2022 @17.00|
+|13| Creating sequence diagram for creating an exhibition| Sinem Kocoglu| 06.04.2022 @17.00|
+|14| Creating sequence diagram for resetting password | Mustafa Cihan| 06.04.2022 @17.00|
