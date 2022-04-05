@@ -43,3 +43,26 @@
 |5 minutes | Documentation| Edited my personal timesheet for week 3|
 
 </details>
+
+<details>
+    <summary> Week 4 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+
+
+</details>
+
+<details>
+    <summary> Week 5 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|  1 hour 30 minutes |  PS |  Attended PS(Customer Meeting). Asked questions about requirements of the project|
+|2 hours 30 minutes |Project Planning| Attended weekly [meeting 7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237) and discussed about this week's assignment and how we will be creating use case, class and sequence diagram.|
+|3 hours | Software Design | Reviewing the use case diagram and adding new actions. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/47#issuecomment-1086883929)|
+|6 hours | Software Design| Reviewed the class diagram and added new classes, and relations. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086881542), [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086895016), [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086900731) and [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086945743).|
+|2 hours 30 minutes | Project Planning|Attended weekly [meeting 8](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), kept notes and added them to [wiki](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/51) |
+| 2 hours| Learning | Did some research about UML diagrams and watched educational videos about [class diagram](https://www.youtube.com/watch?v=UI6lqHOVHic), [use case diagram](https://www.youtube.com/watch?v=zid-MVo7M-E) and [sequence diagram](https://www.youtube.com/watch?v=pCK6prSq8aw).|
+
+</details>
