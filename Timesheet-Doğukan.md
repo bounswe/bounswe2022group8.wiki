@@ -29,3 +29,29 @@
 | 2    | 60            | Research              | Research and discuss about System [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) 
 
 </details>
+
+<details>
+    <summary> Week 3 </summary>
+
+| Week | Minutes spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+| 3    | 150            | Scenarios & Mockups| Created Mockup Images 1-2-3-4-5-9 of [Scenario: Art Follower User](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User)
+| 3   | 60            | Scenarios & Mockups| Helped Hebun and Serdar about their work in [Scenario: Art Follower User](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User)
+| 3    | 30            | Review | Reviewed  [Artist](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2) and  [Collaboration](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3) Scenarios&Mockups
+| 3   | 20            | Wiki                  | Editing Week 3 Timesheet
+| 3    | 85            | Meeting                | Attended Week 3 Meeting [#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235)
+| 3    | 30            | Research              | Research and discuss about Scenario & Mockup Design 
+| 3    | 90            | Meeting               | Attended P.S.
+
+</details>
+
+<details>
+    <summary> Week 4 </summary>
+
+| Week | Minutes spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+| 4   | 10            | Wiki                  | Editing Week 4 Timesheet
+| 4    | 105            | Meeting                | Attended Week 4 Meeting [#6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)
+| 4    | 40            | Research              | Research and discuss about Use Case Diagrams and Class Diagrams (https://github.com/bounswe/bounswe2022group8/wiki/Requirements) 
+
+</details>
