@@ -44,6 +44,7 @@ You can access any of our meeting notes from the below links.
 * [Week 5 - Meeting Notes #7 🗒️  (01.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)
 * [Week 5 - Meeting Notes #8 🗒️  (04.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F)
 * [Week 5 - Meeting Notes #9 🗒️  (05.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239)
+* [Week 6 - Meeting Notes #10 🗒️ (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS))
 
 
 ## Research 🔍
