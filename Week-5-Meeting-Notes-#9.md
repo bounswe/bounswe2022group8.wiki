@@ -46,9 +46,9 @@
 |4      | Creating an issue template page | Elif Bayraktar | 15.04.2022 @22.00|
 |5      | Adding more details to the recommendation engine class in the class diagram | Dogukan Turksoy | 15.04.2022 @22.00|
 |6      | Updating and detailing the requirements about the copyright infringement system | Sena Mumcu | 15.04.2022 @22.00|
-|7      | Updating the requirements and the glossary related to concepts such as registered user, active user | Karahan Saritas | 15.04.2022 @22.00|
+|7      | Updating the requirements and the glossary related to concepts such as registered user and active user | Karahan Saritas | 15.04.2022 @22.00|
 |8      | Detailing and correcting the bidding system in the requirements and scenarios in the light of use case and class diagrams | Elif Bayraktar | 15.04.2022 @22.00|
-|9      | The concept of "activity history" should be detailed and what the system shall hold should be specified in the requirements | Hebun Simsek | 15.04.2022 @22.00|
+|9      | Detailing the concept of "activity history" and what the system shall hold in the requirements | Hebun Simsek | 15.04.2022 @22.00|
 |10     | Adding features such as unfollowing, commenting(replying) a comment, liking a comment to the requirements | Karahan Saritas | 15.04.2022 @22.00|
 |11     | Adding more details about notifications and e-mails to the requirements | Furkan Keskin | 15.04.2022 @22.00|
 |12     | Updating and detailing the requirements on search engine | Sena Mumcu | 15.04.2022 @22.00|
