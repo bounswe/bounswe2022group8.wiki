@@ -48,3 +48,14 @@
 
 </details>
 
+<details>
+    <summary> Week 4 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour 45 minutes  |  project planning   |  Attended [Customer Meeting 1 /PS](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I) |
+|  4 minutes       |  documentation   |  Wrote this list.  |
+
+
+</details>
+
