@@ -47,7 +47,8 @@
 * [Week2 - Meeting #4 (13.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022))
 * [Week3 - Meeting #5 (20.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235)
 * [Week4 - Meeting #6 (23.03.2022) Customer Meeting - I](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I)
-* [Week 5 Meeting #7 (01.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)
-* [Week 5 Meeting #8 (04.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F)
+* [Week5 - Meeting #7 (01.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)
+* [Week5 - Meeting #8 (04.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F)
+* [Week5 - Meeting #9 (05.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239)
 
 
