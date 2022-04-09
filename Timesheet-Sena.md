@@ -49,7 +49,8 @@
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
-
+|1 hour 45 minutes| Project Planning| Attended to PS|
+|1 hour 40 minutes| Learning| Attended weekly lecture|
 
 </details>
 
