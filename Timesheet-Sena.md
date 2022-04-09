@@ -65,5 +65,6 @@
 |2 hours 30 minutes | Project Planning|Attended weekly [meeting 8](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), reviewed use case and class diagrams |
 | 2 hours| Learning | Did some research about UML diagrams and watched educational videos about [class diagram](https://www.youtube.com/watch?v=UI6lqHOVHic), [use case diagram](https://www.youtube.com/watch?v=zid-MVo7M-E) and [sequence diagram](https://www.youtube.com/watch?v=pCK6prSq8aw).|
 | 30 minutes| Documentation| Added meeting notes 8 to [wiki](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/51)| 
+|2 hours | Project Planning | Attended meeting [9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239)|
 
 </details>
