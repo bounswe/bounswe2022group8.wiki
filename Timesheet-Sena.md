@@ -69,3 +69,14 @@
 |2 hours | Project Planning | Attended meeting [9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239)|
 
 </details>
+
+<details>
+    <summary> Week 6 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|1 hour|Requirements Elicitation| Added user requirements for copyright infringement as discussed during the meetings and added the terms "Ticket" and "Moderator" to the glossary. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/57).|
+|40 minutes| Requirements Elicitation|Updated the system requirements for search functionality by adding the requirements 1.2.2.3, 1.2.2.4, 1.2.2.5. Added the term "Title" to the glossary. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/58).|
+|40 minutes| Project Planning| Created the _Signing In_ sequence diagram. See related comment [here](https://github.com/bounswe/bounswe2022group8/issues/50#issuecomment-1094246958).|
+
+</details>
