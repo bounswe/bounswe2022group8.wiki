@@ -25,7 +25,10 @@
 * **Attendee**: A user who attends an online/offline exhibition.
 * **Collaborator**: A user who works jointly with other collaborators in an exhibition.
 * **Exhibition Organizer**: A user who organizes/publishes an online/offline exhibition. Exhibition organizer can change settings of the exhibition, and can invite other users as collaborators. An exhibition organizer can hold the exhibition solo or collaboratively with other users, who will be called as _collaborators_.
-* **Bid**: Making an offer for a copyrighted art item, offered for purchase by the owner of the item.
+* **Bid**: Class attached to an art item, specifying the attempt made to purchase the item by a registered user, provided that the item is for sale. Includes duration and amount.
+* **Seller** : An active user that has made one of their art items open for sale.
+* **Bidder** : A registered user that has made a bid on an art item that is for sale.
+* **For sale**: A status of an art item, achieved on request of the active user owning that item, meaning that the item is accepting bids.
 * **Username**: A string that allows registered users to log in their accounts. It will be publicly visible to other users and shall be unique.
 * **Password**: A string that allows registered users to log in their accounts. It is essential for security and uniqueness of accounts.
 * **Annotation**: A Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.
@@ -143,8 +146,24 @@
 <details>
 <summary> 1.2.4. Bidding System </summary>
 
-* 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists who are in level of 2, called active user, can sell their items via this platform.
-* 1.2.4.2  In offers page, offers of artists who are in level of 1,called registered users, are ordered in descending order.
+* 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
+* 1.2.4.2 The system shall provide the active(level 2) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
+* 1.2.4.3 The system shall automatically close item to sale, when the deadline specified by the seller (active user) is reached.
+* 1.2.4.4 The system shall provide active users the opportunity to open item for sale, in the item addition stage.
+* 1.2.4.5 Active users shall be able to receive offers for their art items that are open for sale.
+* 1.2.4.6 Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
+* 1.2.4.7 Provided that their notifications are on, registered users that have bid on a specific item, should receive notifications, whenever that item receives an offer.
+* 1.2.4.8 The system shall provide the active user with the opportunity to either accept or decline an offer for their art item, within the duration specified by the bidder.
+* 1.2.4.9 In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
+* 1.2.4.10 Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
+* 1.2.4.11 The system shall automatically expire the bid, when the duration specified by the bidder is reached.
+* 1.2.4.12 Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
+* 1.2.4.13 In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to the moderator(admin) specifying the problem.
+* 1.2.4.14 A moderator shall be able to receive tickets about sale conflicts.
+* 1.2.4.15 The system should keep records of all the bids on an item.
+* 1.2.4.16 The system should provide the seller with the ability to view a list of previous bids, with sorting options including date and price.
+* 1.2.4.17 The system shall provide sellers (active user), with the ability to change the deadline and the minimum price for an art item that is for sale.
+* 1.2.4.18 The system should provide the seller and the buyer, a medium of communication via private messages (1.1.4.6).
 </details>
 
 <details>
