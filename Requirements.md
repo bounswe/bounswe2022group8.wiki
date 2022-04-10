@@ -21,7 +21,8 @@
 * **User Interface**: User Interface (UI) is the space where interactions between users and the system occur.
 * **Comment**: A written remark expressing an opinion or reaction under an art item.
 * **Homepage**: Introductory page for a user when he logs in to the system. It includes artworks of followed users and personalized recommendations based on the activity history.
-* **Profile page**:  A page that gives information about the user. Profile page contains all the art items shared by the user. 
+* **Profile page**:  A page that gives information about the user. Profile page contains all the art items shared by the user.
+* **Activity History**: A list containing all activity that a registered user made including posted art items, liked art items, search history and comments. This list is the basis of personalized recommendations for a registered user.
 * **Attendee**: A user who attends an online/offline exhibition.
 * **Collaborator**: A user who works jointly with other collaborators in an exhibition.
 * **Exhibition Organizer**: A user who organizes/publishes an online/offline exhibition. Exhibition organizer can change settings of the exhibition, and can invite other users as collaborators. An exhibition organizer can hold the exhibition solo or collaboratively with other users, who will be called as _collaborators_.
@@ -139,7 +140,7 @@
 <details>
 <summary> 1.2.3. Recommendation </summary>
 
-* 1.2.3.1. The platform shall track users’ activities, and based on the history, the platform may recommend similar artworks or artists of the users’ interests.
+* 1.2.3.1. The platform shall track users’ activities, and based on the activity history, the platform may recommend similar artworks or artists of the users’ interests.
 * 1.2.3.2. The platform shall recommend any other events of the users’ interests based on their geotag history.
 </details>
 
