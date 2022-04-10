@@ -10,6 +10,7 @@
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 * **Tag**: A string which can be used to identify an art item or search for semantically related art items.
 * **Type**: A string that defines the category of the art item.
+* **Title**: A distinguishing and descriptive name of an art item.
 * **Description**: An entry, statement that gives details about the art item, written by the owner of the work.
 * **Exhibition**: A special event containing a collection of art items belonging to either a single or multiple users. An exhibition can be hold either online or offline. An offline exhibition takes place in a physical location specified by the organizer of the exhibition, whereas an online exhibition takes place on the online platform.
 * **(Discussion) Forum**: A page where users discuss specific art items and/or art-related topics. (_will be updated_)
@@ -128,6 +129,9 @@
 * 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
 * 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
 </details>
+* 1.2.2.4. The system shall support searching for users by their username.
+* 1.2.2.5. The system shall support searching for art items by their type.
+* 1.2.2.6. The system shall support searching for art items by their title or/and their tags.
 
 <details>
 <summary> 1.2.3. Recommendation </summary>
