@@ -3,7 +3,7 @@
 * **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a level 0 user.
 * **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a level 1 user.
 * **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a level 2 user.
-* **Moderator**: A user that has access to most of the functionalities of the program, who also controls other users' actions.
+* **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions.
 * **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
