@@ -90,14 +90,27 @@
 </details>
 
 <details>
-<summary> 1.1.5. Exhibitions </summary>
+<summary> 1.1.5. Copyright Infringement </summary>
 
-* 1.1.5.1. Users shall be able to organize online or physical exhibitions.
-* 1.1.5.2. Exhibition organizers shall be able to add other users as collaborator to the exhibition.
-* 1.1.5.3. Users shall be able to participate in an exhibition as a content creator.
-* 1.1.5.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
-* 1.1.5.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition.
-* 1.1.5.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
+* 1.1.5.1. Users shall be able to demand copyright for an art item they created.
+* 1.1.5.2. Users shall be able to submit a copyright ticket to the moderator regarding a copyright issue.
+* 1.1.5.3. The moderator shall be able to receive a copyright ticket from another user.
+* 1.1.5.4. The moderator shall be able to ban a user that was mentioned in the copyright ticket and that didn't remove the art item related to the copyright ticket.
+* 1.1.5.5. The moderator shall be able to send an item removal request to the user that was mentioned in the copyright ticket.
+* 1.1.5.6. Users shall be able to write reports to the moderator about inappropriate content.
+
+ 
+</details>
+
+<details>
+<summary> 1.1.6. Exhibitions </summary>
+
+* 1.1.6.1. Users shall be able to organize online or physical exhibitions.
+* 1.1.6.2. Exhibition organizers shall be able to add other users as collaborator to the exhibition.
+* 1.1.6.3. Users shall be able to participate in an exhibition as a content creator.
+* 1.1.6.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
+* 1.1.6.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition.
+* 1.1.6.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
 
 </details>
 
