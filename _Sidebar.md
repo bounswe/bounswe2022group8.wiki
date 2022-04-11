@@ -1,6 +1,7 @@
 ## [Home](https://github.com/bounswe/bounswe2022group8/wiki) 🏠 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 * [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)
+* [Work Summary](https://github.com/bounswe/bounswe2022group8/wiki/Work-Summary-by-Each-Member2)
 ## Project 💻
 * [Elevator Pitch](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform)
 * [Project Description](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
