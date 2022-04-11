@@ -45,8 +45,22 @@
 
 | Week | Hours spent | Task Type | Task Description |
 |  :----:  |  :----:  |  :----:  |  :----:  |
-| 3 | 30 mins | Study| Reading and catching up with [Week 4 Customer Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I) |
+| 4 | 30 mins | Study| Reading and catching up with [Week 4 Customer Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I) |
 
+
+
+</details>
+
+<details>
+    <summary> Week 5 </summary>
+
+| Week | Hours spent | Task Type | Task Description |
+|  :----:  |  :----:  |  :----:  |  :----:  |
+| 5 | 2.5 | Project Planning| Attended weekly meeting [Meeting#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)  |
+| 5 | 45 mins | Documentation | Added Meeting #7 notes to wiki. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/48)) |
+| 5 | 2.5 | Project Planning | Attended weekly meeting [Meeting #8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F) |
+| 5 | 30 mins | Software Design | Reviewed and made slight changes on the use case diagram. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/47#issuecomment-1088354138)) |
+| 5 | 2 | Project Planning | Attended weekly meeting [Meeting#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239) |
 
 
 </details>
