@@ -1,9 +1,9 @@
 # Glossary 
 * **User**: A person who opens and uses the application or website. A user can be registered or unregistered. 
-* **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a level 0 user.
-* **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a level 1 user.
-* **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a level 2 user.
-* **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions.
+* **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a level 0 user. 
+* **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a level 1 user. A Registered User can perform the functionalities provided for a Guest User in addition to some other functionalities specified below.
+* **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a level 2 user. 
+* **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions. 
 * **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Copyright ticket:** A copyright infringement ticket, which can be created and received by users of the platform. 
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
@@ -71,12 +71,12 @@
 <details>
 <summary> 1.1.3. Profile Management</summary>
 
-* 1.1.3.1. Users shall be able to add short descriptions about themselves to their profile page.
-* 1.1.3.2. Users shall be able to change their profile picture.
-* 1.1.3.3. Users shall be able to provide name, surname, age and location.
-* 1.1.3.5. Users shall be able to change visibility of their art items. If the visibility is set to private, then only the followers of the user shall be able to examine his art items.
-* 1.1.3.6. Users shall be able to mute or enable notifications.
-* 1.1.3.7. Users shall be able to create new tags.
+* 1.1.3.1. Registered users shall be able to add short descriptions about themselves to their profile page.
+* 1.1.3.2. Registered users shall be able to change their profile picture.
+* 1.1.3.3. Registered users shall be able to provide name, surname, age and location.
+* 1.1.3.5. Registered users shall be able to change visibility of their art items. If the visibility is set to private, then only the followers of the user shall be able to examine his art items.
+* 1.1.3.6. Registered users shall be able to mute or enable notifications.
+* 1.1.3.7. Active users shall be able to create new tags.
 * 1.1.3.8. Users shall be able to see their level based on their interaction in the application. Interaction shall be measured according to the number of comments and shares they did on the platform. (_are they allowed to see?_)
 * 1.1.3.9. Users shall be able to see their popularity metric based on the number of followers they have, copyrighted items, and art exhibitions they hold. (_are they allowed to see?_)
 
