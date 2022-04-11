@@ -55,3 +55,16 @@
 | 4    | 40            | Research              | Research and discuss about Use Case Diagrams and Class Diagrams (https://github.com/bounswe/bounswe2022group8/wiki/Requirements) 
 
 </details>
+
+<details>
+    <summary> Week 5 </summary>
+
+| Week | Minutes spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+| 5    | 150            | Scenarios & Mockups| Contributed to [Class Diagram](https://github.com/bounswe/bounswe2022group8/issues/49) by adding attributes and methods to some classes.
+| 5   | 150 | Meeting| Attended Week 5 Meeting [#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)
+| 5   | 20            | Wiki                  | Editing Week 5 Timesheet
+| 5    | 85            | Meeting                | Attended last 85 minutes of Week 5 Meeting [#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239) due to Senior Project Meeting conflict
+| 5    | 40            | Research              | Research about diagrams 
+
+</details>
