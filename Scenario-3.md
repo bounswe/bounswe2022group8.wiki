@@ -37,11 +37,15 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 
 
 ### Acceptance Criteria
-* Users shall be able to log in to the application using their credentials, username, and password. **(1.1.1.3)**
-* Users shall be able to send private messages to other users. **(1.1.4.6)**
-* Users shall be able to organize online or physical exhibitions. **(1.1.5.1)**
-* Exhibition organizers shall be able to add other users as collaborator to the exhibition. **(1.1.5.2)**
-* Exhibition organizer shall be able to send a notification to his followers about the exhibition. **(1.1.5.5)**
-* Artists shall be able to notify their followers via this platform about online/offline exhibitions they open. **(1.2.1.1)**
+* Users should be able to login with their Google accounts, provided that they have registered to the application using their Google accounts.**(1.1.1.3)**
+* Users shall be able to log in to the application using their credentials, (username or password), and password. **(1.1.1.4)**
+* Registered users shall be able to chat with other users. They shall be able to send and receive private messages. **(1.1.4.9.)**
+* Registered Users shall be able to organize online or physical exhibitions. **(1.1.6.1.)**
+* Exhibition organizers shall be able to add other users as collaborator to the exhibition. **(1.1.6.2.)**
+* Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item. **(1.1.6.4.)**
+* Exhibition organizers shall be able to set the start and end date of the exhibition. **(1.1.6.7.)**
+* Exhibition organizers shall be able to tag the exhibition with the existing tags created by active users. **(1.1.6.8.)**
+* Exhibition organizer shall be able to send a notification to his followers about the exhibition. **(1.1.6.5.)**
+* Exhibition organizers shall be able to notify their followers via this platform about online/offline exhibitions they open. **(1.2.1.1)**
 * The system shall be accessible on Android Platforms and web platforms. **(2.3.1)**
 * The interface of the system should have clear layouts with distinct buttons, menus, and calls to action. **(2.3.3.1)**
