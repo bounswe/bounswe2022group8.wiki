@@ -142,6 +142,15 @@
 <summary> 1.2.1. Notification </summary>
 
 * 1.2.1.1. Exhibition organizers shall be able to notify their followers via this platform about online/offline exhibitions they open.
+* 1.2.1.2. Users added by an exhibition organizer as a collaborator on the exhibition shall be notified with an invitation.
+* 1.2.1.3. Users holding an exhibition shall be notified when the collaborators add a new art item to the exhibition.
+* 1.2.1.4. Seller shall be notified about offers they receive for the art items.
+* 1.2.1.5. Bidder shall be notified when the seller accepts the given offer.
+* 1.2.1.6. Bidder shall be notified when the seller declines the given offer.
+* 1.2.1.7. Users making an offer on an art item shall be notified when the art item receives a new offer.
+* 1.2.1.8. Moderator shall be notified when a ticket about a problem or copyright is submitted by an active user.
+* 1.2.1.9  Users shall be notified when an error is occured during an action.
+
 </details>
 
 <details>
