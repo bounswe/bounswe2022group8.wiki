@@ -40,6 +40,7 @@
 * **Message**: A piece of information that a registered user sends to another registered user through chatting system. When a message is sent, message receiver gets a notification. 
 * **Chat**: User-to-user messaging interface that also keeps track of conversation history.
 * **Follower**: A registered user following another registered user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
+* **Inappropriate Content**: Hate speech, predatory behavior, graphic violence, malicious attacks, and content that promotes harmful or dangerous behavior.
 
 
 # Requirements
@@ -65,10 +66,11 @@
 <summary>  1.1.2. Guest Users</summary>
 
 * 1.1.2.1. Guest users shall be able to view the publicly visible art items on the platform.
-* 1.1.2.2. Guest users shall be able to read the comments.
-* 1.1.2.3. Guest users shall be able to view other users' profiles.
-* 1.1.2.4. Guest users shall be able to get most popular art items and online/offline exhibitions of the week to the homepage.
-* 1.1.2.5. Guest users shall be able to use search Engine of the platform. (refer to 1.2.2. for details)
+* 1.1.2.2. Guest users shall be able to zoom in to an art item to examine it more closely. 
+* 1.1.2.3. Guest users shall be able to read the comments.
+* 1.1.2.4. Guest users shall be able to view other users' profiles.
+* 1.1.2.5. Guest users shall be able to get most popular art items and online/offline exhibitions of the week to the homepage.
+* 1.1.2.6. Guest users shall be able to use search engine of the platform. (refer to 1.2.2. for details)
 
 </details>
 
@@ -91,7 +93,7 @@
 <details>
 <summary> 1.1.4. User Interaction </summary>
 
-* 1.1.4.1. Registered users shall be able to follow other users. They shall be able to unfollow then any time they want. 
+* 1.1.4.1. Registered users shall be able to follow other users. They shall be able to unfollow them any time they want. 
 * 1.1.4.2. Registered users shall be able to upload and share art items.
    * 1.1.4.2.1. Registered users shall be able to specify the type of the art item they upload.
    * 1.1.4.2.2. Registered users shall be able to specify the visibility settings of the art item they upload.
@@ -106,6 +108,7 @@
 * 1.1.4.8. Registered users shall be able to attend an online/offline exhibitions as an attendee.
 * 1.1.4.9. Registered users shall be able to chat with other users. They shall be able to send and receive private messages.
 * 1.1.4.10. Registered users shall be able to bid on art items put for sale. (refer to 1.2.4.)
+
  
 </details>
 
@@ -149,7 +152,7 @@
 * 1.2.1.6. Bidder shall be notified when the seller declines the given offer.
 * 1.2.1.7. Users making an offer on an art item shall be notified when the art item receives a new offer.
 * 1.2.1.8. Moderator shall be notified when a ticket about a problem or copyright is submitted by an active user.
-* 1.2.1.9  Users shall be notified when an error is occured during an action.
+* 1.2.1.9  Users shall be notified when an error is occurred during an action.
 
 </details>
 
@@ -164,10 +167,16 @@
 </details>
 
 <details>
-<summary> 1.2.3. Recommendation </summary>
+<summary> 1.2.3. Recommendation System </summary>
 
-* 1.2.3.1. The platform shall track users’ activities, and based on the activity history, the platform may recommend similar artworks or artists of the users’ interests.
-* 1.2.3.2. The platform shall recommend any other events of the users’ interests based on their geotag history.
+* 1.2.3.1. The platform shall track registered users’ activities and store the activity history.
+* 1.2.3.2. _Activity history_ shall consist of following activities of the registered user: art items to which he made a comment or under which he replied to a comment, art items he liked, art items under which he liked comments, users he follows, exhibitions he attended.
+* 1.2.3.3. _Activity history_ should include art items viewed by the user.
+* 1.2.3.4. The platform shall track the locations shared by the user using geotagging. (1.1.6.6.)
+* 1.2.3.5. The platform shall recommend physical exhibitions according to the users’ interests based on their geotag history.
+* 1.2.3.6. The platform shall recommend different art items based on the activity history of the registered user. Recommended art items shall be displayed on the homepage of the registered user.
+* 1.2.3.7. The platform shall recommend different users based on the activity history of the registered user. Recommended users shall be displayed on the homepage of the registered user.
+
 </details>
 
 <details>
