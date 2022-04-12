@@ -8,7 +8,7 @@
 * **Copyright ticket:** A copyright infringement ticket, which can be created and received by users of the platform. 
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
-* **Tag**: A string which can be used to identify an art item or search for semantically related art items.
+* **Tag**: A string which can be used to identify an art item, exhibition or search for semantically related art items.
 * **Type**: A string that defines the category of the art item.
 * **Title**: A distinguishing and descriptive name of an art item.
 * **Description**: An entry, statement that gives details about the art item, written by the owner of the work.
@@ -131,6 +131,8 @@
 * 1.1.6.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
 * 1.1.6.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition (refer to 1.2.1.).
 * 1.1.6.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
+* 1.1.6.7. Exhibition organizers shall be able to set the start and end date of the exhibition.
+* 1.1.6.8. Exhibition organizers shall be able to tag the exhibition with the existing tags created by active users.
 
 </details>
 
