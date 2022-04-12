@@ -91,7 +91,7 @@
 <details>
 <summary> 1.1.4. User Interaction </summary>
 
-* 1.1.4.1. Registered users shall be able to follow other users. 
+* 1.1.4.1. Registered users shall be able to follow other users. They shall be able to unfollow then any time they want. 
 * 1.1.4.2. Registered users shall be able to upload and share art items.
    * 1.1.4.2.1. Registered users shall be able to specify the type of the art item they upload.
    * 1.1.4.2.2. Registered users shall be able to specify the visibility settings of the art item they upload.
