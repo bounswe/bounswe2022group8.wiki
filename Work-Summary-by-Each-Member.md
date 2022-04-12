@@ -21,6 +21,7 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 ------------
 **Karahan Sarıtaş**
 
+* Created the homepage of the Wiki.
 * Created personal wiki page.
 * Created the communication plan.
 * Created our Discord channel and I am responsible for maintenance of it.
