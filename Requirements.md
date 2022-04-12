@@ -125,7 +125,7 @@
 <details>
 <summary> 1.1.6. Exhibitions </summary>
 
-* 1.1.6.1. Active Users shall be able to organize online or physical exhibitions.
+* 1.1.6.1. Registered Users shall be able to organize online or physical exhibitions.
 * 1.1.6.2. Exhibition organizers shall be able to add other users as collaborator to the exhibition.
 * 1.1.6.3. Users shall be able to participate in an exhibition as a content creator.
 * 1.1.6.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
@@ -212,8 +212,8 @@
 * 1.2.8.2. System shall measure the interaction of a user based on the _number of art items_ shared by the user and _number of comments_ made by him.
 * 1.2.8.3. Users shall obtain extra abilities according to their level (available actions are listed below, please refer to the related requirements articles for details)
   * 1.2.8.3.1. Level 0, guest user, shall search and view comments, art items, and user profiles. 
-  * 1.2.8.3.2. Level 1, registered user, shall comment, post an art item, follow, like, send a private message, delete his/her art item, attend exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest user. 
-  * 1.2.8.3.3. Level 2, active user, shall add new custom tags, get copyright for art items, hold exhibition, sell art items and submit a ticket to the system regarding a copyright issue in addition to actions of registered user.
+  * 1.2.8.3.2. Level 1, registered user, shall comment, post an art item, follow, like, send a private message, delete his/her art item, attend exhibition, hold exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest user. 
+  * 1.2.8.3.3. Level 2, active user, shall add new custom tags, get copyright for art items, sell art items and submit a ticket to the system regarding a copyright issue in addition to actions of registered user.
 
 </details>
 
