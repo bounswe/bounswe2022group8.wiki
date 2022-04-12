@@ -280,6 +280,15 @@
 * 2.7.1 Annotations shall comply with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and follow [W3C 
 standards](https://www.w3.org/standards/).
 
+</details>
+
+<details>
+    <summary> 2.8 Capacity </summary>
+
+</details>
+
+
+
 
 
 
