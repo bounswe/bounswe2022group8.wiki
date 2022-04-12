@@ -65,11 +65,23 @@
 | Requirements Elicitation | Added new articles to [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) section and updated some of the existing requirements.<br> Expanded the glossary and added new requirements. Related issues: [#21](https://github.com/bounswe/bounswe2022group8/issues/21), [#35](https://github.com/bounswe/bounswe2022group8/issues/35) |  3 hours |
  | Requirements Elicitation | Added new questions to the [Questions&Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) section that we asked in the PS. |  30 minutes |
 | PS | Attended PS. Asked further questions to the customer for requirements elicitation phase.  | 1 hour 30 minutes |
-| Project Planning | Attended weekly meeting-7. We discussed about how we will be designing our use case diagram, <br>class diagram and sequence diagram. Meeting notes can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237).  | 2 hour 30 minutes|
+| Project Planning | Attended weekly meetings [7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F) and [9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239). In our meetings, we discussed about <br>how we will be designing our diagrams. | 7 hours |
 | Software Design | Contributed to the _use case diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/47) | 10 hours |
 | Software Design | Contributed to the _class diagram_ using Lucidchart, <br>in accordance with what we have talked in our meeting. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/49) | 6 hours |
 | Software Design | Contributed to the _sequence diagram_ using Lucidchart,<br> worked on _Making a comment_ use case. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/50) | 3 hours |
 
 Overall, whole software design procedure took unexpected amount of time and effort. 
 
-</detail>
+</details>
+
+<details>
+   <summary> Week 6 (05.04.22 - 12.04.22)</summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+| Requirements Elicitation | Worked on _User Requirements_ and modified the glossary. Related issues: [#53](https://github.com/bounswe/bounswe2022group8/issues/53), [#54](https://github.com/bounswe/bounswe2022group8/issues/54), [#35](https://github.com/bounswe/bounswe2022group8/issues/35) | 2 hours |
+| Requirements Elicitation | Reviewed the modifications/additions on the [requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements). Related issues:  [#57](https://github.com/bounswe/bounswe2022group8/issues/57), [#62](https://github.com/bounswe/bounswe2022group8/issues/62), [#64](https://github.com/bounswe/bounswe2022group8/issues/64)| 2 hours |
+| PS & Project Planning | Attended PS, then we held our weekly meeting [10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)). | 1 hour 45 minutes |
+| Software Design | Made little modifications on our _use case diagram_ using Lucidchart. Related issue: [#47](https://github.com/bounswe/bounswe2022group8/issues/47) | 30 minutes |
+
+</details>
