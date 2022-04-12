@@ -1,9 +1,9 @@
 # Glossary 
 * **User**: A person who opens and uses the application or website. A user can be registered or unregistered. 
-* **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a level 0 user. 
-* **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a level 1 user. A Registered User can perform the functionalities provided for a Guest User in addition to some other functionalities specified below.
-* **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a level 2 user. 
-* **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions. 
+* **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a _level 0_ user. 
+* **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a _level 1_ user. Registered User extends the Guest User, meaning that a registered user can perform all the functionalities provided for a guest user.
+* **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a _level 2_ user. Active User extends the Registered User, meaning that an active user can perform all the functionalities provided for a registered user.
+* **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions. Moderator extends the Active User, meaning that technically a moderator can perform all the functionalities provided for an active user.
 * **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Copyright ticket:** A copyright infringement ticket, which can be created and received by users of the platform. 
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
@@ -13,14 +13,15 @@
 * **Title**: A distinguishing and descriptive name of an art item.
 * **Description**: An entry, statement that gives details about the art item, written by the owner of the work.
 * **Exhibition**: A special event containing a collection of art items belonging to either a single or multiple users. An exhibition can be hold either online or offline. An offline exhibition takes place in a physical location specified by the organizer of the exhibition, whereas an online exhibition takes place on the online platform.
-* **(Discussion) Forum**: A page where users discuss specific art items and/or art-related topics. (_will be updated_)
+* **Discussion**: Collection of comments and replies under an art item.
 * **Interaction**: A quality of users, measured by the number of comments/shares on the platform.
 * **Level**: Each user belongs to a specific level group, levels are based on the user's _interaction_ with the platform.
-* **Popularity**: A quality of users, measured by the number of followers, owned copyrighted items, and partaken art exhibitions. (_then what is artistic value?_)
-* **Verified**: A specification granted to selected users based on the _artistic value_ criteria.
+* **Popularity**: A quality of users, measured by the number of followers, owned copyrighted items, and partaken art exhibitions. 
+* **Verified**: A specification granted to selected users based on the _popularity_ criteria in the platform.
 * **User Interface**: User Interface (UI) is the space where interactions between users and the system occur.
 * **Comment**: A written remark expressing an opinion or reaction under an art item.
-* **Homepage**: Introductory page for a user when he logs in to the system. It includes artworks of followed users and personalized recommendations based on the activity history.
+* **Reply**: A written remark expressing an opinion or reaction as a response to a comment. A reply can be considered as a comment whose parent is a comment rather than an art item.
+* **Homepage**: Introductory page for a user when he logs in to the system. It includes artworks of followed users, most popular artworks of the week, exhibitions and personalized recommendations based on the activity history.
 * **Profile page**:  A page that gives information about the user. Profile page contains all the art items shared by the user.
 * **Activity History**: A list containing all activity that a registered user made including posted art items, liked art items, comments, tag history, search history and location history. This list is the basis of personalized recommendations for a registered user.
 * **Attendee**: A user who attends an online/offline exhibition.
@@ -34,7 +35,6 @@
 * **Password**: A string that allows registered users to log in their accounts. It is essential for security and uniqueness of accounts.
 * **Annotation**: A Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.
 * **Notification**: A message that notifies a registered user when another registered user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user, an art item of the user is sold or an art item removal is requested to the user. In accordance with the recommendation algorithm, the system may also send notifications to users.
-* **UserID**: Unique identification numbers of users appearing in the system.
 * **Transaction**: Exchange of art item(s) and money based on trust between two active users. 
 * **Ticket**: A request sent to an admin for help with a problem with copyright or transaction issues by an active user. 
 * **Message**: A piece of information that a registered user sends to another registered user through chatting system. When a message is sent, message receiver gets a notification. 
@@ -50,59 +50,74 @@
 <details>
 <summary> 1.1.1. Registration/Login </summary>
 
-
 * 1.1.1.1. Users shall be able to sign up for the application using their e-mail, username and password. E-mail and username shall be unique for each account. 
-* 1.1.1.2. Users should be able to sign up with their Google accounts. 
-* 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
-* 1.1.1.4. Users shall be able to safely log out.
-* 1.1.1.5. Users shall be able to reset their passwords when logged in.
-* 1.1.1.6. Users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
-* 1.1.1.7. Users shall be able to safely delete their accounts. The deletion procedure should give a limited amount of time for the user to recover his account. Within this interval, data of the user activity shall be preserved. 
+   * 1.1.1.1.1. Users who are registered by providing their credentials listed above, shall confirm their accounts by clicking on the link provided in the confirmation email sent to their e-mail accounts.
+* 1.1.1.2. Users should be able to register with their Google accounts.
+* 1.1.1.3. Users should be able to login with their Google accounts, provided that they have registered to the application using their Google accounts. (1.1.1.2) 
+* 1.1.1.4. Users shall be able to log in to the application using their credentials, (username or password), and password.
+* 1.1.1.5. Users shall be able to safely log out.
+* 1.1.1.6. Registered users shall be able to reset their passwords when logged in from profile settings.
+* 1.1.1.7. Registered users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
+* 1.1.1.8. Users shall be able to safely delete their accounts. Deletion of an account leads to the removal of art items, comments and likes belonging to the deleted user from the platform.
 </details>
 
 <details>
 <summary>  1.1.2. Guest Users</summary>
 
-* 1.1.2.1. Guests shall be able to view the publicly visible art items on the platform.
-* 1.1.2.2. Guests shall be able to read the comments.
-* 1.1.2.3. Guests shall be able to view other users' profiles.
+* 1.1.2.1. Guest users shall be able to view the publicly visible art items on the platform.
+* 1.1.2.2. Guest users shall be able to read the comments.
+* 1.1.2.3. Guest users shall be able to view other users' profiles.
+* 1.1.2.4. Guest users shall be able to get most popular art items and online/offline exhibitions of the week to the homepage.
+* 1.1.2.5. Guest users shall be able to use search Engine of the platform. (refer to 1.2.2. for details)
+
 </details>
 
 <details>
 <summary> 1.1.3. Profile Management</summary>
 
-* 1.1.3.1. Registered users shall be able to add short descriptions about themselves to their profile page.
-* 1.1.3.2. Registered users shall be able to change their profile picture.
-* 1.1.3.3. Registered users shall be able to provide name, surname, age and location.
-* 1.1.3.5. Registered users shall be able to change visibility of their art items. If the visibility is set to private, then only the followers of the user shall be able to examine his art items.
+* 1.1.3.1. Registered users shall have a profile page with some functionalities provided below.
+* 1.1.3.2. Registered users shall be able to add short descriptions about themselves to their profile page.
+* 1.1.3.3. Registered users shall be able to change their profile picture.
+* 1.1.3.4. Registered users shall be able to provide name, surname, age and location.
+* 1.1.3.5. Registered users shall be able to change visibility of a specific art item posted by them. If the visibility of the art item is set to private, then only the followers of the user shall be able to examine it.
 * 1.1.3.6. Registered users shall be able to mute or enable notifications.
-* 1.1.3.7. Active users shall be able to create new tags.
-* 1.1.3.8. Users shall be able to see their level based on their interaction in the application. Interaction shall be measured according to the number of comments and shares they did on the platform. (_are they allowed to see?_)
-* 1.1.3.9. Users shall be able to see their popularity metric based on the number of followers they have, copyrighted items, and art exhibitions they hold. (_are they allowed to see?_)
+* 1.1.3.7. Active users shall be able to create new tags for the art items.
+* 1.1.3.8. Registered Users shall be able to see their level based on their _interaction_ in the application. _Interaction_ shall be measured according to the number of comments and shares they did on the platform. 
+* 1.1.3.9. Registered Users shall be able to see their _popularity_ in the application. _Popularity_ metrics are listed in (1.2.5.1).
+* 1.1.3.10. Active users shall be able to apply for a account verification.
 
 </details>
    
 <details>
 <summary> 1.1.4. User Interaction </summary>
 
-* 1.1.4.1. Users shall be able to follow other users. 
-* 1.1.4.2. Users shall be able to upload and share art items.
-* 1.1.4.3. Users shall be able to like any art item. (_what about dislike?_)
-* 1.1.4.4. Users shall be able to make comments on art items. (_should we add like/dislike for comments_)
-* 1.1.4.5. Users shall be able to attend an online/offline exhibition.
-* 1.1.4.6. Users shall be able to send private message to other users.
+* 1.1.4.1. Registered users shall be able to follow other users. 
+* 1.1.4.2. Registered users shall be able to upload and share art items.
+   * 1.1.4.2.1. Registered users shall be able to specify the type of the art item they upload.
+   * 1.1.4.2.2. Registered users shall be able to specify the visibility settings of the art item they upload.
+   * 1.1.4.2.3. Registered users shall be able to add a title to the art item they upload.
+   * 1.1.4.2.4. Registered users shall be able to add tag(s) to the art item they upload.
+   * 1.1.4.2.5. Registered users shall be able to add a description to the art item they upload. 
+* 1.1.4.3. Registered users shall be able to like an art item. 
+* 1.1.4.4. Registered users shall be able to make comments on art items. 
+* 1.1.4.5. Registered users shall be able to like a comment/reply.
+* 1.1.4.6. Registered users shall be able to reply to a comment. Reply is also considered as a comment. 
+* 1.1.4.7. Registered users shall be able to edit their comments. Same functionality applies for replies.
+* 1.1.4.8. Registered users shall be able to attend an online/offline exhibitions as an attendee.
+* 1.1.4.9. Registered users shall be able to chat with other users. They shall be able to send and receive private messages.
+* 1.1.4.10. Registered users shall be able to bid on art items put for sale. (refer to 1.2.4.)
  
 </details>
 
 <details>
 <summary> 1.1.5. Copyright Infringement </summary>
 
-* 1.1.5.1. Users shall be able to demand copyright for an art item they created.
-* 1.1.5.2. Users shall be able to submit a copyright ticket to the moderator regarding a copyright issue.
+* 1.1.5.1. Active users shall be able to demand copyright for an art item they created.
+* 1.1.5.2. Active users shall be able to submit a copyright ticket to the moderator regarding a copyright issue.
 * 1.1.5.3. The moderator shall be able to receive a copyright ticket from another user.
 * 1.1.5.4. The moderator shall be able to ban a user that was mentioned in the copyright ticket and that didn't remove the art item related to the copyright ticket.
 * 1.1.5.5. The moderator shall be able to send an item removal request to the user that was mentioned in the copyright ticket.
-* 1.1.5.6. Users shall be able to write reports to the moderator about inappropriate content.
+* 1.1.5.6. Registered users shall be able to write reports to the moderator about inappropriate content.
 
  
 </details>
@@ -110,11 +125,11 @@
 <details>
 <summary> 1.1.6. Exhibitions </summary>
 
-* 1.1.6.1. Users shall be able to organize online or physical exhibitions.
+* 1.1.6.1. Active Users shall be able to organize online or physical exhibitions.
 * 1.1.6.2. Exhibition organizers shall be able to add other users as collaborator to the exhibition.
 * 1.1.6.3. Users shall be able to participate in an exhibition as a content creator.
 * 1.1.6.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
-* 1.1.6.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition.
+* 1.1.6.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition (refer to 1.2.1.).
 * 1.1.6.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
 
 </details>
@@ -124,7 +139,7 @@
 <details>
 <summary> 1.2.1. Notification </summary>
 
-* 1.2.1.1. Artists shall be able to notify their followers via this platform about online/offline exhibitions they open.
+* 1.2.1.1. Exhibition organizers shall be able to notify their followers via this platform about online/offline exhibitions they open.
 </details>
 
 <details>
@@ -148,29 +163,32 @@
 <summary> 1.2.4. Bidding System </summary>
 
 * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
-* 1.2.4.2 The system shall provide the active(level 2) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
-* 1.2.4.3 The system shall automatically close item to sale, when the deadline specified by the seller (active user) is reached.
-* 1.2.4.4 The system shall provide active users the opportunity to open item for sale, in the item addition stage.
-* 1.2.4.5 Active users shall be able to receive offers for their art items that are open for sale.
-* 1.2.4.6 Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
-* 1.2.4.7 Provided that their notifications are on, registered users that have bid on a specific item, should receive notifications, whenever that item receives an offer.
-* 1.2.4.8 The system shall provide the active user with the opportunity to either accept or decline an offer for their art item, within the duration specified by the bidder.
-* 1.2.4.9 In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
-* 1.2.4.10 Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
-* 1.2.4.11 The system shall automatically expire the bid, when the duration specified by the bidder is reached.
-* 1.2.4.12 Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
-* 1.2.4.13 In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to the moderator(admin) specifying the problem.
-* 1.2.4.14 A moderator shall be able to receive tickets about sale conflicts.
-* 1.2.4.15 The system should keep records of all the bids on an item.
-* 1.2.4.16 The system should provide the seller with the ability to view a list of previous bids, with sorting options including date and price.
-* 1.2.4.17 The system shall provide sellers (active user), with the ability to change the deadline and the minimum price for an art item that is for sale.
-* 1.2.4.18 The system should provide the seller and the buyer, a medium of communication via private messages (1.1.4.6).
+* 1.2.4.2. The system shall provide the active(level 2) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
+* 1.2.4.3. The system shall automatically close item to sale, when the deadline specified by the seller (active user) is reached.
+* 1.2.4.4. The system shall provide active users the opportunity to open item for sale, in the item addition stage.
+* 1.2.4.5. Active users shall be able to receive offers for their art items that are open for sale.
+* 1.2.4.6. Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
+* 1.2.4.7. Provided that their notifications are on, registered users that have bid on a specific item, shall receive notifications, whenever that item receives an offer.
+* 1.2.4.8. The system shall provide the active user with the opportunity to either accept or decline an offer for their art item, within the duration specified by the bidder.
+* 1.2.4.9. In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
+* 1.2.4.10. Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
+* 1.2.4.11. The system shall automatically expire the bid, when the duration specified by the bidder is reached.
+* 1.2.4.12. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
+* 1.2.4.13. In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to the moderator(admin) specifying the problem.
+* 1.2.4.14. A moderator shall be able to receive tickets about sale conflicts.
+* 1.2.4.15. The system should keep records of all the bids on an item.
+* 1.2.4.16. The system should provide the seller with the ability to view a list of previous bids, with sorting options including date and price.
+* 1.2.4.17. The system shall provide sellers (active user), with the ability to change the deadline and the minimum price for an art item that is for sale.
+* 1.2.4.18. The system should provide the seller and the buyer, a medium of communication via private messages (1.1.4.9).
 </details>
 
 <details>
 <summary> 1.2.5. Verification </summary> 
 
-* 1.2.5.1  If the artist claim for a verified account, the system,moderator, should verify them based on its artistic values that contribute to the platform, which is indicated as popularity.Popularity criteria are number of followers of the artist, number of exhibitions held by the artist, and number of copyrighted items of the artist.
+* 1.2.5.1. _Popularity_ shall be measured according to the number of followers they have, number of copyrighted items, number of partaken art exhibitions and number of comments on their art item.
+* 1.2.5.2. Active users shall be able to apply for an account verification.
+* 1.2.5.3. Moderators shall be responsible for account verification requests. They shall accept the requests if the _popularity_ criteria is satisfied, otherwise they shall reject.  
+
 
 </details>
 
@@ -178,38 +196,34 @@
 <summary> 1.2.6. Location </summary> 
 
 * 1.2.6.1. The system shall be able to track users' locations.
-* 1.2.6.2  The system should be able to keep and process users' location history.
+* 1.2.6.2. The system should be able to keep and process users' location history.
 </details>
 
 <details>
 <summary>  1.2.7. Annotation </summary>
 
-* 1.2.7.1 The system shall provide an annotation system with text or images for users.
-* 1.2.7.2  Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
+* 1.2.7.1. The system shall provide an annotation system with text or images for users.
+* 1.2.7.2.  Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
 </details>
 <details>
 <summary>  1.2.8. Level System </summary>
 
-* 1.2.8.1. System shall provide a level-based system to users according to their interaction with the community.
+* 1.2.8.1. System shall provide a level-based system to users according to their _interaction_ with the community.
 * 1.2.8.2. System shall measure the interaction of a user based on the _number of art items_ shared by the user and _number of comments_ made by him.
-* 1.2.8.3. Artists shall obtain extra abilities according to their level.
-  * 1.2.8.3.1. Level 0, guest user, shall search and view comments, art items, and user profiles. Level 1, registered user, shall comment, post an art item, follow, like, send a private message, delete his/her art item, attend exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest user. Level 2, active user, shall add new custom tags, get copyright for art items, hold exhibition, sell art items and submit a ticket to the system regarding a copyright issue in addition to actions of registered user.
+* 1.2.8.3. Users shall obtain extra abilities according to their level (available actions are listed below, please refer to the related requirements articles for details)
+  * 1.2.8.3.1. Level 0, guest user, shall search and view comments, art items, and user profiles. 
+  * 1.2.8.3.2. Level 1, registered user, shall comment, post an art item, follow, like, send a private message, delete his/her art item, attend exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest user. 
+  * 1.2.8.3.3. Level 2, active user, shall add new custom tags, get copyright for art items, hold exhibition, sell art items and submit a ticket to the system regarding a copyright issue in addition to actions of registered user.
 
 </details>
 
-<details>
-     <summary> 1.2.9. Copyright Requirements </summary> 
-
-* 1.2.9.1 The system should be able to issue copyright claims on demand.
-
-</details>
 
 # 2. Non-Functional Requirements
 <details>
-    <summary> 2.1 Portability</summary>
+    <summary> 2.1. Portability</summary>
     
-* 2.1.1 The system is mainly a web application with necessary API implementations.
-* 2.1.2 The system shall also have a native Android application that supports the same functionalities.
+* 2.1.1. The system is mainly a web application with necessary API implementations.
+* 2.1.2. The system shall also have a native Android application that supports the same functionalities.
 
 </details>
 <details>
@@ -220,32 +234,32 @@
 
 </details>
 <details>
-    <summary> 2.3 Accessibility</summary>
+    <summary> 2.3. Accessibility</summary>
     
-* 2.3.1 The system shall be accessible on Android Platforms and web platforms.
-* 2.3.2 The system shall be compatible with popular Android Platforms and popular web platforms.
-* 2.3.3 The systems UI shall be accessible by any user regardless of any disability.
-* 2.3.3.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
-* 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy.
-* 2.3.3.3. The interface should resize itself automatically according to the screen size of users' devices.
-* 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness.
+* 2.3.1. The system shall be accessible on Android Platforms and web platforms.
+* 2.3.2. The system shall be compatible with popular Android Platforms and popular web platforms.
+* 2.3.3. The systems UI shall be accessible by any user regardless of any disability.
+   * 2.3.3.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
+   * 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy.
+   * 2.3.3.3. The interface should resize itself automatically according to the screen size of users' devices.
+   * 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness.
 
 </details>
 <details>
-    <summary> 2.4 Availability</summary>
+    <summary> 2.4. Availability</summary>
 
-* 2.4.1 The project shall be available in English. 
-* 2.4.2 The project shall support Chrome, Safari, Firefox browsers.
-* 2.4.3 The mobile application shall be available for Android KitKat and later (99.4%).
-* 2.4.4 The system shall have 99% of uptime.
-* 2.4.5 In the case of an unexpected error, the system should recover in under 1 hour.
+* 2.4.1. The project shall be available in English. 
+* 2.4.2. The project shall support Chrome, Safari, Firefox browsers.
+* 2.4.3. The mobile application shall be available for Android KitKat and later (99.4%).
+* 2.4.4. The system shall have 99% of uptime.
+* 2.4.5. In the case of an unexpected error, the system should recover in under 1 hour.
 
 </details>
 <details>
-    <summary> 2.5 Privacy</summary>
+    <summary> 2.5. Privacy</summary>
 
-* 2.5.1 The project shall follow the rules defined by GDPR/KVKK.
-* 2.5.2 The system shall secure the private data of users, such as their contact and payment method, according to the law of the protection of personal data.
+* 2.5.1. The project shall follow the rules defined by GDPR/KVKK.
+* 2.5.2. The system shall secure the private data of users, such as their contact and payment method, according to the law of the protection of personal data.
 * 2.5.3 The copyright of artwork published should be protected. 
 </details>
 <details>
