@@ -30,7 +30,7 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 ![pg3](https://user-images.githubusercontent.com/44376034/159562666-9d495447-df5a-4bb9-b927-9fb05aec5f17.png)
 
 
-**4.** After letting him know, he navigates to the Gallery section. He creates a collection and publishes exhibition by adding Lev Logario as a collaborator. He sets starting date, ending date and notification preferences for his followers. He adds tags and names his gallery as "Landscapes". He could have chosen the physical exhibition option, however he wants to open an online exhibition. <br> <br>
+**4.** After letting him know, he navigates to the Gallery section. He creates a collection and publishes exhibition by adding Lev Logario as a collaborator. He sets starting date, ending date and notification preferences for his followers. He adds tags and gives a title to his gallery as "Landscapes". He writes a description about the exhibition. He could have chosen the physical exhibition option, however he wants to open an online exhibition. <br> <br>
 
 
 ![pg4](https://user-images.githubusercontent.com/44376034/159562669-a3e36135-8ee2-43a4-8a9d-b6d8ea6538eb.png)
