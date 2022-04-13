@@ -77,3 +77,18 @@
 
 </details>
 
+<details>
+    <summary> Week 6 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour 45 minutes  |  project planning   |  Attended [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)) |
+|  1 hour       |  documentation   |  Put together meeting notes for [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS), added it to wiki. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/63#issue-1194851263) that I have created.  |
+|  30 minutes       |  documentation   |  As discussed in Meeting#10 created the [issue](https://github.com/bounswe/bounswe2022group8/issues/65#issue-1194957875) for Work done part of Milestone1 report.  |
+|  2 hour       |  software design/revision   |  Redesigned the sequence diagram for bidding on an art item, after last weeks PS and added it to lucidchart.  |
+|  1 hour       |  documentation   |  Wrote this list.  |
+|  1 hour       |  documentation   |  Wrote this list.  |
+
+
+
+</details>
