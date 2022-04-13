@@ -93,21 +93,23 @@
 <details>
 <summary> 1.1.4. User Interaction </summary>
 
-* 1.1.4.1. Registered users shall be able to follow other users. They shall be able to unfollow them any time they want. 
-* 1.1.4.2. Registered users shall be able to upload and share art items.
-   * 1.1.4.2.1. Registered users shall be able to specify the type of the art item they upload.
-   * 1.1.4.2.2. Registered users shall be able to specify the visibility settings of the art item they upload.
-   * 1.1.4.2.3. Registered users shall be able to add a title to the art item they upload.
-   * 1.1.4.2.4. Registered users shall be able to add tag(s) to the art item they upload.
-   * 1.1.4.2.5. Registered users shall be able to add a description to the art item they upload. 
-* 1.1.4.3. Registered users shall be able to like an art item. 
-* 1.1.4.4. Registered users shall be able to make comments on art items. 
-* 1.1.4.5. Registered users shall be able to like a comment/reply.
-* 1.1.4.6. Registered users shall be able to reply to a comment. Reply is also considered as a comment. 
-* 1.1.4.7. Registered users shall be able to edit their comments. Same functionality applies for replies.
-* 1.1.4.8. Registered users shall be able to attend an online/offline exhibitions as an attendee.
-* 1.1.4.9. Registered users shall be able to chat with other users. They shall be able to send and receive private messages.
-* 1.1.4.10. Registered users shall be able to bid on art items put for sale. (refer to 1.2.4.)
+* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users,follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
+* 1.1.4.2. Registered users shall be able to unfollow the users they have followed before.
+* 1.1.4.3. Registered users shall be able to upload and share art items.
+   * 1.1.4.3.1. Registered users shall be able to specify the type of the art item they upload.
+   * 1.1.4.3.2. Registered users shall be able to specify the visibility settings of the art item they upload. Art items can be visible to the public or to the followers of the user.
+   * 1.1.4.3.3. Registered users shall be able to add a title to the art item they upload.
+   * 1.1.4.3.4. Registered users shall be able to add tag(s) to the art item they upload.
+   * 1.1.4.3.5. Registered users shall be able to add a description to the art item they upload. 
+* 1.1.4.4. Registered users shall be able to like an art item. 
+* 1.1.4.5. Registered users shall be able to make comments on art items. 
+* 1.1.4.6. Registered users shall be able to like a comment/reply.
+* 1.1.4.7. Registered users shall be able to reply to a comment. Reply is also considered as a comment. 
+* 1.1.4.8. Registered users shall be able to edit their comments. Same functionality applies for replies.
+* 1.1.4.9. Registered users shall be able to attend an online exhibition as an attendee.
+* 1.1.4.10. Registered users shall be able to mark themselves as attendee to an offline exhibition by giving their location.
+* 1.1.4.10. Registered users shall be able to chat with other users. They shall be able to send and receive private messages.
+* 1.1.4.11. Registered users shall be able to bid on art items put for sale. (refer to 1.2.4.)
 
  
 </details>
