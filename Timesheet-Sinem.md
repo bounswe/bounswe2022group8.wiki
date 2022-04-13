@@ -60,3 +60,16 @@
 
 
 </details>
+
+<details>
+    <summary> Week 6 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+| 1.5      | Project Planning|  Attending weekly meetings on discord |
+|  1.5         |  PS  | Attending PS |
+| 1        |  Requirements Elicitation  | Worked on requirements for Exhibition and Notification. Related issues: [#66](https://github.com/bounswe/bounswe2022group8/issues/66), [#68](https://github.com/bounswe/bounswe2022group8/issues/68)|
+| 1        |  Requirements Elicitation  | Reviewed the modifications on the requirements stated in issues [#53](https://github.com/bounswe/bounswe2022group8/issues/53), [#54](https://github.com/bounswe/bounswe2022group8/issues/54)|
+
+
+</details>
