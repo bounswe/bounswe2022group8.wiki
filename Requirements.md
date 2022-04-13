@@ -43,7 +43,7 @@
 * **Follower**: A registered user following another registered user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
 * **Inappropriate Content**: Hate speech, predatory behavior, graphic violence, malicious attacks, and content that promotes harmful or dangerous behavior.
 * **Geotagging**: Geotagging is the process of appending geographic coordinates to media based on the location of a mobile device. Geotags can be applied to photos, videos, websites, text messages, and QR codes, and could also include time stamps or other contextual information.
-
+* **Bookmark**: Bookmarking is recording the address (URL) of a webpage to enable quick access in the future. Bookmarking an art item, exhibition or comment is storing the URLs of related entities for later reference.
 
 # Requirements
 
