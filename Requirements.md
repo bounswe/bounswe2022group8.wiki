@@ -41,6 +41,7 @@
 * **Chat**: User-to-user messaging interface that also keeps track of conversation history.
 * **Follower**: A registered user following another registered user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
 * **Inappropriate Content**: Hate speech, predatory behavior, graphic violence, malicious attacks, and content that promotes harmful or dangerous behavior.
+* **Geotagging**: Geotagging is the process of appending geographic coordinates to media based on the location of a mobile device. Geotags can be applied to photos, videos, websites, text messages, and QR codes, and could also include time stamps or other contextual information.
 
 
 # Requirements
@@ -175,9 +176,10 @@
 * 1.2.3.2. _Activity history_ shall consist of following activities of the registered user: art items to which he made a comment or under which he replied to a comment, art items he liked, art items under which he liked comments, users he follows, exhibitions he attended.
 * 1.2.3.3. _Activity history_ should include art items viewed by the user.
 * 1.2.3.4. The platform shall track the locations shared by the user using geotagging. (1.1.6.6.)
-* 1.2.3.5. The platform shall recommend physical exhibitions according to the users’ interests based on their geotag history.
-* 1.2.3.6. The platform shall recommend different art items based on the activity history of the registered user. Recommended art items shall be displayed on the homepage of the registered user.
-* 1.2.3.7. The platform shall recommend different users based on the activity history of the registered user. Recommended users shall be displayed on the homepage of the registered user.
+* 1.2.3.5. The platform shall recommend physical exhibitions according to the users’ interests based on their activity and geotag history.
+* 1.2.3.6. The platform shall recommend online exhibitions according to the users’ interests based on their activity.
+* 1.2.3.7. The platform shall recommend different art items based on the activity history of the registered user. Recommended art items shall be displayed on the homepage of the registered user.
+* 1.2.3.8. The platform shall recommend different users based on the activity history of the registered user. Recommended users shall be displayed on the homepage of the registered user.
 
 </details>
 
