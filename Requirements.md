@@ -8,7 +8,8 @@
 * **Copyright ticket:** A copyright infringement ticket, which can be created and received by users of the platform. 
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
-* **Tag**: A string which can be used to identify an art item, exhibition or search for semantically related art items.
+* **Semantic tag**: A string which can be used to identify an art item, exhibition or search for semantically related art items.
+* **Tag**: A string which can be used to identify an art item.
 * **Type**: A string that defines the category of the art item.
 * **Title**: A distinguishing and descriptive name of an art item.
 * **Description**: An entry, statement that gives details about the art item, written by the owner of the work.
@@ -139,6 +140,22 @@
 * 1.1.6.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
 * 1.1.6.7. Exhibition organizers shall be able to set the start and end date of the exhibition.
 * 1.1.6.8. Exhibition organizers shall be able to tag the exhibition with the existing tags created by active users.
+* 1.1.6.9. Exhibition organizers shall be able to set title and description for the exhibition.
+
+</details>
+
+<details>
+<summary> 1.1.7. Annotations </summary>
+
+* 1.1.7.1. Registered users shall be able to bookmark art items, online/offline exhibitions and comments.
+* 1.1.7.2. Registered users shall be able to annotate the text content with semantic tags, text or image. Text may be a URL that serves as a hyperlink.
+   * 1.1.7.2.1. Registered users shall be able to annotate content in the comments/replies. 
+   * 1.1.7.2.2 Registered users shall be able to annotate content in the descriptions of the art items.
+   * 1.1.7.2.3 Registered users shall be able to annotate content in the titles of the art items.
+   * 1.1.7.2.4. Registered users shall be able to annotate content in the descriptions of the online/offline exhibitions.
+   * 1.1.7.2.5. Registered users shall be able to annotate content in the titles of the online/offline exhibitions.
+* 1.1.7.3. Registered users shall be able to annotate the image content with semantics tags, text or image.
+   * 1.1.7.3.1. Registered users shall be able to annotate the art items in the platform.
 
 </details>
 
@@ -227,7 +244,8 @@
 <summary>  1.2.7. Annotation </summary>
 
 * 1.2.7.1. The system shall provide an annotation system with text or images for users.
-* 1.2.7.2.  Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
+* 1.2.7.2. Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
+* 1.2.7.3. Semantic tags in the annotations shall be used for semantic search by the system.
 </details>
 <details>
 <summary>  1.2.8. Level System </summary>
