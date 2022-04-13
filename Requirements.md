@@ -307,6 +307,8 @@ standards](https://www.w3.org/standards/).
 <details>
     <summary> 2.8 Capacity </summary>
 
+* 2.8.1 Each art item uploaded by a registered user shall not exceed 10 MB in size.
+
 </details>
 
 
