@@ -44,4 +44,24 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 * Created project planning with Furkan, Elif and Sinem.
 * Documented list and status of deliverables & evaluation for Milestone I.
  
+------------
+**Sinem Koçoğlu**
+
+* Attended Weekly Meetings 
+* Created Personal Wiki Page
+* Added Personal GitHub Repo
+* Created Timesheet and updated weekly
+* Research about Git
+* Research About Art Community Platforms
+* Attended Problem Sessions
+* Created draft for System Requirements and develop it with Hebun and Doğukan
+* Review and contribution for the third scenario(Collaborator)
+* Created and developed Collaborator Scenario&Mockup(third scenario) and visual material with Karahan
+* Attended Customer Meeting #1
+* Contributed Class Diagram
+* Created the Sequence Diagram for Holding an Exhibition
+* Review Use Case Diagram to add missing requirements
+* Contributed to user, system and nonfunctional requirements.
+* Created Project planning with Karahan, Furkan and Elif
+
 
