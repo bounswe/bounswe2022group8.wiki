@@ -23,12 +23,14 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 11. Now, she is dreaming about to have the art work on the wall of her loft.
 
 # Acceptance Criteria
-* 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
-* 1.1.4.1. Users shall be able to follow other users.
-* 1.2.2.1. The system should allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
+* 1.1.1.4. Users shall be able to log in to the application using their credentials, (username or password), and password.
+* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users,follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
+* 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
 * 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
-* 1.2.3.1. The platform should also track users’ activities, and based on the history, the platform may recommend similar artworks or artists of the users’ interests.
-* 1.2.4.1. The platform shall offer a bidding system for the copyrighted artworks by the demand of the owner, and thus, artists can sell their items via this platform.
+* 1.2.3.1. The platform shall track registered users’ activities and store the activity history.
+* 1.2.3.6. The platform shall recommend different art items based on the activity history of the registered user. Recommended art items shall be displayed on the homepage of the registered user.
+* 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
+* 1.2.4.10. Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
 
 # Mockup
 1. Zeynep logs in to the platform on the mobile application by entering her email address and password.
