@@ -57,7 +57,7 @@
    * 1.1.1.1.1. Users who are registered by providing their credentials listed above, shall confirm their accounts by clicking on the link provided in the confirmation email sent to their e-mail accounts.
 * 1.1.1.2. Users should be able to register with their Google accounts.
 * 1.1.1.3. Users should be able to login with their Google accounts, provided that they have registered to the application using their Google accounts. (1.1.1.2) 
-* 1.1.1.4. Users shall be able to log in to the application using their credentials, (username or password), and password.
+* 1.1.1.4. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
 * 1.1.1.5. Users shall be able to safely log out.
 * 1.1.1.6. Registered users shall be able to reset their passwords when logged in from profile settings.
 * 1.1.1.7. Registered users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
