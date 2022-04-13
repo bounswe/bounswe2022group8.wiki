@@ -2,7 +2,7 @@
  
 📅 **Date:** 01 March 2022  <br>
 📍 **Location:** Discord  <br>
-✏️ **Note Taker:** Sena Mumcu  <br>
+✏️ **Note Taker:** Karahan Saritas  <br>
 ⌚ **Duration:** 1 hour <br>
 
 🙋 **Attendees:**
