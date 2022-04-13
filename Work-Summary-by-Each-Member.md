@@ -38,8 +38,7 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 * Created Questions wiki page and added some Q&A from our meetings.
 * Created Collaboration Scenario&Mockup (third scenario) with Sinem. Developed visual material.
 * Made research about diagrams and examined different educational materials to understand the concept.
-* Developed the skeleton of the use-case diagram.
-* Contributed to class diagram.
+* Contributed to use-case, class and sequence diagrams.
 * Created _Comment_ sequence diagram.
 * Created project planning with Furkan, Elif and Sinem.
 * Documented list and status of deliverables & evaluation for Milestone I.
