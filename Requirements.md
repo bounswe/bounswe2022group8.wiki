@@ -172,7 +172,10 @@
 * 1.2.1.6. Bidder shall be notified when the seller declines the given offer.
 * 1.2.1.7. Users making an offer on an art item shall be notified when the art item receives a new offer.
 * 1.2.1.8. Moderator shall be notified when a ticket about a problem or copyright is submitted by an active user.
-* 1.2.1.9  Users shall be notified when an error is occurred during an action.
+* 1.2.1.9. Users shall be notified when an error is occurred during an action.
+* 1.2.1.10. Users shall be notified when they receive a follow request.
+* 1.2.1.11. Users shall be notified when their follow request is accepted. 
+* 1.2.1.12. Users shall not be notified when their follow request is rejected. 
 
 </details>
 
@@ -269,10 +272,10 @@
 
 </details>
 <details>
-    <summary> 2.2 Performance</summary>
+    <summary> 2.2. Performance</summary>
     
-* 2.2.1 The system shall respond to requests within 2 seconds (Except possibly at the payment stage).
-* 2.2.2 The system should support up to 5000 requests per second.
+* 2.2.1. The system shall respond to requests within 2 seconds (Except possibly at the payment stage).
+* 2.2.2. The system should support up to 5000 requests per second.
 
 </details>
 <details>
@@ -302,30 +305,30 @@
 
 * 2.5.1. The project shall follow the rules defined by GDPR/KVKK.
 * 2.5.2. The system shall secure the private data of users, such as their contact and payment method, according to the law of the protection of personal data.
-* 2.5.3 The copyright of artwork published should be protected. 
+* 2.5.3. The copyright of artwork published should be protected. 
 </details>
 <details>
-    <summary> 2.6 Security</summary>
+    <summary> 2.6. Security</summary>
 
-* 2.6.1 User passwords shall be at least 8 characters long and include both letters and numbers.
-* 2.6.2 User passwords shall be stored in a database using SHA-256 hashing function.
-* 2.6.3 The system shall run frequent and regular backups.
-* 2.6.4 The system should be secure against malicious attacks. 
-* 2.6.5 The website shall be able to work with up to date softwares.
+* 2.6.1. User passwords shall be at least 8 characters long and include both letters and numbers.
+* 2.6.2. User passwords shall be stored in a database using SHA-256 hashing function.
+* 2.6.3. The system shall run frequent and regular backups.
+* 2.6.4. The system should be secure against malicious attacks. 
+* 2.6.5. The website shall be able to work with up to date softwares.
 </details>
 
 <details>
-    <summary> 2.7 Annotations</summary>
+    <summary> 2.7. Annotations</summary>
 
-* 2.7.1 Annotations shall comply with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and follow [W3C 
+* 2.7.1. Annotations shall comply with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and follow [W3C 
 standards](https://www.w3.org/standards/).
 
 </details>
 
 <details>
-    <summary> 2.8 Capacity </summary>
+    <summary> 2.8. Capacity </summary>
 
-* 2.8.1 Each art item uploaded by a registered user shall not exceed 10 MB in size.
+* 2.8.1. Each art item uploaded by a registered user shall not exceed 10 MB in size.
 
 </details>
 
