@@ -56,27 +56,27 @@ Being a verified account holder and a constant user of the app, he logs into his
 
 
 ## Acceptance Criteria
-* He manages to log into his account. (**[Requirement](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) 1.1.1.3**)
-* User manages to add a new art item with his specific requirements such as being for sale. (**Requirement 1.2.4.4**, Requirement 1.2.4.2, Requirement 1.2.4.1, Requirement 1.1.3.7)
+* He manages to log into his account. (**Requirement 1.1.1.4**)
+* User manages to add a new art item with his specific requirements such as being for sale. (**Requirement 1.2.4.4, Requirement 1.2.4.2, Requirement 1.2.4.1, Requirement 1.1.3.7**)
 * He makes a copyright request during item addition. (**Requirement 1.1.5.1**)
-* He gets notification for the received offer.(**Requirement 1.2.4.6**, Requirement 1.2.4.5, Requirement 1.1.3.6)
-* He manages to accept the offer. (**Requirement 1.2.4.8**, Requirement 1.2.4.9, Requirement 1.2.4.12  )
-* Users having bid on that painting receive a notification, to have a chance to raise the current offer. (**Requirement 1.2.4.7**, Requirement 1.1.3.6 )
+* He gets notification for the received offer.(**Requirement 1.2.4.6, Requirement 1.2.4.5, Requirement 1.1.3.6, Requirement 1.2.1.4**)
+* He manages to accept the offer. (**Requirement 1.2.4.8, Requirement 1.2.4.9, Requirement 1.2.4.12**)
+* Users having bid on that painting receive a notification, to have a chance to raise the current offer. (**Requirement 1.2.4.7, Requirement 1.2.1.7, Requirement 1.1.3.6**)
 
 ### Requirements Mentioned Above
-    * 1.1.1.3. Users shall be able to log in to the application using their credentials, username, and password.
+    * 1.1.1.4. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
     * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
-    * 1.2.4.2 The system shall provide the active(level 2) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
-    * 1.2.4.4 The system shall provide active users the opportunity to open item for sale, in the item addition stage.
-    * 1.2.4.5 Active users shall be able to receive offers for their art items that are open for sale.
-    * 1.2.4.6 Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
-    * 1.2.4.7 Provided that their notifications are on, registered users that have bid on a specific item, should receive notifications, whenever that item receives an offer.
-    * 1.2.4.8 The system shall provide the active user with the opportunity to either accept or decline an offer for their art item, within the duration specified by the bidder.
-    * 1.2.4.9 In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
-    * 1.2.4.12 Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
-    * 1.1.3.6. Users shall be able to mute or enable notifications.
-    * 1.1.3.7. Users shall be able to create new tags
-    * 1.1.5.1. Users shall be able to demand copyright for an art item they created.
-    * 1.2.1. Notification
-    * 1.2.4. Payment System
+    * 1.2.4.2. The system shall provide the active(level 2) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
+    * 1.2.4.4. The system shall provide active users the opportunity to open item for sale, in the item addition stage.
+    * 1.2.4.5. Active users shall be able to receive offers for their art items that are open for sale.
+    * 1.2.4.6. Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
+    * 1.2.4.7. Provided that their notifications are on, registered users that have bid on a specific item, should receive notifications, whenever that item receives an offer.
+    * 1.2.4.8. The system shall provide the active user with the opportunity to either accept or decline an offer for their art item, within the duration specified by the bidder.
+    * 1.2.4.9. In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
+    * 1.2.4.12. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
+    * 1.1.3.6. Registered users shall be able to mute or enable notifications.
+    * 1.1.3.7. Active users shall be able to create new tags for the art items.
+    * 1.1.5.1. Active users shall be able to demand copyright for an art item they created.
+    * 1.2.1.4. Seller shall be notified about offers they receive for the art items.
+    * 1.2.1.7. Users making an offer on an art item shall be notified when the art item receives a new offer.
  
