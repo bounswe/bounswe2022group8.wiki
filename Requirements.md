@@ -26,6 +26,7 @@
 * **Profile page**:  A page that gives information about the user. Profile page contains all the art items shared by the user.
 * **Activity History**: A list containing all activity that a registered user made including posted art items, liked art items, comments, tag history, search history and location history. This list is the basis of personalized recommendations for a registered user.
 * **Attendee**: A user who attends an online/offline exhibition.
+* **Participant:** An abstract class extending registered user. Participants of an exhibition can either be a collaborator or an exhibition organizer.
 * **Collaborator**: A user who works jointly with other collaborators in an exhibition.
 * **Exhibition Organizer**: A user who organizes/publishes an online/offline exhibition. Exhibition organizer can change settings of the exhibition, and can invite other users as collaborators. An exhibition organizer can hold the exhibition solo or collaboratively with other users, who will be called as _collaborators_.
 * **Bid**: Class attached to an art item, specifying the attempt made to purchase the item by a registered user, provided that the item is for sale. Includes duration and amount.
@@ -81,9 +82,9 @@
 
 * 1.1.3.1. Registered users shall have a profile page with some functionalities provided below.
 * 1.1.3.2. Registered users shall be able to add short descriptions about themselves to their profile page.
-* 1.1.3.3. Registered users shall be able to change their profile picture.
+* 1.1.3.3. Registered users shall be able to upload/change their profile picture.
 * 1.1.3.4. Registered users shall be able to provide name, surname, age and location.
-* 1.1.3.5. Registered users shall be able to change visibility of a specific art item posted by them. If the visibility of the art item is set to private, then only the followers of the user shall be able to examine it.
+* 1.1.3.5. Registered users shall be able to change visibility of a specific art item posted by them. If the visibility of the art item is set to private, then only the followers of the user shall be able to view it.
 * 1.1.3.6. Registered users shall be able to mute or enable notifications.
 * 1.1.3.7. Active users shall be able to create new tags for the art items.
 * 1.1.3.8. Registered Users shall be able to see their level based on their _interaction_ in the application. _Interaction_ shall be measured according to the number of comments and shares they did on the platform. 
@@ -95,7 +96,7 @@
 <details>
 <summary> 1.1.4. User Interaction </summary>
 
-* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users,follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
+* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users, follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
 * 1.1.4.2. Registered users shall be able to unfollow the users they have followed before.
 * 1.1.4.3. Registered users shall be able to upload and share art items.
    * 1.1.4.3.1. Registered users shall be able to specify the type of the art item they upload.
@@ -105,7 +106,7 @@
    * 1.1.4.3.5. Registered users shall be able to add a description to the art item they upload. 
 * 1.1.4.4. Registered users shall be able to like an art item. 
 * 1.1.4.5. Registered users shall be able to make comments on art items. 
-* 1.1.4.6. Registered users shall be able to like a comment/reply.
+* 1.1.4.6. Registered users shall be able to like a comment.
 * 1.1.4.7. Registered users shall be able to reply to a comment. Reply is also considered as a comment. 
 * 1.1.4.8. Registered users shall be able to edit their comments. Same functionality applies for replies.
 * 1.1.4.9. Registered users shall be able to attend an online exhibition as an attendee.
@@ -123,7 +124,7 @@
 * 1.1.5.2. Active users shall be able to submit a copyright ticket to the moderator regarding a copyright issue.
 * 1.1.5.3. The moderator shall be able to receive a copyright ticket from another user.
 * 1.1.5.4. The moderator shall be able to ban a user that was mentioned in the copyright ticket and that didn't remove the art item related to the copyright ticket.
-* 1.1.5.5. The moderator shall be able to send an item removal request to the user that was mentioned in the copyright ticket.
+* 1.1.5.5. The moderator shall be able to send an item removal request notation to the user that was mentioned in the copyright ticket.
 * 1.1.5.6. Registered users shall be able to write reports to the moderator about inappropriate content.
 
  
@@ -133,15 +134,16 @@
 <summary> 1.1.6. Exhibitions </summary>
 
 * 1.1.6.1. Registered Users shall be able to organize online or physical exhibitions.
-* 1.1.6.2. Exhibition organizers shall be able to add other users as collaborator to the exhibition.
-* 1.1.6.3. Registered Users shall be able to participate in an exhibition as a collaborator.
-* 1.1.6.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
-* 1.1.6.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition (refer to 1.2.1.).
+* 1.1.6.2. Exhibition organizers shall be able to add other users as collaborator or exhibition organizer to the exhibition.
+* 1.1.6.3. Registered users shall be able to attend an exhibition as an attendee. This type of involvement only grants viewing rights, no ability to make any changes.
+* 1.1.6.4. Participants shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
+* 1.1.6.5. Exhibition organizers shall be able to send notifications to their followers about the exhibition (refer to 1.2.1.).
 * 1.1.6.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
 * 1.1.6.7. Exhibition organizers shall be able to set the start and end date of the exhibition.
 * 1.1.6.8. Exhibition organizers shall be able to tag the exhibition with the existing tags created by active users.
 * 1.1.6.9. Exhibition organizers shall be able to set title and description for the exhibition.
-* 1.1.6.10. Exhibition organizers shall confirm or reject proposed art items by the collaborators in order to open add them to the exhibition.
+* 1.1.6.10 Each added art item must be approved by an organizer in order to be visible (properly included) in the exhibition.
+* 1.1.6.11 Exhibition organizers shall be able to approve/reject art items added to the exhibition by participants.
 
 </details>
 
