@@ -3,7 +3,7 @@
 * **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a _level 0_ user. 
 * **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a _level 1_ user. Registered User extends the Guest User, meaning that a registered user can perform all the functionalities provided for a guest user.
 * **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to a moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a _level 2_ user. Active User extends the Registered User, meaning that an active user can perform all the functionalities provided for a registered user.
-* **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions. Moderator extends the Active User, meaning that technically a moderator can perform all the functionalities provided for an active user.
+* **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions. Moderator extends the Active User, meaning that technically a moderator can perform all the functionalities provided for an active user. Moderator and admin can be used interchangeably for the project although we sticked to the term, moderator.
 * **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Copyright ticket:** A copyright infringement ticket, which can be created and received by users of the platform. 
 * **Art Item**: A visual piece of art belonging to a specific user, possibly having copyright.
@@ -38,7 +38,7 @@
 * **Annotation**: A Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.
 * **Notification**: A message that notifies a registered user when another registered user sent a message to the user, followed the user, commented on an art item of the user, liked an art item of the user, an art item of the user is sold or an art item removal is requested to the user. In accordance with the recommendation algorithm, the system may also send notifications to users.
 * **Transaction**: Exchange of art item(s) and money based on trust between two active users. 
-* **Ticket**: A request sent to an admin for help with a problem with copyright or transaction issues by an active user. 
+* **Ticket**: A request sent to a moderator for help with a problem with copyright or transaction issues by an active user. 
 * **Message**: A piece of information that a registered user sends to another registered user through chatting system. When a message is sent, message receiver gets a notification. 
 * **Chat**: User-to-user messaging interface that also keeps track of conversation history.
 * **Follower**: A registered user following another registered user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
