@@ -85,4 +85,8 @@
 |  6 | 4 hours | Project Description / Executive Summary | Writing the [Executive summary](https://github.com/bounswe/bounswe2022group8/issues/77) of the Milestone 1 Report.|
 |  6 | 2 hours | Project Status Diagram | Creating [Project status diagram](https://github.com/bounswe/bounswe2022group8/issues/78) for milestone report. |
 |  6 | 1 hour 30 minutes | Effort tracking | Filling this document. Tracking and gathering all the tasks done for these weeks |
+|  6 | 30 minutes | Review: Milestone | Reviewing milestone report and making necessary changes. Reviewing [List and Status of Deliverables](https://github.com/bounswe/bounswe2022group8/issues/74#issuecomment-1099099832)  |
+
+
+
 </details>
