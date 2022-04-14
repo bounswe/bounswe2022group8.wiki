@@ -157,8 +157,7 @@
    * 1.1.7.2.3 Registered users shall be able to annotate content in the titles of the art items.
    * 1.1.7.2.4. Registered users shall be able to annotate content in the descriptions of the online/offline exhibitions.
    * 1.1.7.2.5. Registered users shall be able to annotate content in the titles of the online/offline exhibitions.
-* 1.1.7.3. Registered users shall be able to annotate the image content with semantics tags, text or image.
-   * 1.1.7.3.1. Registered users shall be able to annotate the art items in the platform.
+
 
 </details>
 
