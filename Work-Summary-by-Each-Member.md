@@ -62,3 +62,12 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 * Review Use Case Diagram to add missing requirements
 * Contributed to user, system and nonfunctional requirements.
 * Created Project planning with Karahan, Furkan and Elif
+
+
+
+| column 1 | column 2 | column 3 |
+| ali | Weekly Meetings  | atending weekly meeting links |
+| ali | Requirements elicititation | reviewing and making necessary changes  << all related requirements efforts and links >> |
+....
+...
+
