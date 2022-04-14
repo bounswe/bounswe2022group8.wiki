@@ -62,11 +62,3 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 * Review Use Case Diagram to add missing requirements
 * Contributed to user, system and nonfunctional requirements.
 * Created Project planning with Karahan, Furkan and Elif
-
-
-please continue using this template, already existing ones will be updated
-| column 1 | column 2 | column 3 |
-|------------|----------| -------- |
-| ali | <ul><li>falan</li><li>filan</li></ul> | <ul><li>falanın linkleri</li><li>filanın linkleri</li></ul> |
-| veli |  <ul><li>falan</li><li>filan</li></ul> | <ul><li>falanın linkleri</li><li>filanın linkleri</li></ul> |
-| bilmem |  <ul><li>falan</li><li>filan</li></ul> | <ul><li>falanın linkleri</li><li>filanın linkleri</li></ul> |
