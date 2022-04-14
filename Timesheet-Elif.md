@@ -68,10 +68,10 @@
 |  2 hours 30 minutes       |  Project Planning   |  Attended [Meeting#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237) and actively participated in the discussion. We decided on main types of classes, how to distinguish different types of users, the main actions for the use case, key scenarios for the sequence diagram and more.   |
 |  2 hours 45 minutes       |  revision/software design   |  Revised what had already been done to the Use Case diagram (in accordance with [Meeting#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)). Made some changes and additions and suggested some more. Comments can be seen below the [issue](https://github.com/bounswe/bounswe2022group8/issues/47)  |
 |  1 hour 30 minutes       |  revision/software design   |  Examined the current state of the class diagram, created <<enumeration>>NotificationType and specified the fields and functions of Notification & <<enumeration>>NotificationType. Created the [issue](https://github.com/bounswe/bounswe2022group8/issues/49) for the class diagram.  |
-|  2 hours 30 minutes       |   Project Planning  |  Attended [Meeting #8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F). Actively participated in discussions. I think we changed the structure of the exhibition in use-case in this meeting and some revisions and more. Honestly I attended so many meetings this week that I can remember which is which. To the point that it felt weird not having a meeting after iftar on wednesday.  |
+|  2 hours 30 minutes       |   Project Planning  |  Attended [Meeting #8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F). Actively participated in discussions. I think we changed the structure of the exhibition in use-case in this meeting and some revisions and more.  |
 |  2 hours       |  Project Planning | Attended [Meeting#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239). Again actively participated. Highlights are; we made changes to search engine and changed class structure of the bidding system on this one.  |
 |  1 hour 30 minutes       |  software design   |  The classes of bidding system needed some attention after Meeting#9's changes. So I added some fields and functions. Here's the related [comment](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1088296323).  |
-|  1 hour  |  project planning   |  Made the first draft for sequence diagram for bidding on an item case. But this won't be the final version after reviewing it in [Meeting#10(PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)). But folks that's it for week5, stay tuned to see what happens next week. Probably more meetings huh? Shocker, jk. Must. Stop. Now. Seriously. Can't stop writing. Noo, stop dreading the next task.  |
+|  1 hour  |  project planning   |  Made the first draft for sequence diagram for bidding on an item case. But this won't be the final version after reviewing it in [Meeting#10(PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)). But folks that's it for week5, stay tuned to see what happens next week.  |
 |  50 minutes       |  documentation   |  Wrote this list.  |
 
 
@@ -82,14 +82,16 @@
 
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
-|  1 hour 45 minutes  |  project planning   |  Attended [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)) |
-|  1 hour       |  documentation   |  Put together meeting notes for [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS), added it to wiki. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/63#issue-1194851263) that I have created.  |
+|  1 hour       |  repo enhancement   |  Created [issue templates](https://github.com/bounswe/bounswe2022group8/wiki/issueTemplates).  |
+|  1 hour 45 minutes  |  project planning   |  Attended [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)). |
+|  1 hour       |  documentation   |  Put together meeting notes for [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)), added it to wiki. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/63#issue-1194851263) that I have created.  |
 |  30 minutes       |  documentation   |  As discussed in Meeting#10 created the [issue](https://github.com/bounswe/bounswe2022group8/issues/65#issue-1194957875) for Work done part of Milestone1 report.  |
 |  2 hours 40 minutes       |  software design/revision   |  Redesigned the sequence diagram for bidding on an art item, after revisions of last weeks PS and added it to lucidchart.  |
 |  1.5 hours       |  design/documentation   |  Rewrote bidding system requirements in accordance with the updates, added 1.2.4.1 through 1.2.4.18. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/64#issue-1194941813) that I have created.  |
-|  1 hour       |  documentation   |  Wrote this list.  |
-|  1 hour       |  documentation   |  Wrote this list.  |
-|  1 hour       |  documentation   |  Wrote this list.  |
+|  25 minutes       |  design/documentation   |  Updated [Scenario2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2) preconditions and acceptance criteria. Here' the related [issue](https://github.com/bounswe/bounswe2022group8/issues/59)  |
+|  1 hour       |  research   |  Made research for Milestone1 report. Went through the description and previous years' repos.  |
+|  1 hour       |  project planning   |  Attended [Meeting#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311). We made some changes to the sequence diagrams, non-functional requirements and made decisions about the Milestone1 report.|
+|  44 minutes       |  documentation   |  Wrote this list.  |
 
 
 
