@@ -134,13 +134,14 @@
 
 * 1.1.6.1. Registered Users shall be able to organize online or physical exhibitions.
 * 1.1.6.2. Exhibition organizers shall be able to add other users as collaborator to the exhibition.
-* 1.1.6.3. Users shall be able to participate in an exhibition as a content creator.
+* 1.1.6.3. Registered Users shall be able to participate in an exhibition as a collaborator.
 * 1.1.6.4. Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
 * 1.1.6.5. Exhibition organizer shall be able to send a notification to his followers about the exhibition (refer to 1.2.1.).
 * 1.1.6.6. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
 * 1.1.6.7. Exhibition organizers shall be able to set the start and end date of the exhibition.
 * 1.1.6.8. Exhibition organizers shall be able to tag the exhibition with the existing tags created by active users.
 * 1.1.6.9. Exhibition organizers shall be able to set title and description for the exhibition.
+* 1.1.6.10. Exhibition organizers shall confirm or reject proposed art items by the collaborators in order to open add them to the exhibition.
 
 </details>
 
