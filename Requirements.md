@@ -2,7 +2,7 @@
 * **User**: A person who opens and uses the application or website. A user can be registered or unregistered. 
 * **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a _level 0_ user. 
 * **Registered User**: A registered user is the user of the application or website who has previously registered. It can also be referred to as a _level 1_ user. Registered User extends the Guest User, meaning that a registered user can perform all the functionalities provided for a guest user.
-* **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to the moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a _level 2_ user. Active User extends the Registered User, meaning that an active user can perform all the functionalities provided for a registered user.
+* **Active User**: An active user is a registered user who can additionally sell an art item, receive an offer for an art item, create a custom tag, submit a ticket to a moderator regarding a copyright issue and demand copyright for an art item. It can also be referred to as a _level 2_ user. Active User extends the Registered User, meaning that an active user can perform all the functionalities provided for a registered user.
 * **Moderator**: A user that has access to most of the functionalities of the platform, who also controls other users' actions. Moderator extends the Active User, meaning that technically a moderator can perform all the functionalities provided for an active user.
 * **Copyright**: A type of intellectual property that protects the work of the creator, and gives its owner the permission to copy and distribute the work.
 * **Copyright ticket:** A copyright infringement ticket, which can be created and received by users of the platform. 
@@ -121,11 +121,11 @@
 <summary> 1.1.5. Copyright Infringement </summary>
 
 * 1.1.5.1. Active users shall be able to demand copyright for an art item they created.
-* 1.1.5.2. Active users shall be able to submit a copyright ticket to the moderator regarding a copyright issue.
-* 1.1.5.3. The moderator shall be able to receive a copyright ticket from another user.
-* 1.1.5.4. The moderator shall be able to ban a user that was mentioned in the copyright ticket and that didn't remove the art item related to the copyright ticket.
-* 1.1.5.5. The moderator shall be able to send an item removal request notation to the user that was mentioned in the copyright ticket.
-* 1.1.5.6. Registered users shall be able to write reports to the moderator about inappropriate content.
+* 1.1.5.2. Active users shall be able to submit a copyright ticket to a moderator regarding a copyright issue.
+* 1.1.5.3. A moderator shall be able to receive a copyright ticket from another user.
+* 1.1.5.4. A moderator shall be able to ban a user that was mentioned in the copyright ticket and that didn't remove the art item related to the copyright ticket.
+* 1.1.5.5. A moderator shall be able to send an item removal request notation to the user that was mentioned in the copyright ticket.
+* 1.1.5.6. Registered users shall be able to write reports to a moderator about inappropriate content.
 
  
 </details>
@@ -222,7 +222,7 @@
 * 1.2.4.10. Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
 * 1.2.4.11. The system shall automatically expire the bid, when the duration specified by the bidder is reached.
 * 1.2.4.12. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
-* 1.2.4.13. In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to the moderator(admin) specifying the problem.
+* 1.2.4.13. In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to a moderator specifying the problem.
 * 1.2.4.14. A moderator shall be able to receive tickets about sale conflicts.
 * 1.2.4.15. The system should keep records of all the bids on an item.
 * 1.2.4.16. The system should provide the seller with the ability to view a list of previous bids, with sorting options including date and price.
