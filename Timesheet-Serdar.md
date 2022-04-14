@@ -66,3 +66,23 @@
 |  5 | 1 hour 30 minutes | Project tracking | Tracking the issues and reviewing the what other members have done so far, reviewing class and use case diagrams |
 
 </details>
+
+
+<details>
+    <summary> Week 6-7 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+|  6 | 2 hours | Weekly Meeting | Attending [Week 5 Meeting #9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239), designed, reviewed and revised class diagram, use case diagram collaboratively. We have talked about milestone report tasks.|
+|  6 | 1 hour 45 minutes  | Weekly Customer Meeting (PS) | Attending [Week 5 Meeting #10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)), reviewed and revised class diagram, use case diagram with customer and got feedback on them. We got feedback on mock-ups and scenarios. We have discussed sequence diagrams. We have shared our tasks for milestone report.|
+|  6 | 1 hour 30 minutes | Weekly Meeting | Attending [Week 6 Meeting #11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311), designed, reviewed and revised class diagram, use case diagram collaboratively. We have reviewed and discussed the needed changes on requirement document. We talked about the needed changes on mock-ups and sequence diagrams.|
+|  6 | 3 hours | Sequence Diagram | Designing and creating sequence diagram for the use case of art item sharing. [related issue](https://github.com/bounswe/bounswe2022group8/issues/50#issuecomment-1098486373) |
+|  6 | 3 hours | Review: Use Case and Class Diagrams | Reviewing Use Case Diagram [#47](https://github.com/bounswe/bounswe2022group8/issues/47#issuecomment-1088354138) Reviewing and making necessary changes on class diagram [#49](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1095629127) Reviewing and making necessary changes on sequence diagram [#50](https://github.com/bounswe/bounswe2022group8/issues/50#issuecomment-1098496944)|
+|  6 | 4 hour | Review: Requirements | Reviewing and making necessary changes on requirements [#71](https://github.com/bounswe/bounswe2022group8/issues/71) [#58](https://github.com/bounswe/bounswe2022group8/issues/58#issuecomment-1099045045) [#69](https://github.com/bounswe/bounswe2022group8/issues/69#issuecomment-1097486614) [#76](https://github.com/bounswe/bounswe2022group8/issues/76)|
+|  6 |  30 minutes | Scenarios and Mockups | [Updating the accepting](https://github.com/bounswe/bounswe2022group8/issues/55#issuecomment-1097478036) criteria  of the [Mockups/Scenario 1](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User)|
+|  6 | 1 hour 30 minutes | Creating RAM | With Sena, Hebun and Doğukan we held a meeting, there, created and designed the RAM [related issue](https://github.com/bounswe/bounswe2022group8/issues/72) |
+|  6 |  30 minutes | Meeting Notes | Writing meeting notes of the [Week 6 Meeting #11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311) |
+|  6 | 4 hours | Project Description / Executive Summary | Writing the [Executive summary](https://github.com/bounswe/bounswe2022group8/issues/77) of the Milestone 1 Report.|
+|  6 | 2 hours | Project Status Diagram | Creating [Project status diagram](https://github.com/bounswe/bounswe2022group8/issues/78) for milestone report. |
+|  6 | 1 hour 30 minutes | Effort tracking | Filling this document. Tracking and gathering all the tasks done for these weeks |
+</details>
