@@ -58,9 +58,23 @@
 |  :----:  |  :----:  |  :----:  |  :----:  |
 | 5 | 2.5 | Project Planning| Attended weekly meeting [Meeting#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237)  |
 | 5 | 45 mins | Documentation | Added Meeting #7 notes to wiki. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/48)) |
+| 5 | 1.5 | PS | Attended to PS |
 | 5 | 2.5 | Project Planning | Attended weekly meeting [Meeting #8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F) |
 | 5 | 30 mins | Software Design | Reviewed and made slight changes on the use case diagram. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/47#issuecomment-1088354138)) |
 | 5 | 2 | Project Planning | Attended weekly meeting [Meeting#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239) |
 
+
+</details>
+
+<details>
+    <summary> Week 6 </summary>
+
+| Week | Hours spent | Task Type | Task Description |
+|  :----:  |  :----:  |  :----:  |  :----:  |
+| 6 | 30 mins | Software Design | Reviewed and expanded the class diagram ([see related comment](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1095325132))|
+| 6 | 1 | Software Design | Reviewed and finished sending a copyright ticket diagram ([see related comment](https://github.com/bounswe/bounswe2022group8/issues/50#issuecomment-1098651801))|
+| 6 | 30 mins | Requirements Elicitation | Added activity history to the glossary and modified 1.2.3.1 ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/62))|
+| 6 | 1 h 45 mins | Project Planning | Attended to PS and [Meeting#10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS))|
+| 6 | 1.5 | Project Planning | Attended to weekly meeting [Meeting#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311)|
 
 </details>
