@@ -274,7 +274,7 @@
 <details>
     <summary> 2.2. Performance</summary>
     
-* 2.2.1. The system shall respond to requests within 2 seconds (Except possibly at the payment stage).
+* 2.2.1. The system shall respond to requests within 2 seconds.
 * 2.2.2. The system should support up to 5000 requests per second.
 
 </details>
@@ -304,7 +304,7 @@
     <summary> 2.5. Privacy</summary>
 
 * 2.5.1. The project shall follow the rules defined by GDPR/KVKK.
-* 2.5.2. The system shall secure the private data of users, such as their contact and payment method, according to the law of the protection of personal data.
+* 2.5.2. The system shall secure the private data of users, such as their contact information, according to the law of the protection of personal data.
 * 2.5.3. The copyright of artwork published should be protected. 
 </details>
 <details>
@@ -328,7 +328,8 @@ standards](https://www.w3.org/standards/).
 <details>
     <summary> 2.8. Capacity </summary>
 
-* 2.8.1. Each art item uploaded by a registered user shall not exceed 10 MB in size.
+* 2.8.1. Each photo uploaded by a registered user, for an art item shall not exceed 10 MB in size.
+* 2.8.2. At most 12 photos can be uploaded per art item.
 
 </details>
 
