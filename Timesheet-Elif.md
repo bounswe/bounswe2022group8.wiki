@@ -85,7 +85,9 @@
 |  1 hour 45 minutes  |  project planning   |  Attended [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)) |
 |  1 hour       |  documentation   |  Put together meeting notes for [Week6 Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS), added it to wiki. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/63#issue-1194851263) that I have created.  |
 |  30 minutes       |  documentation   |  As discussed in Meeting#10 created the [issue](https://github.com/bounswe/bounswe2022group8/issues/65#issue-1194957875) for Work done part of Milestone1 report.  |
-|  2 hour       |  software design/revision   |  Redesigned the sequence diagram for bidding on an art item, after last weeks PS and added it to lucidchart.  |
+|  2 hours 40 minutes       |  software design/revision   |  Redesigned the sequence diagram for bidding on an art item, after revisions of last weeks PS and added it to lucidchart.  |
+|  1.5 hours       |  design/documentation   |  Rewrote bidding system requirements in accordance with the updates, added 1.2.4.1 through 1.2.4.18. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/64#issue-1194941813) that I have created.  |
+|  1 hour       |  documentation   |  Wrote this list.  |
 |  1 hour       |  documentation   |  Wrote this list.  |
 |  1 hour       |  documentation   |  Wrote this list.  |
 
