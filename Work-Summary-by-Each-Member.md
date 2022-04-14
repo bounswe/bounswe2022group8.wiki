@@ -65,7 +65,7 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 
 
 
-| column 1 | column 2 | column 3 |
+| Person | Task Type | Work Summary and related links |
 | ----- | ---- | --- |
 | ali | Weekly Meetings  | atending weekly meeting links |
 | ali | Requirements elicititation | reviewing and making necessary changes  << all related requirements efforts and links >> |
