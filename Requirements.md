@@ -190,7 +190,8 @@
 * 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
 * 1.2.2.3. The system shall support searching for users by their username.
 * 1.2.2.4. The system shall support searching for art items by their type.
-* 1.2.2.5. The system shall support searching for art items by their title or/and their tags.
+* 1.2.2.5. The system shall support searching for art items by their title.
+* 1.2.2.6. The system shall support searching for art items by their tags.
 </details>
 
 <details>
