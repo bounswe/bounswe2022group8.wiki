@@ -73,3 +73,34 @@
 
 
 </details>
+
+
+</details>
+
+# Milestone1 Work Summary
+
+## Sinem Koçoğlu
+| Task Type| Task Description |
+|  :----:   |  :----: |
+|  Project Planning   |  Attended the weekly meetings. [Meeting#1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231),  [Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232), [Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)), [Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235), [Meeting #6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I), [Meeting #7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [Meeting #8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), [Meeting #10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)), [Meeting #11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311). |
+|  Documentation   |  Created [my personal wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu).|
+|  Research  |  Research about git & github. |
+|  Research  |  Research about markdown, wiki documentation. |
+|  Research/Documentation   |  Researched and added[favorite repository](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories). |
+| PS  | Attended the problem sessions. |
+| Documentation | Documented [Meeting notes #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) on wiki.Related [issue](https://github.com/bounswe/bounswe2022group8/issues/20) |
+| Documentation | Created [timesheets](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem) and updated weekly |
+| Research/Documentation | Created draft for [System Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#12-system-requirements) and develop it with Hebun and Doğukan. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/33).|
+|  Research/Documentation   |  Research about [Art Community Platforms](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms#doodle-addicts) |
+| Research |Research about mock-ups, UML's and Milestone in the repositories of previous years  |
+| Design/Documentation| Created and developed Collaborator Scenario&Mockup[third scenario](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3) and visual material with Karahan. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/40) |
+| Software Design | Contributed to Class Diagram. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/49)|
+| Software Design |Created the Sequence Diagram for Holding an Exhibition. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/50)|
+| PS | Attended Customer Meeting #1|
+|Software Design| Review Use Case Diagram to add missing requirements. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/53)|
+| Review | Review the diagrams multiple times, along with other team members. |
+|Documentation|Contributed to user, system and nonfunctional requirements. Related issues [#53](https://github.com/bounswe/bounswe2022group8/issues/53),[#76](https://github.com/bounswe/bounswe2022group8/issues/76),[#68](https://github.com/bounswe/bounswe2022group8/issues/68),[#33](https://github.com/bounswe/bounswe2022group8/issues/33),[#66](https://github.com/bounswe/bounswe2022group8/issues/66)|
+|Review/Documentation|Review and update the acceptance criteria of the third scenario [Collaborator](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3). Related [issue](https://github.com/bounswe/bounswe2022group8/issues/61)|
+| Project Planning/Milestone1| Planned Milestone1 report in meetings along with other team members. |
+|Milestone1| Created Project planning with Karahan, Furkan and Elif |
+| Review| Review of all the requirements. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/56) |
