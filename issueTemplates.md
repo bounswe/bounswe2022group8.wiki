@@ -13,7 +13,8 @@
 **Additional Information:**  
 \<Any additional info about the issue>
 
-**PS:** Person creating the issue is responsible for closing, unless otherwise stated. 
+**Reviewer(s):**  
+**PS:** Person reviewing the issue is responsible for closing, unless otherwise stated. 
 
 # Group Checklist
 
@@ -42,7 +43,8 @@
 **Additional Information:**  
 \<Any additional info about the issue>
 
-**PS:** Person creating the issue is responsible for closing, unless otherwise stated.
+**Reviewer(s):**   
+**PS:** Person reviewing the issue is responsible for closing, unless otherwise stated.
 
 # Meeting Notes: Week# Meeting# 
 
