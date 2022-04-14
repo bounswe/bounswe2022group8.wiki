@@ -178,7 +178,8 @@
 * 1.2.1.9. Users shall be notified when an error is occurred during an action.
 * 1.2.1.10. Users shall be notified when they receive a follow request.
 * 1.2.1.11. Users shall be notified when their follow request is accepted. 
-* 1.2.1.12. Users shall not be notified when their follow request is rejected. 
+* 1.2.1.12. Users shall not be notified when their follow request is rejected.
+* 1.2.1.13. Users shall be notified when removal of one of their art items is requested due to copyright claims.
 
 </details>
 
@@ -227,6 +228,7 @@
 * 1.2.4.16. The system should provide the seller with the ability to view a list of previous bids, with sorting options including date and price.
 * 1.2.4.17. The system shall provide sellers (active user), with the ability to change the deadline and the minimum price for an art item that is for sale.
 * 1.2.4.18. The system should provide the seller and the buyer, a medium of communication via private messages (1.1.4.9).
+* 1.2.4.19. The transaction should take place out of the system as specified in the glossary and with the help of communication channels provided by the system (1.2.4.18.). 
 </details>
 
 <details>
