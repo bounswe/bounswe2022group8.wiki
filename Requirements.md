@@ -26,9 +26,9 @@
 * **Profile page**:  A page that gives information about the user. Profile page contains all the art items shared by the user.
 * **Activity History**: A list containing all activity that a registered user made including posted art items, liked art items, comments, tag history, search history and location history. This list is the basis of personalized recommendations for a registered user.
 * **Attendee**: A user who attends an online/offline exhibition.
-* **Participant:** An abstract class extending registered user. Participants of an exhibition can either be a collaborator or an exhibition organizer.
+* **Participant:** An abstract type of registered user, participating in an exhibition. Participants of an exhibition can either be a collaborator or an exhibition organizer.
 * **Collaborator**: A user who works jointly with other collaborators in an exhibition.
-* **Exhibition Organizer**: A user who organizes/publishes an online/offline exhibition. Exhibition organizer can change settings of the exhibition, and can invite other users as collaborators. An exhibition organizer can hold the exhibition solo or collaboratively with other users, who will be called as _collaborators_.
+* **Exhibition Organizer**: A user who organizes/publishes an online/offline exhibition. Exhibition organizer can change settings of the exhibition, invite other users as collaborators, and approve added art items . An exhibition organizer can hold the exhibition solo or collaboratively with other users, who will be called as _collaborators_.
 * **Bid**: Class attached to an art item, specifying the attempt made to purchase the item by a registered user, provided that the item is for sale. Includes duration and amount.
 * **Seller** : An active user that has made one of their art items open for sale.
 * **Bidder** : A registered user that has made a bid on an art item that is for sale.
