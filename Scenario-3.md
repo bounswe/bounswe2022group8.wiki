@@ -42,7 +42,9 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 * Registered users shall be able to chat with other users. They shall be able to send and receive private messages. **(1.1.4.9.)**
 * Registered Users shall be able to organize online or physical exhibitions. **(1.1.6.1.)**
 * Exhibition organizers shall be able to add other users as collaborator to the exhibition. **(1.1.6.2.)**
+* Registered Users shall be able to participate in an exhibition as a collaborator. **(1.1.6.3.)**
 * Exhibition organizer and collaborators shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item. **(1.1.6.4.)**
+* Exhibition organizers shall be able to set title and description for the exhibition. **(1.1.6.9.)**
 * Exhibition organizers shall be able to set the start and end date of the exhibition. **(1.1.6.7.)**
 * Exhibition organizers shall be able to tag the exhibition with the existing tags created by active users. **(1.1.6.8.)**
 * Exhibition organizer shall be able to send a notification to his followers about the exhibition. **(1.1.6.5.)**
