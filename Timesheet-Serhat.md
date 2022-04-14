@@ -71,8 +71,8 @@
 
 | Week | Hours spent | Task Type | Task Description |
 |  :----:  |  :----:  |  :----:  |  :----:  |
-| 6 | 30 mins | Software Design | Reviewed and expanded the class diagram ([see related comment](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1095325132))|
-| 6 | 1 | Software Design | Reviewed and finished sending a copyright ticket diagram ([see related comment](https://github.com/bounswe/bounswe2022group8/issues/50#issuecomment-1098651801))|
+| 6 | 30 mins | Software Design | Reviewed all of the class diagram and expanded the class diagram ([see related comment](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1095325132))|
+| 6 | 1 | Software Design | Reviewed all of the sequence diagrams and finished sending a copyright ticket sequence diagram|
 | 6 | 30 mins | Requirements Elicitation | Added activity history to the glossary and modified 1.2.3.1 ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/62))|
 | 6 | 1 h 45 mins | Project Planning | Attended to PS and [Meeting#10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS))|
 | 6 | 1.5 | Project Planning | Attended to weekly meeting [Meeting#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311)|
