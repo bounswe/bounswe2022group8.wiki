@@ -151,7 +151,29 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 | Milestone 1| Created RAM for milestone 1 with Dogukan, Serdar and Hebun.| 
 | Milestone 1| Wrote my work summary for milestone 1.|
 
-
+-----------
+**Serhat Hebun Şimşek**
+| Task Type| Task Description |
+|  :----:   |  :----: |
+| Research | Researched about git & github. |
+| Research | Researched about wiki documentations. |
+| Documentation | Created my [wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Serhat-Hebun-%C5%9Eim%C5%9Fek). |
+| Project Planning | Attended to the weekly following meetings: [Meeting#1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231), [Meeting#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232), [Meeting#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [Meeting#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)), [Meeting#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235), [Meeting#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [Meeting#8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), [Meeting#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239), [Meeting#10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)), [Meeting#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311). |
+| Research/Documentation | Researched repositories and wrote about [favorite repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories). |
+| PS | Attended PS sessions. | 
+| Documentation | Created my [timesheet](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serhat) and updated it weekly. | 
+| Research | Researched about art community patforms and wrote about my favorite one [here](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms). | 
+| Research | Researched about requirements and glossaries also at many points looked back on previous years CMPE352 repositories. |
+| Documentation | Contributed to [glossary](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#glossary) on more than one occasion. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/35)) |
+| Research/Documentation | Developed the [System Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#12-system-requirements) with Sinem and Doğukan. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/33)) |
+| Design | Designed [first mockup](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User) with Dogukan. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/45)) |
+| Documentation | Kept notes during [Meeting#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237) and added it to the wiki. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/48)) |
+| Software Design | Reviewed and made slight changes on the use case diagram during a meeting. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/47#issuecomment-1088354138)) |
+| Software Design | Reviewed all of the class diagram and contributed to the class diagram. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/47#issuecomment-1088354138)) |
+| Software Design | Created the sending a copyright ticket sequence diagram. ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/50)) |
+| Project Planning/Milestone 1 | Planned Milestone1 report in meetings along with other team members. |
+| Project Planning/Milestone 1 | Created RAM with Sena ,Doğukan and Serdar ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/72)) 
+| Project Planning/Milestone 1 | Wrote my work summary for milestone 1. |
 
 
 
