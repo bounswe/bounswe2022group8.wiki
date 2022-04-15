@@ -127,3 +127,10 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 | Design/Documentation| Reviewed the entire [requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) made several changes. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/56#issuecomment-1098899918) |
 
 
+-----------
+**Sena Mumcu**
+| Task Type| Task Description |
+|  :----:   |  :----: |
+|Project Planning| Attended weekly meetings [#1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231), [#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232), [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)), [#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235), [#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [#8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), [#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239), [#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311), [#12](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312).|
+| Documentation| Created my personal wiki [page](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/3).|
+| Documentation| Created a template for meeting notes and added notes of [meeting 1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231) and [meeting 8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/5). |
