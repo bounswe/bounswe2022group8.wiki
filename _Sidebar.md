@@ -53,4 +53,4 @@
 * [Week5 - Meeting #9 (05.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239)
 * [Week6 - Meeting #10 (06.04.2022) (PS)](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS))
 * [Week6 - Meeting #11 (12.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311)
-
+* [Week7 - Meeting #12 (14.04.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312)
