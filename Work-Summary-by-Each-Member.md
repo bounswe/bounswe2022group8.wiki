@@ -20,28 +20,32 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 
 ------------
 **Karahan Sarıtaş**
+| Task Type| Task Description |
+|  :----:   |  :----: |
+|  Project Planning   |  Attended the weekly meetings (including customer meetings in PS). <br> Links to meeting notes: [#1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231),  [#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232), [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)), [#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235), [#6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I), [#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [#8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), [#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239), [#10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)), [#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311). |
+| Documentation | Created the [homepage](https://github.com/bounswe/bounswe2022group8/wiki) of the wiki. Issue: [#1](https://github.com/bounswe/bounswe2022group8/issues/1) |
+| Communication | Created our Discord channel and I am responsible for maintenance of it. |
+|  Documentation   |  Created [my personal wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F). Issue: [#3](https://github.com/bounswe/bounswe2022group8/issues/3)|
+|  Research  |  Research about Git & Github. Contributed to [Research on Git](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git). Related issue: [#18](https://github.com/bounswe/bounswe2022group8/issues/18) |
+|  Research/Documentation  |  Research about markdown, wiki documentation. Created [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide) <br>that includes commonly used Markdown features. Issue: [#11](https://github.com/bounswe/bounswe2022group8/issues/11)|
+|  Research/Documentation   |  Researched and added [favorite Github repository](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories). Issue: [#4](https://github.com/bounswe/bounswe2022group8/issues/4) |
+| PS  | Attended the problem sessions. |
+| Documentation | Documented meeting notes [#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232) and [#6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I) on wiki.  |
+| Documentation | Created [timesheets](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Karahan) and updated weekly. |
+| Research/Documentation | Created draft for [User Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) and developed it with Serdar and Metehan. Related issue: [#21](https://github.com/bounswe/bounswe2022group8/issues/21).|
+|  Research/Documentation   |  Research about [Art Community Platforms](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms#arthibition). Related issue: [#23](https://github.com/bounswe/bounswe2022group8/issues/23) |
+| Research | Research about mock-ups, UML's and Milestone in the repositories of previous years.  |
+| Design/Documentation | Created and developed Collaborator Scenario&Mockup [third scenario](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3) and visual material with Sinem. Related issue: [#40](https://github.com/bounswe/bounswe2022group8/issues/40) |
+| Software Design | Contributed to use-case diagram, class diagram and sequence diagram. Documented my contributions in the comments. <br>Created **Commenting on an Art Item** sequence diagram. Reviewed other sequence diagrams.<br> Related issue: [#49](https://github.com/bounswe/bounswe2022group8/issues/49), [#50](https://github.com/bounswe/bounswe2022group8/issues/50), [#47](https://github.com/bounswe/bounswe2022group8/issues/47)
+| Requirements Elicitation| Critically reviewed and contributed to the entire requirements. Documented all of my addition/modifications under the related issues. Documented  Related issue: [#53](https://github.com/bounswe/bounswe2022group8/issues/53), [#54](https://github.com/bounswe/bounswe2022group8/issues/54), [#57](https://github.com/bounswe/bounswe2022group8/issues/57), [#62](https://github.com/bounswe/bounswe2022group8/issues/62), [#68](https://github.com/bounswe/bounswe2022group8/issues/68), [#69](https://github.com/bounswe/bounswe2022group8/issues/69), [#76](https://github.com/bounswe/bounswe2022group8/issues/76). Related parent issue: [#56](https://github.com/bounswe/bounswe2022group8/issues/56)|
+| Requirements | Along the reviews, modified and expanded the [Glossary](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#glossary). Related issue: [#35](https://github.com/bounswe/bounswe2022group8/issues/35)
+| Review | Review the diagrams multiple times, along with other team members. |
+|Review/Documentation| Review and update the acceptance criteria of the first scenario [Art-Follower User](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User). Related issue: [#55](https://github.com/bounswe/bounswe2022group8/issues/55)|
+| Project Planning/Milestone1| Planned Milestone1 report in meetings along with other team members. Related issue: [#73](https://github.com/bounswe/bounswe2022group8/issues/73) |
+| Milestone | Created Project planning with Sinem, Furkan and Elif. Related issue: [#80](https://github.com/bounswe/bounswe2022group8/issues/80) |
+| Milestone | Prepared the list and evaluation of deliverables. Related issue: [#74](https://github.com/bounswe/bounswe2022group8/issues/74) | 
 
-* Created the homepage of the Wiki.
-* Created personal wiki page.
-* Created the communication plan.
-* Created our Discord channel and I am responsible for maintenance of it.
-* Created Markdown wiki page to list some commonly used Markdown features.
-* Studied Git, made some research on it.
-* Contributed to the Git Research page.
-* Added favourite Github repository.
-* Attended all weekly meetings.
-* Attended all PS sessions & customer meetings.
-* Made research about a customly selected art community platform and contributed to the related wikipage.
-* Prepared a draft for user requirements and developed it with Serdar and Metehan.
-* Contributed to user, system and nonfunctional requirements.
-* Contributed to the requirements glossary.
-* Created Questions wiki page and added some Q&A from our meetings.
-* Created Collaboration Scenario&Mockup (third scenario) with Sinem. Developed visual material.
-* Made research about diagrams and examined different educational materials to understand the concept.
-* Contributed to use-case, class and sequence diagrams.
-* Created _Comment_ sequence diagram.
-* Created project planning with Furkan, Elif and Sinem.
-* Documented list and status of deliverables & evaluation for Milestone I.
+
 
 ------------
 **Doğukan Türksoy**
@@ -174,39 +178,6 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 | Project Planning/Milestone 1 | Planned Milestone1 report in meetings along with other team members. |
 | Project Planning/Milestone 1 | Created RAM with Sena ,Doğukan and Serdar ([see related issue](https://github.com/bounswe/bounswe2022group8/issues/72)) 
 | Project Planning/Milestone 1 | Wrote my work summary for milestone 1. |
-
------------
-**Furkan Keskin**
-| Task Type| Task Description |
-|  :----:   |  :----: |
-| Documentation  |  Created [my personal wiki page.](https://github.com/bounswe/bounswe2022group8/wiki/Furkan-Keskin) |
-| Research |  Researched about git & github |
-| Research |  Researched for interesting github repositories and added [my favorite one.](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories) |
-| Customization | Created new issue labels. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/17) |
-| Research |  Researched about [art community patforms.](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms)
-| Requirements | Added non-functional requirements. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/34) |
-| Documentation | Took meeting notes of [Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) and [Meeting #9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239) |
-| Project Planning |  Attended weekly meetings. [Meeting#1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231), [Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)), [Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235), [Meeting #6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I), [Meeting #7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [Meeting #8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), [Meeting #9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239), [Meeting #10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)), [Meeting #11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311). |
-| PS | Attended PS sessions regularly. |
-| Documentation | Updated my [timesheet](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Furkan) regularly. |
-| Review | Reviewed _review needed_ issues as much as possible. |
-| Design & Scenarios | Designed [Scenario 2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)'s website UI for the mock up meeting. Wrote actings for it and added UI frames to the wiki page. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/44).  |
-| Requirements | Added terms to the glossary. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/35) |
-| Research | Researched about mock-up scenarios, UML diagrams and project planning from both previous years and the web. |
-| Software Design | Reviewed the use case diagram many times and actively involved in the design of bidding and moderation part. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/47) |
-| Software Design | Reviewed the class diagram many times and actively involved in the design of user, level system, recommendation engine, search engine, bidding system and notification classes. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/49) |
-| Software Design | Created the _Following a User_ sequence diagram. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/50) |
-| Design/Documentation | Updated [Scenario2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2) with Sena and Elif as remarkable changes had been made to the requirements. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/59) |
-| Requirements | Reviewed and made contributions to following and notification system. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/66) |
-| Requirements | Created _capacity_ non-functional requirement in line with what we talked about at the meeting. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/75) |
-| Project Planning/Milestone1 | Evaluated tools and processes we used for the deliverables. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/79)  |
-| Project Planning/Milestone1 | Planned Milestone1 report in meetings along with other team members. |
-| Project Planning/Milestone1 | Created Project Planning with Karahan, Elif and Sinem. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/80) |
-
-
-
-
-
 
 
 
