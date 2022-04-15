@@ -128,7 +128,8 @@
 | Documentation/Milestone | Created the [issue](https://github.com/bounswe/bounswe2022group8/issues/65#issue-1194957875) for Work done part of Milestone1 report. Designed a basic template and wrote my part.  |
 | Design/Documentation| Updated [Scenario2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2) preconditions and acceptance criteria. Here' the related [issue](https://github.com/bounswe/bounswe2022group8/issues/59) |
 | Project Planning/Milestone1| Planned Milestone1 report in meetings along with other team members. |
-| Project Planning/Milestone1| Wrote my part of the project plan. Here's the related [issue?]()  |
+| Project Planning/Milestone1| Wrote my part of the project plan. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/80#issue-1204874709) that I created.  |
 | Design/Documentation| Reviewed the entire [requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) made several changes. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/56#issuecomment-1098899918) |
+| Project Planning/Milestone1| Reviewed Milestone1 report. |
 
 
