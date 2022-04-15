@@ -11,7 +11,9 @@
     * [Collaboration](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3)
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
 * [Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers)
-* [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Class-Diagram)
+* Diagrams
+    * [Use Case Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Use-case-diagram)
+    * [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Class-Diagram)
 ## Group members 👨‍💻
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
