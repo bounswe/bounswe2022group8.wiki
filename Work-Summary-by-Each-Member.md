@@ -239,3 +239,18 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 | Milestone | Summarized my work. [Related Issue](https://github.com/bounswe/bounswe2022group8/issues/65)|
 | Milestone | Finalized the milestone report. Reviewed and combined deliverables. Issue [#73](https://github.com/bounswe/bounswe2022group8/issues/73) |
 
+-----------
+**Metehan Dündar**
+| Task Type| Task Description |
+|  :----:   |  :----: |
+| Project Planning| Attended the weekly metings. |
+| Documentation | Created personal wiki page |
+| Documentation | Created favorite github repository |
+| Research | Researhed about github. |
+| Problem Sessions | Even not attended, watched later. |
+| Documentation | Created weekly timesheets |
+| Design | Collabratively designed for scenarios, and reviewed others. | 
+| Software Design| Reviewed the use-case, class and sequence diagram. | 
+| Software Design| Created sequence diagram for private messaging. | 
+| Requirements and theirs elicitation | Reviewed the contributions of my teammates. |
+| Glossary | Reviewed the contributions of my teammates. | 
