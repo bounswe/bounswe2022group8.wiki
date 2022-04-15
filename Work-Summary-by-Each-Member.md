@@ -197,8 +197,8 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 | Software Design | Reviewed the class diagram many times and actively involved in the design of user, level system, recommendation engine, search engine, bidding system and notification classes. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/49) |
 | Software Design | Created the _Following a User_ sequence diagram. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/50) |
 | Design/Documentation | Updated [Scenario2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2) with Sena and Elif as remarkable changes had been made to the requirements. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/59) |
-| Enhancement | Reviewed and made contributions to following and notification system. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/66) |
-| Enhancement | Created _capacity_ non-functional requirement in line with what we talked about at the meeting. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/75) |
+| Requirements | Reviewed and made contributions to following and notification system. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/66) |
+| Requirements | Created _capacity_ non-functional requirement in line with what we talked about at the meeting. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/75) |
 | Project Planning/Milestone1 | Evaluated tools and processes we used for the deliverables. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/79)  |
 | Project Planning/Milestone1 | Planned Milestone1 report in meetings along with other team members. |
 | Project Planning/Milestone1 | Created Project Planning with Karahan, Elif and Sinem. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/80) |
