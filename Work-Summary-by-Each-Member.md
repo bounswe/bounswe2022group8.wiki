@@ -191,7 +191,6 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 | Project Planning/Milestone1 | Planned Milestone1 report in meetings along with other team members. |
 | Project Planning/Milestone1 | Created Project Planning with Karahan, Elif and Sinem. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/80) |
 
------
 
 ------------
 **Serdar Akol**
