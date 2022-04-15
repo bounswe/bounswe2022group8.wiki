@@ -134,3 +134,24 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 |Project Planning| Attended weekly meetings [#1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231), [#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232), [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)), [#5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235), [#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [#8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), [#9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239), [#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311), [#12](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312).|
 | Documentation| Created my personal wiki [page](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/3).|
 | Documentation| Created a template for meeting notes and added notes of [meeting 1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231) and [meeting 8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/5). |
+| Customization| Created new issue labels and customized them.|
+| Documentation | Created a Wiki page for group members' research on Git and added some explanation about git and GitHub. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/18).|
+| Wiki & README| Added group photo to README and Wiki page. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/22). |
+| Wiki | Created a reserach page for research on different art community platforms. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/22).|
+| Research | Did a researchon different art community platforms and wrote about my favorite to [Research on Art Community Platforms](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms). See related isssue [here](https://github.com/bounswe/bounswe2022group8/issues/24).|
+| Requirements | Added non-functional requirements. See related issur [here](https://github.com/bounswe/bounswe2022group8/issues/38).|
+| Scenarios & Mockups| Created and designed UI tempplates for three scenarios using [uizard.io](https://uizard.io/product/?utm_source=google_traffic_lo_fi&utm_medium=cpc&utm_campaign=%7BSearch_traffic_lo-fi%7D&utm_content=132345831247&utm_term=&gclid=CjwKCAjwxOCRBhA8EiwA0X8hizCiyYxumGKdDVwBvKw6hnb3rBpD7ZgOcNaUOxQW8cVap9uh03BOTxoCOvEQAvD_BwE). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/38).|
+| Software Design| Reviewed the use case diagram and added new actions especially the actions for moderator and copyright system. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/47#issuecomment-1086883929).|
+| Software Design| Created the class diagram and new classes and relations as discussed. See related issues [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086881542), [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086895016), [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086900731) and [here](https://github.com/bounswe/bounswe2022group8/issues/49#issuecomment-1086945743).|
+| Requirements Elicitation| Added user requirements for copyright infringement as discussed during the meetings and added the terms "Ticket" and "Moderator" to the glossary. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/57).|
+|40 minutes| Requirements Elicitation|Updated the system requirements for search functionality by adding the requirements 1.2.2.3, 1.2.2.4, 1.2.2.5. Added the term "Title" to the glossary. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/58).|
+|40 minutes| Project Planning| Created the _Signing In_ sequence diagram. See related comment [here](https://github.com/bounswe/bounswe2022group8/issues/50#issuecomment-1094246958).|
+| Scenarios & Mockups | Updated acceptance criteria for the [second scenario](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2). See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/59).|
+| Requirements Elicitation| Reviewed Furkan's changes in nonfunctional requirements. See related issue [here](https://github.com/bounswe/bounswe2022group8/issues/75).|
+| Milestone 1| Created RAM for milestone 1 with Dogukan, Serdar and Hebun.| 
+| Milestone 1| Wrote my work summary for milestone 1.|
+
+
+
+
+
