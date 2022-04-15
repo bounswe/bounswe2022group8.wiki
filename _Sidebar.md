@@ -11,6 +11,7 @@
     * [Collaboration](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3)
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
 * [Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers)
+* [Class Diagram](https://lucid.app/publicSegments/view/23734953-25d5-4300-bdc3-0105d1598d03/image.png)
 ## Group members 👨‍💻
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
