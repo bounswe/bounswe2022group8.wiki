@@ -218,3 +218,24 @@ _Note: Don't forget to include the work you will have done for Milestone 1_
 | Milestone | Designing project status diagram: [#78](https://github.com/bounswe/bounswe2022group8/issues/78) |
 | Milestone | Reviewing Milestone report. Related issues: [#74](https://github.com/bounswe/bounswe2022group8/issues/74#issuecomment-1099099832) | 
 
+------------
+**Mustafa Cihan**
+| Task Type| Task Description |
+|  :----:   |  :----: |
+|  Project Planning   |  Attended the weekly meetings. <br> Links to meeting notes: [#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%232), [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [#4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)),  [#7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [#8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F),   [#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311), [#12](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312) |
+| PS and Meetings | Attended most of the problem sessions and meetings.|
+|  Documentation   |  Created [personal wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Cihan). Issue: [#3](https://github.com/bounswe/bounswe2022group8/issues/3). |
+|  Research/Documentation  |  Research about Git and Github. Researched and added [favorite Github repository](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories). Issue:[#4](https://github.com/bounswe/bounswe2022group8/issues/4) [issue #19](https://github.com/bounswe/bounswe2022group8/issues/19)|
+| Research/Documentation | Created draft for [User Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) and developed it with Karahan and Metehan. Related issue: [#21](https://github.com/bounswe/bounswe2022group8/issues/21).|
+| Documentation | Created [timesheets](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serdar) and updated it. |
+| Research | Researched on mock-ups and scenarios, non-functional requirements, user case diagrams, class diagrams, sequence diagrams and Milestone reports in the repositories of previous classes.  |
+| Requirements | Specified non-functional requirements and made research about them. Issue [#26](https://github.com/bounswe/bounswe2022group8/issues/26) |
+| Requirements | Accessibility requirements are added. Issue [#37](https://github.com/bounswe/bounswe2022group8/issues/37)|
+| Requirements | Improved the glossary with definitions. Issue [#35](https://github.com/bounswe/bounswe2022group8/issues/35)|
+| Requirements | Reviewed the requirements.|
+| Software Design | Contributed to use-case diagram, class diagram and sequence diagram. Documented my contributions in comment section of related issues [#49](https://github.com/bounswe/bounswe2022group8/issues/49)[#50](https://github.com/bounswe/bounswe2022group8/issues/50)[#47](https://github.com/bounswe/bounswe2022group8/issues/47)|
+| Software Design | Created Resetting Password diagram in sequence diagrams. |
+| Software Design | Reviewed the UML Diagrams with other members of the team multiple times. |
+| Milestone | Summarized my work. [Related Issue](https://github.com/bounswe/bounswe2022group8/issues/65)|
+| Milestone | Finalized the milestone report. Reviewed and combined deliverables. Issue [#73](https://github.com/bounswe/bounswe2022group8/issues/73) |
+
