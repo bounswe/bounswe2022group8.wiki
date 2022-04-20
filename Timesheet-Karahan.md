@@ -88,6 +88,18 @@
 <details>
    <summary> Week 7 (12.04.22 - 19.04.22)</summary>
 
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+| Requirements Elicitation | Worked on _User Requirements_ and modified the glossary. Related issues: [#53](https://github.com/bounswe/bounswe2022group8/issues/53), [#54](https://github.com/bounswe/bounswe2022group8/issues/54), [#35](https://github.com/bounswe/bounswe2022group8/issues/35) | 2 hours |
+| Project Planning | Attended our weekly meetings [#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311) and [#12](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312). | 2 hour 30 minutes |
+| Milestone | Created Project planning with Sinem, Furkan and Elif. Related issue: [#80](https://github.com/bounswe/bounswe2022group8/issues/80) | 3 hours |
+| Milestone | Prepared the list and evaluation of deliverables. Related issue: [#74](https://github.com/bounswe/bounswe2022group8/issues/74) | 1 hour |
+| Review | Review the diagrams multiple times, along with other team members. | lots of hours |
+|Review/Documentation| Review and update the acceptance criteria of the first scenario [Art-Follower User](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User). Related issue: [#55](https://github.com/bounswe/bounswe2022group8/issues/55)| 30 minutes |
+| Requirements Elicitation| Critically reviewed and contributed to the entire requirements. Documented all of my addition/modifications under the related issues. Documented  Related issue: [#53](https://github.com/bounswe/bounswe2022group8/issues/53), [#54](https://github.com/bounswe/bounswe2022group8/issues/54), [#57](https://github.com/bounswe/bounswe2022group8/issues/57), [#62](https://github.com/bounswe/bounswe2022group8/issues/62), [#68](https://github.com/bounswe/bounswe2022group8/issues/68), [#69](https://github.com/bounswe/bounswe2022group8/issues/69), [#76](https://github.com/bounswe/bounswe2022group8/issues/76). Related parent issue: [#56](https://github.com/bounswe/bounswe2022group8/issues/56)| ~ 2 days |
+| Software Design | Reviewed our designs and made necessary modifications. Related issues: [#50](https://github.com/bounswe/bounswe2022group8/issues/50), [#49](https://github.com/bounswe/bounswe2022group8/issues/49) and [#47](https://github.com/bounswe/bounswe2022group8/issues/47) | ~ 1 day |
+
+
 </details>
 
 
