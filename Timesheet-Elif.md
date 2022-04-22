@@ -96,6 +96,27 @@
 
 
 </details>
+<details>
+
+ <summary> Week 7 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  20+ hours  |     |  Unfortunately this week I was unable to track exactly how much time I spent on each task. I worked on a lot of things that were intertwined, also we were constantly communicating and switching between tasks for a good while. My estimate is that I spent a bit over 20 hours in total (excluding what's specified in terms of time below) working on CMPE352 related tasks this week. Here's the rundown. |
+|         |  review/documentation/design   |  I reviewed the entire [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements), modified/added several things. Here are the related issues: [#56](https://github.com/bounswe/bounswe2022group8/issues/56#issuecomment-1098899918), [#75](https://github.com/bounswe/bounswe2022group8/issues/75), [#68](https://github.com/bounswe/bounswe2022group8/issues/68), [#35](https://github.com/bounswe/bounswe2022group8/issues/35). Please refer to comments for more detail.  |
+|         |  documentation/design/project planning   |  Created Project Plan with Sinem, Furkan and Karahan. Here's the related issue that I created [#80](https://github.com/bounswe/bounswe2022group8/issues/80).  |
+|         |  review/design   |  Reviewed the designs and made/suggested some modifications. Especially to sequence and class diagrams. Here are the related issues: [#50](https://github.com/bounswe/bounswe2022group8/issues/50#issue-1190907753), [#49](https://github.com/bounswe/bounswe2022group8/issues/49) and [#47](https://github.com/bounswe/bounswe2022group8/issues/47). Please refer to comments for more detail.  |
+|         |  documentation/design/project planning |  Worked on the milestone report in general, and created the template for and wrote my personal work summary. Here are the related issues: [#73](https://github.com/bounswe/bounswe2022group8/issues/73), [#65](https://github.com/bounswe/bounswe2022group8/issues/65).  |
+|     2+ hours    |  learning |  Attended PS, discussed work summary details and which tool to use for project plan.  |
+|     1 hour    |  project planning   |  Attended  [Meeting#12](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312) |
+|     1 hour    |  research/learning |  Started researching about API's.  |
+|    58 minutes     |  documentation   |  Wrote this list.  |
+
+
+</details>
+
+
+
 
 # Milestone1 Work Summary
 
