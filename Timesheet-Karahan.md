@@ -101,7 +101,8 @@
 
 
 </details>
-
+<details>
+   <summary> Milestone I Timesheet </summary>
 
 **Karahan Sarıtaş**
 | Task Type| Task Description |
@@ -129,3 +130,4 @@
 | Milestone | Created Project planning with Sinem, Furkan and Elif. Related issue: [#80](https://github.com/bounswe/bounswe2022group8/issues/80) |
 | Milestone | Prepared the list and evaluation of deliverables. Related issue: [#74](https://github.com/bounswe/bounswe2022group8/issues/74) | 
 
+</details>
