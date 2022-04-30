@@ -33,6 +33,7 @@
 * [Research on Git](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Git)
 * [Research on Art Community Platforms 🎨](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms)
 * [Research on Docker 🐳 ](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Docker)
+* [Research on AWS EC2 ☁️](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Amazon-Web-Services-EC2)
 
 ## Timesheet 📝
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serdar)
