@@ -23,4 +23,5 @@
 * [Deploying a Django application to Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-django.html): If we prefer using Elastic Beanstalk, probably this is the tutorial we need when we come to the stage of deployment.
 * [Deploying a Web Application on Amazon EC2](https://aws.amazon.com/getting-started/guides/deploy-webapp-ec2/#:~:text=It%20is%20designed%20to%20make,on%20Amazon's%20proven%20computing%20environment.): Step-by-step instructions to build and deploy first web application using Amazon EC2. Example project for the guide is also available.
 * [A developer experience for deploying a full-stack web application](https://www.freecodecamp.org/news/lessons-learned-from-deploying-my-first-full-stack-web-application-34f94ec0a286/) : May be helpful for better understanding. Such diagram is also provided in it:
+
 ![eBec3M2S8ovEMvyboray1w2JoZn1kp3uueXY](https://user-images.githubusercontent.com/98259272/166145187-38f28fe1-b038-46b5-8cb3-799b6cce32c3.png)
