@@ -115,10 +115,41 @@
 
 </details>
 
+<details>
+
+<summary> Week 8 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour       |  research/learning   |  Watched [Rest API Crash Course](https://www.youtube.com/watch?v=qbLc5a9jdXo) |
+|  30 minutes       |  research/learning   |  Watched [Python + Deploy to AWS](https://www.youtube.com/watch?v=4tDjVFbi31o) |
+|  2 hours       |  research/learning/implementation   |  Researched about and created my first push & pull request. Here's the related issue [#83](https://github.com/bounswe/bounswe2022group8/pull/83#issue-1209994341). |
+|  3 hours       |  repo enhancement   |  Created 3 yml issue templates, committed to the repo created pull request [#84](https://github.com/bounswe/bounswe2022group8/pull/84), [#60](https://github.com/bounswe/bounswe2022group8/issues/60). Tested the templates [#85](https://github.com/bounswe/bounswe2022group8/issues/85).|
+|     1.5 hours    |  learning |  Studied git, mostly from PS slides.  |
+|     2+ hours    |  learning |  Attended PS, learned about git.  |
+|    27 minutes     |  documentation   |  Wrote this list.  |
 
 
+</details>
 
-# Milestone1 Work Summary
+<details>
+
+<summary> Week 9 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  2+ hours       |  research/learning   |  Researched about different API's we could use for the practice app and the usage of API's in general. |
+|  2+ hours       |  research/documentation   |  Researched about tools for the practice app such as Docker and AWS. Created the [Research on Docker](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Docker) page [#88](https://github.com/bounswe/bounswe2022group8/issues/88#issue-1220208201)(related issue) and contributed to [Research on AWC](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Amazon-Web-Services-EC2) [#87](https://github.com/bounswe/bounswe2022group8/issues/87#issue-1216358457)(related issue). |
+|     1+ hours    |  project planning |  Attended [Meeting#14](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314),discussed practice app API's.  |
+|    12 minutes     |  documentation   |  Wrote this list.  |
+
+
+</details>
+
+
+<details>
+
+ <summary> Milestone1 Work Summary </summary>  
 
 ## Elif Bayraktar
 
@@ -153,4 +184,4 @@
 | Design/Documentation| Reviewed the entire [requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) made several changes. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/56#issuecomment-1098899918) |
 | Project Planning/Milestone1| Reviewed Milestone1 report. |
 
-
+</details>
