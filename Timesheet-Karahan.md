@@ -101,6 +101,34 @@
 
 
 </details>
+
+<details>
+   <summary> Week 8 (19.04.22 - 26.04.22)</summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+|  Project Planning  | Attended our weekly meetings [#13](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%2313).<br> Divided into research groups for practice app.  | 40 minutes |
+| Project Planning | Attended PS. Created a new branch for practice app, made a pull request and <br>merged another pull request from one of my teammates. | 3 hours |
+| Study | I studied Git. I'm used to basic dynamics of Git since <br>I've been using them for a while, but branching is a whole new concept for me.<br> I spent considerable amount of time studying it. Skimmed through this [video](https://www.youtube.com/watch?v=3fUbBnN_H2c&t=5143s),<br> watched PS recordings again and read the slides. <br>Spent some time testing branch commands on a temporary Git repository. | ~5 hours |
+
+
+
+</details>
+
+<details>
+   <summary> Week 9 (26.04.22 - 03.05.22)</summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+| Research | Made some research on [AWS EC2](https://aws.amazon.com/ec2/), created an AWS account.<br>Created and contributed to the [AWS Research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Amazon-Web-Services-EC2). Related issue: [#87](https://github.com/bounswe/bounswe2022group8/issues/87) | 2 hours 30 minutes |
+| Research | Made some individual research on [Postman](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Postman) and [Docker](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Docker). Related issues (I opened the issues): [#88](https://github.com/bounswe/bounswe2022group8/issues/88), [#89](https://github.com/bounswe/bounswe2022group8/issues/89) | 1 hour |
+| Project Planning | Examined some past repositories to have an idea about practice app,<br> what kind of a structure we should start with<br> and how we should distribute the tasks among the team. | 30 minutes |
+|  Project Planning  | Attended our weekly meeting [#14](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314).<br> Unfortunately, participation in the meetings gets lower and lower. <br>Some participants remain quiet or do not engage in the meeting's activities <br>creating a roadblock to meeting productivity. <br>Doing my best to increase the productivity and encourage participation, but I feel tired. | 40 minutes |
+
+
+
+
+</details>
 <details>
    <summary> Milestone I Timesheet </summary>
 
