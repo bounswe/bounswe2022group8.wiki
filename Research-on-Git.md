@@ -7,6 +7,20 @@ Git is the most popular version control system in the world. A version control s
 
 On the other hand, Github is a Git repository hosting service, which provides a web-based graphical interface and it helps every team member to work together on the project from anywhere and makes it easy for them to collaborate. 
 
+## Git Project
+
+* There are three main components of a Git project: 
+   * Working tree (workspace)
+   * Index (staging area)
+   * Local repository
+   * Remote repository
+* The ```HEAD``` in Git is the pointer to the current branch reference.
+* Git Merge Mechanisms:
+   * **Fast forward merge** can be performed when there is a direct linear path from the base branch to the target branch, that is, if no new commits were made to the base branch since our branch was created, Git can do something called a “Fast Forward Merge”. This is the same as a Merge but does not create a merge commit.,,
+   * **Recursive merges** are the default for any merges that aren’t fast-forward merges. These types of merges operate on two different heads using a three-way merge algorithm. The merge commit ends up having two parents once the merge is complete.
+<br>
+
+![Git](https://user-images.githubusercontent.com/44376034/165133005-3a27f6ee-c1dc-46c6-8fc3-72f500300105.jpg)
 
 # Useful Git Commands
 
@@ -25,16 +39,42 @@ Initialize your working directory.<br>
 These are the most commonly used Git commands while working on a repository.<br>
 * ```git status```: Shows the status of changes as untracked, modified, or staged.
 * ```git add [file]```: Add a file to commit.
-* ```git commit -m “[describe what you did briefly]”```: Commit the modified files, in other words commit the staged content as a new commit snapshot.
 * ```git push```: Push the committed files to the repository.
 * ```git pull```: Fetch the updated content in the remote repository to your local environment.
+* ```git rm```
+   * ```git rm --cached [filename]```: Removes the given file from the [staging](https://stackoverflow.com/questions/49228209/whats-the-use-of-the-staging-area-in-git) area. ```--cached``` flag makes this command remove the file only from the Git repository, but not from the filesystem. <br>
+   * ```git rm -r --cached [files]```: Remove more than one file recursively.
+* ```git log``` 
+   *  ```git log --oneline```
+   *  ```git log --oneline --decorate --graph --all```
+* ```git show [hash]```: Displays detailed information about a commit with the given hash.
+* ```git restore```
+   * ```git restore --staged [filename]```: Removes the file from the staging area, but leaves its actual modifications untouched.
+   * ```git restore [filename]```: Restore the file to its last state in Git by discarding the uncommitted local changes in it. If file is recently added, then this operation may delete the file.
+* ```git commit```   
+   * ```git commit -m "message"```: Commit the staged files and add a message.
+   * ```git commit -a -m "message"```: Commit staged and unstaged files (by staging them) and add a message.
+   * ```git commit --amend -m "message"```: Changes the description of the most recent unpushed commit. Although content doesn't change, hash of the commit changes.
+* ```git tag```: See the current tags.
+   * ```git tag [tag] [hash] -m "message"```: Tag the commit with the given hash and put a message.
+   * ```git push [tag] origin```: Push the tag to the remote repository. Tags can be observed on Github.
 
 ## Branch & Merge
-* ```git branch```: List your branches. Currently active branch will be marked with a ```*```.
-* ```git branch [branch]```: Create a new branch with the given branch name.
+* ```git branch```
+   * ```git branch```: List local branches.
+   * ```git branch -a```: List all he branches.
+   * ```git branch --remotes```: List remote branches.
+   * ```git branch [branch]```: Add a new branch with the specified name.
+   * ```git branch -d [branch]```: Delete the given branch.
+   * ```git checkout [branch]```: Swap to another branch.
+   * ```git merge [branch]```: Merge the specified branch to the current branch we are working on.
 * ```git checkout [branch]```: Change your currently active branch to the branch with the given name.
-* ```git merge [branch]```: Merge the history of the specified branch the into currently active one.
-* ```git log```: Shows the commit history of the current branch.
+* ```git stash```: Let's say you have developed a new functionality for your project in the ```dev``` branch. However, you want to commit your recent contributions to another branch, you forgot to switch branches beforehand. In such a scenario, you can do the following in order to avoid ```dev``` from tracking the changes:
+   ```
+   git stash
+   git checkout other-branch
+   git stash pop
+   ``` 
 
 
 # Useful Video Tutorials on Git and Github 📺 
