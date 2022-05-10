@@ -25,3 +25,73 @@
 |  2 |  1 hours        |  Project Planning   |  Added the [accessibility requirements](https://github.com/bounswe/bounswe2022group8/issues/37) |
 
 </details>
+
+<details>
+    <summary> Week 3 </summary>
+
+| Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+
+
+</details>
+
+<details>
+    <summary> Week 4 </summary>
+
+| Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+
+
+
+</details>
+
+<details>
+    <summary> Week 5 </summary>
+
+| Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+
+
+</details>
+
+<details>
+    <summary> Week 6 </summary>
+
+| Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+
+
+</details>
+
+<details>
+    <summary> Week 7 </summary>
+
+| Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+
+
+</details>
+
+<details>
+    <summary> Week 8 </summary>
+
+| Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+| 8 | 40 mins | Project Planning | Attended weekly meeting [#13](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%2313).|
+| 8 |  |||
+
+
+</details>
+
+<details>
+    <summary> Week 9 </summary>
+
+| Week | Time Spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+|  9 |  2 hours        |  Research   |  Did a research about Postman. Created and contributed to the Postman wiki page. [Related Issue](https://github.com/bounswe/bounswe2022group8/issues/89) |
+|  9   | 1 hour | Research | Made some research about AWS EC2 and Docker. |
+| 9 | 40 mins | Project Planning | Attended weekly meeting [#14](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314).|
+
+
+
+</details>
