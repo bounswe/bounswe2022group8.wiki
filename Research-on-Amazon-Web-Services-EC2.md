@@ -2,6 +2,7 @@
 
 ## What is AWS EC2?
 * AWS (Amazon Web Services) is a comprehensive, evolving [cloud computing](https://azure.microsoft.com/en-us/overview/what-is-cloud-computing/#:~:text=Simply%20put%2C%20cloud%20computing%20is,resources%2C%20and%20economies%20of%20scale.) platform provided by Amazon. Cloud computing is an internet-based computing service in which large groups of remote servers are networked to allow centralized data storage, and online access to computer services or resources. One of these services provided by AWS is [Amazon Elastic Compute Cloud](https://aws.amazon.com/ec2/) (EC2), which allows users to have at their disposal a virtual cluster of computers, available all the time, through the Internet.
+* EC2 aims to make life easier for developers and their teams by providing secure and resizable compute capacity in the cloud and allowing users to pay only for what they used.  
 
 ## Terminology
 * _Instances_: Virtual computing environments.
