@@ -17,9 +17,13 @@ Django is a high-level Python web framework that encourages rapid development an
 # Video Tutorials
 
 * [Django REST Framework Oversimplified](https://www.youtube.com/watch?v=cJveiktaOSQ): Creates a route, a model, a view and a serializer for the model. As the name suggests, it's a very simplified representation of the idea.
+
 * [Django Tutorial by Corey Schafer](https://www.youtube.com/playlist?list=PL-osiE80TeTtoQCKZ03TU5fNfx2UY6U4p): It'd be nice to watch the first couple of videos. He builds the application from scratch one by one and explains the concepts like routes, database migration and templates. Notice that what he shows is not REST API. But it can be helpful to understand what's going on with Django.
+
 * [Build a Django REST API with the Django Rest Framework. Complete Tutorial.](https://www.youtube.com/watch?v=c708Nf0cHrs): Extremely long video, checked first half hour to become familiar with [Django Rest Framework](https://www.django-rest-framework.org/). Planning to watch some other parts as well.
+
 * [Django REST Framework - Build an API From Scratch](https://www.youtube.com/watch?v=i5JykvxUk_A&t=293s): Develops and API that uses database. I haven't watched it yet, but it seems very helpful for our project.
+
 * [Python Django Tutorial: Full-Featured Web App Part 5 - Database and Migrations](https://www.youtube.com/watch?v=aHC3uTkT9r8&list=PL-osiE80TeTtoQCKZ03TU5fNfx2UY6U4p&index=5): Great video on migrations, how to create a model and migrate it.
 
 
