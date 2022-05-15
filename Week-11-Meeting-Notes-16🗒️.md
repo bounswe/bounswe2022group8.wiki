@@ -42,7 +42,7 @@
 | Task No | Task           | Assignee  | Deadline|
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Adding meeting notes to wiki | Furkan Keskin| 16.05.2022 @17:00 |
-|2        | Implementing the endpoints related to manipulation of Tags (add, delete, update etc.) | Sena Mumcu | 18.05.2022 @23.59 |
+|2        | Implementing the endpoints related to Tags (add, delete, update etc.) | Sena Mumcu | 18.05.2022 @23.59 |
 |3        | Implementing the endpoint "register" and "log in" | Dogukan Turksoy| 18.05.2022 @23.59 |
 |4        | Implementing the endpoints assigned at [meeting 14](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314)  | Everybody | 18.05.2022 @23.59 |
 |5        | Writing unit tests for your code  | Everybody | 18.05.2022 @23.59 |
