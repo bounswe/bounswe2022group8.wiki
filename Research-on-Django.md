@@ -26,7 +26,7 @@ Django is a high-level Python web framework that encourages rapid development an
 
 * [Python Django Tutorial: Full-Featured Web App Part 5 - Database and Migrations](https://www.youtube.com/watch?v=aHC3uTkT9r8&list=PL-osiE80TeTtoQCKZ03TU5fNfx2UY6U4p&index=5): Great video on migrations, how to create a model and migrate it.
 
-*[Django Rest Framework Series - Build a Django DRF app and React Front-end](https://www.youtube.com/watch?v=soxd_xdHR0o&t=6381s): A 2-hour long tutorial on how to implement Django Rest Framework and frontend using React. Not sure if helpful.
+* [Django Rest Framework Series - Build a Django DRF app and React Front-end](https://www.youtube.com/watch?v=soxd_xdHR0o&t=6381s): A 2-hour long tutorial on how to implement Django Rest Framework and frontend using React. Not sure if helpful.
 
 
 
