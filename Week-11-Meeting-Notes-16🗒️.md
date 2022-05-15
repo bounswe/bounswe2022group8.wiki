@@ -23,19 +23,19 @@
 2. Discussing the work we have done so far.
 3. Discussing API endpoint task assignment overlaps and finalizing endpoint task assignments.
 4. Assigning tasks for the Milestone 2.
-5. Html task distribution.
+5. HTML task distribution.
 
 
 # Discussion
 1. Talked about the methods we used to write our endpoints and the problems we faced.
-2. Discussed how to handle image files within the boundaries of REST Api.
+2. Discussed how to handle image files within the boundaries of REST API.
 3. Went over the practice app documentation of previous years.
-4. Reviewed html templates from previous years and from the internet.
+4. Reviewed HTML templates from previous years and from the internet.
 5. Brainstormed about how the HTML skeleton of our API project could look like.
 6. Briefly talked about external APIs.
 7. Talked about the details of the documentation for Milestone 2 and distributed the tasks.
 8. Dockerization and deployment dates of the practice app were discussed.
-9. Next week's meeting dates are determined as 18.05.2022 and 19.05.2022.
+9. Next week's meeting dates were determined as 18.05.2022 and 19.05.2022.
 
 
 # Action Items
