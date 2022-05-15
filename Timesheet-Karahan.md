@@ -111,7 +111,7 @@
 |  Project Planning  | Attended our weekly meetings [#13](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%2313).<br> Divided into research groups for practice app.  | 40 minutes |
 | Project Planning | Attended PS. Created a new branch for practice app, made a pull request and <br>merged another pull request from one of my teammates. | 3 hours |
 | Study | I studied Git. I'm used to basic dynamics of Git since <br>I've been using them for a while, but branching is a whole new concept for me.<br> I spent considerable amount of time studying it. Skimmed through this [video](https://www.youtube.com/watch?v=3fUbBnN_H2c&t=5143s),<br> watched PS recordings again and read the slides. <br>Spent some time testing branch commands on a temporary Git repository. | ~5 hours |
-
+| Learning | Attended PS. | 1 hour 30 minutes |
 
 
 </details>
@@ -141,7 +141,7 @@ This week, I made an introduction to the implementation with a motivation to enc
 | Practice App: Implementation | Created a *Django App* within the project folder and implemented initial views/routes.<br> Watched lots of videos and read articles along the way. Related issue: [#92](https://github.com/bounswe/bounswe2022group8/issues/92#issue-1228657174)| 3 hours |
 | Documentation | Documented what I've done so far for the initial configurations. <br>I tried to list all the things and commands in detail.<br> I also provided links for educational material. <br>All this effort is made to make others jump the learning curve easier. Related issue: [#92](https://github.com/bounswe/bounswe2022group8/issues/92#issue-1228657174)| 1 hour |
 | Practice App: Implementation| I have worked on an endpoint that consumes an external API. <br> Related issue: [#106](https://github.com/bounswe/bounswe2022group8/issues/106). Branch: [feature/episodes_api](https://github.com/bounswe/bounswe2022group8/tree/feature/episodes_api)| 3 hours |
-
+| Learning| Attended PS. | 1 hour 30 minutes |
 </details>
 
 <details>
@@ -155,6 +155,7 @@ This week, I made an introduction to the implementation with a motivation to enc
 | Practice App: Implementation | Implemented **models** based on the ER diagram with Elif. <br>Related issue: [#96](https://github.com/bounswe/bounswe2022group8/issues/96). Learning and applying took more time than I expected. <br>Pull requests I've sent: [#97](https://github.com/bounswe/bounswe2022group8/pull/97) - pull request I've reviewed: [#93](https://github.com/bounswe/bounswe2022group8/pull/93)  | ~4 hours |
 | Practice App: Implementation | Implemented **serializers** based on the ER diagram with Elif. <br>Related issue: [#100](https://github.com/bounswe/bounswe2022group8/issues/100). Pull request I've sent: [#101](https://github.com/bounswe/bounswe2022group8/pull/101) | 2 hours |
 | Practice App: Implementation | Implemented some of the endpoints related to **Art Item**. Please refer to the issue for details. <br>Related issue: [#105](https://github.com/bounswe/bounswe2022group8/issues/105). (Not finished yet) | ~6 hours |
+| Learning| Attended PS. | 1 hour 30 minutes |
 </details>
 I haven't stated them explicitly but please consider the time spent to write these timesheets each week as well.
 <details>
