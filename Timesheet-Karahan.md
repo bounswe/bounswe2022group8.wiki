@@ -1,5 +1,6 @@
 # Karahan Sarıtaş
 
+
 <details>
     <summary> Week 1 (01.03.22 - 08.03.22) </summary>
 
@@ -129,6 +130,33 @@
 
 
 </details>
+
+<details>
+   <summary> Week 10 (03.05.22 - 10.05.22)</summary>
+
+This week, I made an introduction to the implementation with a motivation to encourage others to get involved.
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+| Practice App: Implementation | Created the [Django](https://www.djangoproject.com/) project in the ```dev``` branch. Installed [Django Rest Framework](https://www.django-rest-framework.org/). Related issue: [#92](https://github.com/bounswe/bounswe2022group8/issues/92#issue-1228657174)| 45 minutes |
+| Practice App: Implementation | Created a *Django App* within the project folder and implemented initial views/routes.<br> Watched lots of videos and read articles along the way. Related issue: [#92](https://github.com/bounswe/bounswe2022group8/issues/92#issue-1228657174)| 3 hours |
+| Documentation | Documented what I've done so far for the initial configurations. <br>I tried to list all the things and commands in detail.<br> I also provided links for educational material. <br>All this effort is made to make others jump the learning curve easier. Related issue: [#92](https://github.com/bounswe/bounswe2022group8/issues/92#issue-1228657174)| 1 hour |
+| Practice App: Implementation| I have worked on an endpoint that consumes an external API. <br> Related issue: [#106](https://github.com/bounswe/bounswe2022group8/issues/106). Branch: [feature/episodes_api](https://github.com/bounswe/bounswe2022group8/tree/feature/episodes_api)| 3 hours |
+
+</details>
+
+<details>
+   <summary> Week 11 (10.05.22 - 17.05.22)</summary>
+
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+|  Project Planning  | Attended our weekly meeting [#15](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-15%F0%9F%97%92%EF%B8%8F).<br> We created an ER Diagram for our database and <br>desperately **tried** to do some task allocation among team members. | 2 hours |
+| Documentation & Review | Reviewed our ER diagram, created the related issue and shared the image. Related issue: [#94](https://github.com/bounswe/bounswe2022group8/issues/94) |45 minutes |
+| Practice App: Implementation | Implemented **models** based on the ER diagram with Elif. <br>Related issue: [#96](https://github.com/bounswe/bounswe2022group8/issues/96). Learning and applying took more time than I expected. <br>Pull requests I've sent: [#97](https://github.com/bounswe/bounswe2022group8/pull/97) - pull request I've reviewed: [#93](https://github.com/bounswe/bounswe2022group8/pull/93)  | ~4 hours |
+| Practice App: Implementation | Implemented **serializers** based on the ER diagram with Elif. <br>Related issue: [#100](https://github.com/bounswe/bounswe2022group8/issues/100). Pull request I've sent: [#101](https://github.com/bounswe/bounswe2022group8/pull/101) | 2 hours |
+| Practice App: Implementation | Implemented some of the endpoints related to **Art Item**. Please refer to the issue for details. <br>Related issue: [#105](https://github.com/bounswe/bounswe2022group8/issues/105). (Not finished yet) | ~6 hours |
+</details>
+I haven't stated them explicitly but please consider the time spent to write these timesheets each week as well.
 <details>
    <summary> Milestone I Timesheet </summary>
 
