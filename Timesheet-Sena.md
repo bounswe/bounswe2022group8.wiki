@@ -45,7 +45,7 @@
 </details>
 
 <details>
-    <summary> Week 4 </summary>
+    <summary> Week 4 (22.03.22 - 29.03.22) </summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
@@ -55,7 +55,7 @@
 </details>
 
 <details>
-    <summary> Week 5 </summary>
+    <summary> Week 5 (29.03.22 - 05.04.22)</summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
@@ -71,7 +71,7 @@
 </details>
 
 <details>
-    <summary> Week 6 </summary>
+    <summary> Week 6 (05.04.22 - 12.04.22)</summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
@@ -96,25 +96,28 @@
 </details>
 
 <details>
-    <summary> Week 8 </summary>
+    <summary> Week 8 (19.04.22 - 26.04.22) </summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
+| 15 minutes | Project Planning | Reviewed the meeting notes of meeting [#13](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%2313) since I wasn't able to attend.|
+| 1 hour 30 minutes | Learning | Watched the recordings of the PS.|
+|3 hours | Study | Studied Git. Watched additional tutorial videos on Youtube.|  
 
 
 </details>
 
 <details>
-    <summary> Week 9 </summary>
+    <summary> Week 9 (26.04.22 - 03.05.22) </summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
-
+| 15 minutes | Project Planning | Reviewed the meeting notes of meeting [#14](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314) since I wasn't able to attend.|
 
 </details>
 
 <details>
-    <summary> Week 10 </summary>
+    <summary> Week 10 (03.05.22 - 10.05.22) </summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
