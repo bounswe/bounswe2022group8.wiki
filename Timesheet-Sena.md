@@ -127,8 +127,6 @@
 |1 hour 30 minutes| Learning | Attended PS.| 
 | 2 hours| Research | Did research on Docker and added some notes to [Docker research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Docker). (Related [issue](https://github.com/bounswe/bounswe2022group8/issues/98), [issue comment](https://github.com/bounswe/bounswe2022group8/issues/88#issuecomment-1125079280))|
 |2 hours| Research | Did research on EC2 and added my notes to [EC2 Research page](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Amazon-Web-Services-EC2). (Related [issue comment](https://github.com/bounswe/bounswe2022group8/issues/87#issuecomment-1125063434))|
-
-
-
+| 1 hour 45 minutes | Project Planning | Attended weekly meeting [#16](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-16%F0%9F%97%92%EF%B8%8F). |
 
 </details>
