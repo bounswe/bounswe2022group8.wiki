@@ -82,10 +82,15 @@
 </details>
 
 <details>
-    <summary> Week 7 </summary>
+    <summary> Week 7 (12.04.22 - 19.04.22) </summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
+| 2 hours 30 minutes | Project Planning | Attended weekly meeting [#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311) and [#12](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312).|
+| 20 minutes | Requirements Elicitation | Reviewed Furkan's changes in nonfunctional requirements. See the related issue [here](https://github.com/bounswe/bounswe2022group8/issues/75#issuecomment-1098859847).|
+| 30 minutes | Milestone 1 | Wrote my work summary for Milestone 1 deliverables. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/65).|
+| 2 hours | Milestone 1 | Created RAM for milestone 1 with Dogukan, Serdar, and Hebun. Added entries for 3 of my teammates and myself.(Related [issue](https://github.com/bounswe/bounswe2022group8/issues/72))|
+| 15 minutes | Milestone 1 | Compressed the finished [milestone report](https://github.com/bounswe/bounswe2022group8/wiki/Milestone-1-Report) and submitted it to moodle. |
 
 
 </details>
