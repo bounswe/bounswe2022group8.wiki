@@ -17,6 +17,7 @@
     * [Sequence Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Sequence-Diagrams)
 * [Milestone Report I](https://github.com/bounswe/bounswe2022group8/wiki/Milestone-1-Report)
 * [Practice App: API Documentation](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation)
+* [Practice App: Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App:-Requirements)
 ## Group members 👨‍💻
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
