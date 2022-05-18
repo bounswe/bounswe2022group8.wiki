@@ -8,6 +8,7 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
 * [Art Item Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#art-item-endpoints)
   * [Get All Art Items](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-all-art-items)
   * [Get Art Item by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-item-by-id)
+  * [Delete Art Item by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-art-item-by-id)
   * [Get Art Items of the User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-items-of-the-user-by-id)
   * [Get Art Items of the User by Username](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-items-of-the-user-by-username)
   * [Create an Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-an-art-item)
@@ -65,6 +66,13 @@ Example Response Body:
 Search is successful, list of json objects are returned as above.<br>
 
 
+
+
+
+
+
+
+
 ## Get Art Item by ID
  ```GET api/v1/artitems/<int:id>```  
 
@@ -105,6 +113,53 @@ Example Response Body:
 **200:** "OK" <br>
 Search is successful, list of json objects are returned as above. <br>
 **404:** "Not Found": "Any art item with the given ID doesn't exist." <br>
+
+
+
+
+
+
+
+## Delete Art Item by ID
+ ```DELETE api/v1/artitems/<int:id>```  
+
+* **Author:** _Furkan Keskin_
+* **Definition:** _Delete an art item with the given ID of the art item._ 
+
+
+* **Parameters**
+
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  artitem_id |   ID of an art item    |  Path | Integer |
+
+
+* **Responses:** 
+
+**204:** "_NO CONTENT_" <br>
+Example Response Body: 
+```javascript
+
+```
+
+**404:** "_NOT FOUND_" <br>
+Example Response Body:
+```javascript
+{
+    "Not Found": "Any art item with the given ID doesn't exist."
+}
+```
+
+
+
+
+
+
+
+
+
+
+
 
 ## Get Art Items of the User by ID
  ```GET api/v1/artitems/users/<int:id>```  
