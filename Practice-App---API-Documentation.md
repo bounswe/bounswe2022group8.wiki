@@ -561,6 +561,36 @@ Example Response Body:
 
 
 
+## Delete User by ID
+```DELETE api/v1/users/<int:id>``` 
+
+* **Author:** _Furkan Keskin_
+* **Definition:** _Delete a user with the given user ID._ 
+
+* **Parameters**
+
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  user_id |   ID of the user |  Path | Integer |
+
+* **Responses:** 
+
+**204:** "_NO CONTENT_" <br>
+Example Response Body: 
+```javascript
+
+```
+
+**404:** "_NOT FOUND_" <br>
+Example Response Body:
+```javascript
+[
+    "Not Found:",
+    "Any user with the given ID doesn't exist."
+]
+```
+
+
 
 
 
