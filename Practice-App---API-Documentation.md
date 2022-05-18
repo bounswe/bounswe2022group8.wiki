@@ -1,3 +1,9 @@
+This page contains list of pages and API documentation of our practice-app in CMPE352. We built an API named practice-app and we build also a web application that uses functions of the API. Both frontend and the RESTful API are served on the Amazon Web Services.
+
+It can be accessed on ... (fill here after deployment)
+ 
+Path for the API is .../api/v1/  (fill here after deployment)
+
 # Contents 
 * [Art Item Endpoints]()
   * [endpoints]()
