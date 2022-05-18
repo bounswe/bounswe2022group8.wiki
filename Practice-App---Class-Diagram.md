@@ -11,5 +11,5 @@ It consists of these subcomponents:
    * **django.contrib.contenttypes**
 
 
-![class_diagram](https://user-images.githubusercontent.com/44376034/169089451-84acbdcf-e99d-431c-ab9f-8bca42d8ae74.png)
+![classdiagram](https://user-images.githubusercontent.com/73854258/169118880-795c8534-bba5-4515-9e68-e052676e3972.png)
 
