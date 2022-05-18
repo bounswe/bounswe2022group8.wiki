@@ -1,5 +1,6 @@
 # Karahan Sarıtaş
 
+"_Attended meeting x_" means being present in the meeting, actively participating in the discussion, distributing the tasks and planning the next moves. It also includes reading the material and planning the content of the tasks that will be distributed among the team members beforehand. <br>So, it's not just "_attended meeting x_".
 
 <details>
     <summary> Week 1 (01.03.22 - 08.03.22) </summary>
@@ -147,6 +148,7 @@ This week, I made an introduction to the implementation with a motivation to enc
 <details>
    <summary> Week 11 (10.05.22 - 17.05.22)</summary>
 
+Not really sure about the hours spent for this week. 
 
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
@@ -154,9 +156,16 @@ This week, I made an introduction to the implementation with a motivation to enc
 | Documentation & Review | Reviewed our ER diagram, created the related issue and shared the image. Related issue: [#94](https://github.com/bounswe/bounswe2022group8/issues/94) |45 minutes |
 | Practice App: Implementation | Implemented **models** based on the ER diagram with Elif. <br>Related issue: [#96](https://github.com/bounswe/bounswe2022group8/issues/96). Learning and applying took more time than I expected. <br>Pull requests I've sent: [#97](https://github.com/bounswe/bounswe2022group8/pull/97) - pull request I've reviewed: [#93](https://github.com/bounswe/bounswe2022group8/pull/93)  | ~4 hours |
 | Practice App: Implementation | Implemented **serializers** based on the ER diagram with Elif. <br>Related issue: [#100](https://github.com/bounswe/bounswe2022group8/issues/100). Pull request I've sent: [#101](https://github.com/bounswe/bounswe2022group8/pull/101) | 2 hours |
-| Practice App: Implementation | Implemented some of the endpoints related to **Art Item**. Please refer to the issue for details. <br>Related issue: [#105](https://github.com/bounswe/bounswe2022group8/issues/105). (Not finished yet) | ~6 hours |
-| Learning| Attended PS. | 1 hour 30 minutes |
+| Learning | Attended PS. Tried to learn about CI/CD, testing etc. | 1 hour 30 minutes |
+|  Project Planning  | Attended our weekly meeting [#16](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-16%F0%9F%97%92%EF%B8%8F).<br> We have distributed tasks for the Milestone 2, gone over the API endpoints that are planned to be implemented once more. |1 hour 45 minutes |
+| Practice App: Implementation | Completed implementing **Art Item** related endpoints. Please refer to the issue for details. <br>Related issue: [#105](https://github.com/bounswe/bounswe2022group8/issues/105). Related PRs: [#120](https://github.com/bounswe/bounswe2022group8/pull/120) and  [#118](https://github.com/bounswe/bounswe2022group8/pull/118). | ~7 hours? |
+| Practice App: Implementation| I have completed working on **Episodes** related API using an external API. <br> Related issue: [#106](https://github.com/bounswe/bounswe2022group8/issues/106).| ~3 hours? |
+| Practice App: Implementation| Completed working on HTML pages for **Art item** and **episodes** related endpoints. Written Javascript to take an input from end-user and consume our REST API, encode image files into base64 and take [CSRF](https://docs.djangoproject.com/en/4.0/ref/csrf/) tokens. Written CSS to give some style to the pages. | ~6 hours? |
+| Practice App: Implementation & Code Review | _Peer programming_ with Furkan. Our workspace was a little bit messy, we restructured it to comply with the structure given in [#104](https://github.com/bounswe/bounswe2022group8/issues/104). Tested **tag by search** functionality and written a new unittest. Related PR: [#117](https://github.com/bounswe/bounswe2022group8/pull/117)| ~5 hours? | 
+| Practice App: Code Review | Resolved the conflicts in PR [#119](https://github.com/bounswe/bounswe2022group8/pull/119). Left the testing for others in accordance with our discussion, so I didn't merge it. | 30 minutes |
+
 </details>
+
 I haven't stated them explicitly but please consider the time spent to write these timesheets each week as well.
 <details>
    <summary> Milestone I Timesheet </summary>
