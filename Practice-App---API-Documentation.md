@@ -22,6 +22,8 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [Post Comment on Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#post-comments-on-an-art-item)
   * [Delete Comment with given id](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-comment-with-given-id)
 * [Tag Endpoints]()
+  * [Search by tag]()
+  * [Search by tag keyword]()
 * [Follow Endpoints]()
 * [...]()
 * [External APIs](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#external-apis)
@@ -596,8 +598,204 @@ Example Response Body:
 
 
 
+# Comment Endpoints
+## Get Comments Of Art Item
+ ```GET api/v1/comments/artitem/<int:id>```  
+* **Author:** _Sinem Koçoğlu_ 
+* **Definition:** _Returns all the comments of the art item with given id_ 
+* **Parameters:**  
+
+| Parameter |  Description |  
+|  :----:  |  :----:   |  
+| _id_ |   _Id of art item_  |  
+
+* **Responses:** 
+
+**200:** "OK" <br>
+
+Example Response Body: 
+```javascript
+[
+    {
+        "id": 1,
+        "body": "Wow, it's wonderful.",
+        "commented_by": 1,
+        "commented_on": 1,
+        "created_at": "2022-05-11T13:18:11.419638Z",
+        "updated_at": "2022-05-11T13:18:11.419638Z"
+    },
+    {
+        "id": 2,
+        "body": "Fantastic.",
+        "commented_by": 2,
+        "commented_on": 1,
+        "created_at": "2022-05-15T13:18:11.419638Z",
+        "updated_at": "2022-05-15T13:18:11.419638Z"
+    }
+]
+```
+
+**404:** "NOT_FOUND" <br>
+Example Response Body:
+```javascript
+
+```
 
 
+## Post comments on an Art Item
+ ```POST api/v1/comments/artitem/<int:id>```  
+* **Author:** _Sinem Koçoğlu_ 
+* **Definition:** _Create comment on the art item with given id_ 
+* **Parameters:**  
+
+| Parameter |  Description |  
+|  :----:  |  :----:   |  
+| _id_ |   _Id of the art item_  |  
+
+
+* **Responses:** 
+
+**201:** "_CREATED_" <br>
+Example Response Body: 
+```javascript
+[
+    {
+        "id": 3,
+        "body": "What an amazing work.",
+        "commented_by": 1,
+        "commented_on": 1,
+        "created_at": "2022-05-17T13:18:11.419638Z",
+        "updated_at": "2022-05-17T13:18:11.419638Z"
+    }
+]
+```
+
+**400:** "_Bad Request_" <br>
+Example Response Body:
+```javascript
+
+```
+
+## Delete Comment with given id
+ ```GET api/v1/user/<int:id>/comment/<int:commentid>```  
+* **Author:** _Sinem Koçoğlu_ 
+* **Definition:** _Delete the comment with given commentid posted by the user with given id_ 
+* **Parameters:**  
+
+| Parameter |  Description |  
+|  :----:  |  :----:   |  
+| _id_ |   _Id of user_  |  
+| _commentid_ |   _Id of the comment_  |  
+
+
+* **Responses:** 
+
+**204:** "_NO CONTENT_" <br>
+Example Response Body: 
+```javascript
+
+```
+
+**404:** "_NOT FOUND_" <br>
+Example Response Body:
+```javascript
+
+```
+
+
+# Tag Endpoints
+## Search by tag
+
+
+
+## Search by tag keyword
+```GET api/v1/searchbytagkeyword/<str:tag>```
+
+* **Author:** _Furkan Keskin_
+* **Definition:** _Allows finding an art item collection by making similar searches to existing tags without needing to know the full tag name. **Similar** means that the original tag name contains the user entered string._ 
+
+* **Parameters**
+
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  tag_keyword |  User entered string(a keyword for a tag) to access a collection of art items  |  Path | String |
+
+* **Responses:** 
+
+**200:** "_OK_": A search using a keyword for an existing tag found related art items. <br>
+Example Response Body: (_tag_keyword = "oil"_) 
+```javascript
+[
+    {
+        "id": 2,
+        "title": "Stars",
+        "description": "stars in the sky",
+        "owner": {
+            "id": 1,
+            "username": "joel.miller",
+            "name": "Joey",
+            "surname": "Miller"
+        },
+        "tags": [
+            {
+                "id": 3,
+                "tagname": "#oilpaint",
+                "description": "oil painting",
+                "created_at": "2022-05-11T22:08:48.709491Z",
+                "updated_at": "2022-05-11T22:08:48.709491Z"
+            }
+        ],
+        "artitem_image": "/media/Sky-Stars-Pattern-0.jpg"
+    },
+    {
+        "id": 15,
+        "title": "bojack",
+        "description": "horseman",
+        "owner": {
+            "id": 1,
+            "username": "joel.miller",
+            "name": "Joey",
+            "surname": "Miller"
+        },
+        "tags": [
+            {
+                "id": 1,
+                "tagname": "Marine Art",
+                "description": "A form of figurative art that portrays or draws its main inspiration from the sea.",
+                "created_at": "2022-05-11T13:14:47.404940Z",
+                "updated_at": "2022-05-11T13:14:47.404940Z"
+            },
+            {
+                "id": 3,
+                "tagname": "#oilpaint",
+                "description": "oil painting",
+                "created_at": "2022-05-11T22:08:48.709491Z",
+                "updated_at": "2022-05-11T22:08:48.709491Z"
+            }
+        ],
+        "artitem_image": "/media/artitem/decode_vtcCTRt.png"
+    }
+]
+```
+
+**204:** "_NO_CONTENT_": The tag keyword the user searched for was able to find some tags, but these tags are not associated with any art item. <br>
+Example Response Body:
+```javascript
+[
+    "Not Found:",
+    "There is no art item associated with the tag you are looking for."
+]
+```
+
+
+**404:** "_NOT FOUND_": The keyword could not be associated with any tag in the database. <br>
+Example Response Body:
+```javascript
+[
+    "Not Found:",
+    "No such tag exists."
+]
+```
 
 
 
@@ -691,107 +889,4 @@ Search is successful, list of json objects are returned as above. <br>
 **500:** "status": "An internal server error has occurred in the system. Please try again." <br>
 
 
-# Comment Endpoints
-## Get Comments Of Art Item
- ```GET api/v1/comments/artitem/<int:id>```  
-* **Author:** _Sinem Koçoğlu_ 
-* **Definition:** _Returns all the comments of the art item with given id_ 
-* **Parameters:**  
-
-| Parameter |  Description |  
-|  :----:  |  :----:   |  
-| _id_ |   _Id of art item_  |  
-
-* **Responses:** 
-
-**200:** "OK" <br>
-
-Example Response Body: 
-```javascript
-[
-    {
-        "id": 1,
-        "body": "Wow, it's wonderful.",
-        "commented_by": 1,
-        "commented_on": 1,
-        "created_at": "2022-05-11T13:18:11.419638Z",
-        "updated_at": "2022-05-11T13:18:11.419638Z"
-    },
-    {
-        "id": 2,
-        "body": "Fantastic.",
-        "commented_by": 2,
-        "commented_on": 1,
-        "created_at": "2022-05-15T13:18:11.419638Z",
-        "updated_at": "2022-05-15T13:18:11.419638Z"
-    }
-]
-```
-
-**404:** "NOT_FOUND" <br>
-Example Response Body:
-```javascript
-
-```
-
-
-## Post comments on an Art Item
- ```POSt api/v1/comments/artitem/<int:id>```  
-* **Author:** _Sinem Koçoğlu_ 
-* **Definition:** _Create comment on the art item with given id_ 
-* **Parameters:**  
-
-| Parameter |  Description |  
-|  :----:  |  :----:   |  
-| _id_ |   _Id of the art item_  |  
-
-
-* **Responses:** 
-
-**201:** "_CREATED_" <br>
-Example Response Body: 
-```javascript
-[
-    {
-        "id": 3,
-        "body": "What an amazing work.",
-        "commented_by": 1,
-        "commented_on": 1,
-        "created_at": "2022-05-17T13:18:11.419638Z",
-        "updated_at": "2022-05-17T13:18:11.419638Z"
-    }
-]
-```
-
-**400:** "_Bad Request_" <br>
-Example Response Body:
-```javascript
-
-```
-
-## Delete Comment with given id
- ```GET api/v1/user/<int:id>/comment/<int:commentid>```  
-* **Author:** _Sinem Koçoğlu_ 
-* **Definition:** _Delete the comment with given commentid posted by the user with given id_ 
-* **Parameters:**  
-
-| Parameter |  Description |  
-|  :----:  |  :----:   |  
-| _id_ |   _Id of user_  |  
-| _commentid_ |   _Id of the comment_  |  
-
-
-* **Responses:** 
-
-**204:** "_NO CONTENT_" <br>
-Example Response Body: 
-```javascript
-
-```
-
-**404:** "_NOT FOUND_" <br>
-Example Response Body:
-```javascript
-
-```
 
