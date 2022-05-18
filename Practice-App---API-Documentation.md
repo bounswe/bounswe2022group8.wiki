@@ -98,7 +98,7 @@ Example Response Body:
 
  |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
  |  :----:        |  :----:   |  :----: | :----: |  
- |  artitem_id |   ID of an art item    |  Query  | Integer |
+ |  artitem_id |   ID of an art item    |  Path | Integer |
  
 * **Responses:** <br>
 **200:** "OK" <br>
@@ -162,7 +162,7 @@ Example Response Body:
 
  |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
  |  :----:        |  :----:   |  :----: | :----: |  
- |  user_id |   ID of the user |  Query  | Integer |
+ |  user_id |   ID of the user |  Path | Integer |
  
 * **Responses:** <br>
 **200:** "OK" <br>
@@ -227,7 +227,7 @@ Example Response Body:
 
  |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
  |  :----:        |  :----:   |  :----: | :----: |  
- |  user_id |   ID of the user |  Query  | Integer |
+ |  user_id |   ID of the user |  Path | Integer |
  
 * **Responses:** <br>
 
@@ -392,7 +392,7 @@ Example Response Body:
 
  |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
  |  :----:        |  :----:   |  :----: | :----: |  
- |  series|   Name of the TV series |  Query  | String |
+ |  series|   Name of the TV series |  Path | String |
  
 * **Responses:** <br>
 We have to check internal server error this time since we can't be sure that [tvmaze/api](https://www.tvmaze.com/api) will always be working.<br>
