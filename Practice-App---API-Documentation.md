@@ -12,8 +12,8 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [Get Art Items of the User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-items-of-the-user-by-id)
   * [Get Art Items of the User by Username](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-items-of-the-user-by-username)
   * [Create an Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-an-art-item)
-* [User Endpoints]()
-  * [here]()
+* [User Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#user-endpoints)
+  * [Get All Users](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-all-users)
   * [as]()
   * [well]()
 * [Comment Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#comment-endpoints)
@@ -226,6 +226,17 @@ Search is successful, list of json objects are returned as above. <br>
 **404:** "Not Found": "Any user with the given ID doesn't exist." <br>
 
 
+
+
+
+
+
+
+
+
+
+
+
 ## Get Art Items of the User by Username
  ```GET api/v1/artitems/users/username/<str:username>```  
 
@@ -290,6 +301,15 @@ Example Response Body:
 **200:** "OK" <br>
 Search is successful, list of json objects are returned as above. <br>
 **404:** "Not Found": "Any user with the given ID doesn't exist." <br>
+
+
+
+
+
+
+
+
+
 
 ## Create an Art Item
 ```POST api/v1/artitems/```
@@ -372,6 +392,76 @@ This creates an art item with the title: "Portrait of Joel Miller", description:
 **201:** "CREATED" <br>
 Search is successful, list of json objects are returned as above. <br>
 **400:** "BAD REQUEST": It returns the specific error why this is a bad request. Bad request can occur because of missing required fields: **title**, **description**, **owner**.<br> **tag** and **artitem_image** fields are not required. If not provided, **artitem_image** defaults to **artitem/defaultart.jpg**<br>
+
+
+
+
+
+
+# User Endpoints
+## Get All Users
+ ```GET api/v1/users/```  
+
+* **Author:** _Furkan Keskin_
+* **Definition:** _Returns all of the users in the system._ 
+
+* **Responses:** 
+
+**200:** "OK" <br>
+
+Example Response Body: 
+```javascript
+[
+    {
+        "id": 1,
+        "username": "joel.miller",
+        "name": "Joey",
+        "surname": "Miller",
+        "follower": [],
+        "following": [
+            {
+                "id": 2,
+                "username": "Ivan.Aivazovsky",
+                "name": "Ivan",
+                "surname": "Aivazovsky"
+            }
+        ],
+        "email": "joeyy@hotmail.com",
+        "profile_image": "/media/avatar/None_thumb-114074.jpg",
+        "created_at": "2022-05-11T13:13:22.704185Z",
+        "updated_at": "2022-05-17T23:54:55.142630Z"
+    },
+    {
+        "id": 2,
+        "username": "Ivan.Aivazovsky",
+        "name": "Ivan",
+        "surname": "Aivazovsky",
+        "follower": [
+            {
+                "id": 1,
+                "username": "joel.miller",
+                "name": "Joey",
+                "surname": "Miller"
+            }
+        ],
+        "following": [],
+        "email": "ivan@marine.com",
+        "profile_image": "/media/avatar/None_WhatsApp_Image_2022-02-21_at_16.29.36.jpeg",
+        "created_at": "2022-05-11T13:14:14.715533Z",
+        "updated_at": "2022-05-11T13:14:14.716570Z"
+    }
+]
+
+```
+
+
+
+
+
+
+
+
+
 
 # External APIs
 ## Episodes Endpoint
