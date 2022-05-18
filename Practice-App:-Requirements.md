@@ -1,12 +1,35 @@
+Note: Authentication system isn't implemented yet o.O'. It makes some of the functionalities provided below a little bit vague. For now, I'm supposing that we created an admin panel (application management system etc.) - So an admin can view what we listed below and create art items/follow relationships/comments etc. in the name of others.
+It might be too late apply it to our endpoints (edit&modify them) when the authentication system is implemented. Therefore my assumption above seems like 'the solution'.
+
 # Glossary
 
-* User:
+* **End user (admin)**: A person or other entity that consumes or makes use of this application. End User is considered as an admin and functionalities are provided accordingly. 
+* **User**:  The user of the application or website who has previously registered. 
+* **Art Item**: A visual piece of art belonging to a specific user.
+* **Description**: An entry, statement that gives details about the art item, written by the owner of the work.
+* **Comment**: A written remark expressing an opinion or reaction under an art item.
+* **Username**: A string that allows registered users to log in their accounts. It will be publicly visible to other users and shall be unique.
+* **ID**: A unique identity number assigned to the entities in the system. A user, comment and art item can have unique IDs.
+* **Follower**: A user following another user.
 
 # Requirements
 
 # 1. Functional Requirements
  ### 1.1. User Requirements
+#### 1.1.1. Art Items
+* 1.1.1.1. End user shall be able to view all the art items in the system.
+* 1.1.1.2. End user shall be able to view an art item by providing ID of the art item.
+* 1.1.1.3. End user shall be able to view art items of a specific user by providing the ID of the user.
+* 1.1.1.4. End user shall be able to view art items of a specific user by providing the username of the user.
+* 1.1.1.5. End user shall be able to create an art item providing a title, description, image, tag IDs and ID of the user (owner of the work).
+
+#### 1.1.x Miscellaneous
+* 1.1.x.1. End user shall be able to list information and episodes of the given TV series.
+
  ### 1.2. System Requirements
+#### 1.2.1. Art Items
+* 1.1.2.1. End user shall be able to upload only one image for an art item. If not provided, image of the art item is set as a default image in the system.
+
 
 # 2. Non-Functional Requirements
 <details>
