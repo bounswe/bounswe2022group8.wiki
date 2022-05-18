@@ -21,8 +21,8 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
 * [Tag Endpoints]()
 * [Follow Endpoints]()
 * [...]()
-* [External APIs](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#episodes-endpoint-external-api-related)
-  * [Episodes Endpoint]()
+* [External APIs](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#external-apis)
+  * [Episodes Endpoint](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#episodes-endpoint)
 
 
 # Art Item Endpoints
@@ -232,9 +232,11 @@ Example Response Body:
 **404:** "Not Found": "Any user with the given ID doesn't exist." <br>
 
 ## Create an Art Item
+```POST api/v1/artitems/```
+
 * **Author:** _Karahan Sarıtaş_
 * **Definition:** _Create an art item for the given user with given parameters._ 
-```POST api/v1/artitems/```
+
 Example Response Body: 
 ```javascript
 [
