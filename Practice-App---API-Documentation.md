@@ -15,9 +15,10 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [here]()
   * [as]()
   * [well]()
-* [Comment Endpoints]()
-  * [some]()
-  * [more]()
+* [Comment Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#comment-endpoints)
+  * [Get Comments Of Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-comments-of-art-item)
+  * [Post Comment on Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#post-comments-on-an-art-item)
+  * [Delete Comment with given id](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-comment-with-given-id)
 * [Tag Endpoints]()
 * [Follow Endpoints]()
 * [...]()
@@ -401,11 +402,6 @@ Search is successful, list of json objects are returned as above. <br>
 **404:** "status": "TV Series with the specified name cannot be found." <br>
 **500:** "status": "An internal server error has occurred in the system. Please try again." <br>
 
-
-* [Comment Endpoints]()
-  * [Get Comments Of Art Item]()
-  * [Post Comment on Art Item]()
-  * [Delete Comment with given id]()
 
 # Comment Endpoints
 ## Get Comments Of Art Item
