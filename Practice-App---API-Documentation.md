@@ -402,5 +402,112 @@ Search is successful, list of json objects are returned as above. <br>
 **500:** "status": "An internal server error has occurred in the system. Please try again." <br>
 
 
+* [Comment Endpoints]()
+  * [Get Comments Of Art Item]()
+  * [Post Comment on Art Item]()
+  * [Delete Comment with given id]()
 
+# Comment Endpoints
+## Get Comments Of Art Item
+ ```GET api/v1/comments/artitem/<int:id>```  
+* **Author:** _Sinem Koçoğlu_ 
+* **Definition:** _Returns all the comments of the art item with given id_ 
+* **Parameters:**  
+
+| Parameter |  Description |  
+|  :----:  |  :----:   |  
+| _id_ |   _Id of art item_  |  
+
+* **Responses:** 
+
+**200:** "OK" <br>
+
+Example Response Body: 
+```javascript
+[
+    {
+        "id": 1,
+        "body": "Wow, it's wonderful.",
+        "commented_by": 1,
+        "commented_on": 1,
+        "created_at": "2022-05-11T13:18:11.419638Z",
+        "updated_at": "2022-05-11T13:18:11.419638Z"
+    },
+    {
+        "id": 2,
+        "body": "Fantastic.",
+        "commented_by": 2,
+        "commented_on": 1,
+        "created_at": "2022-05-15T13:18:11.419638Z",
+        "updated_at": "2022-05-15T13:18:11.419638Z"
+    }
+]
+```
+
+**404:** "NOT_FOUND" <br>
+Example Response Body:
+```javascript
+
+```
+
+
+## Post comments on an Art Item
+ ```POSt api/v1/comments/artitem/<int:id>```  
+* **Author:** _Sinem Koçoğlu_ 
+* **Definition:** _Create comment on the art item with given id_ 
+* **Parameters:**  
+
+| Parameter |  Description |  
+|  :----:  |  :----:   |  
+| _id_ |   _Id of the art item_  |  
+
+
+* **Responses:** 
+
+**201:** "_CREATED_" <br>
+Example Response Body: 
+```javascript
+[
+    {
+        "id": 3,
+        "body": "What an amazing work.",
+        "commented_by": 1,
+        "commented_on": 1,
+        "created_at": "2022-05-17T13:18:11.419638Z",
+        "updated_at": "2022-05-17T13:18:11.419638Z"
+    }
+]
+```
+
+**400:** "_Bad Request_" <br>
+Example Response Body:
+```javascript
+
+```
+
+## Delete Comment with given id
+ ```GET api/v1/user/<int:id>/comment/<int:commentid>```  
+* **Author:** _Sinem Koçoğlu_ 
+* **Definition:** _Delete the comment with given commentid posted by the user with given id_ 
+* **Parameters:**  
+
+| Parameter |  Description |  
+|  :----:  |  :----:   |  
+| _id_ |   _Id of user_  |  
+| _commentid_ |   _Id of the comment_  |  
+
+
+* **Responses:** 
+
+**204:** "_NO CONTENT_" <br>
+Example Response Body: 
+```javascript
+
+```
+
+**404:** "_NOT FOUND_" <br>
+Example Response Body:
+```javascript
+
+```
 
