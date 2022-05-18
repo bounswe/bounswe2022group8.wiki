@@ -7,7 +7,7 @@ It consists of these subcomponents:
    * **api** : Classes that are directly related our database.
    * **django.contrib.sessions** : Built-in Django models related to session.
    * **django.contrib.admin** : Built-in Django models related to admin.
-   * **django.contrib.auth** : Built-in Django models related to admin. We have created one-to-one relationship between **myUser** and built-in **user** model.
+   * **django.contrib.auth** : Built-in Django models related to admin. We have created one-to-one relationship between **myUser** and built-in **User** model.
    * **django.contrib.contenttypes**
 
 
