@@ -23,7 +23,7 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [Delete Comment with given id](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-comment-with-given-id)
 * [Tag Endpoints]()
   * [Search by tag]()
-  * [Search by tag keyword]()
+  * [Search by tag keyword](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#search-by-tag-keyword)
 * [Follow Endpoints]()
 * [...]()
 * [External APIs](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#external-apis)
