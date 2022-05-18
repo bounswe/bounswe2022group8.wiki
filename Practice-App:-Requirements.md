@@ -1,4 +1,4 @@
-Note: Authentication system isn't implemented yet o.O'. It makes some of the functionalities provided below a little bit vague. For now, I'm supposing that we created an admin panel (application management system etc.) - So an admin can view what we listed below and create art items/follow relationships/comments etc. in the name of others.
+Note: Authentication system isn't implemented yet. It makes some of the functionalities provided below a little bit vague. For now, I'm supposing that we created an admin panel (application management system etc.) - So an admin can view what we listed below and create art items/follow relationships/comments etc. in the name of others.
 It might be too late apply it to our endpoints (edit&modify them) when the authentication system is implemented. Therefore my assumption above seems like 'the solution'.
 
 # Glossary
