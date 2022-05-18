@@ -711,7 +711,7 @@ Example Response Body:
 ## Search by tag keyword
 ```GET api/v1/searchbytagkeyword/<str:tag>```
 
-* **Author:** _Furkan Keskin_
+* **Author:** _Furkan Keskin_ **&&** _Karahan Sarıtaş_
 * **Definition:** _Allows finding an art item collection by making similar searches to existing tags without needing to know the full tag name. **Similar** means that the original tag name contains the user entered string._ 
 
 * **Parameters**
