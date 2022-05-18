@@ -60,7 +60,8 @@ Example Response Body:
 ```
 
 * **Responses:**  <br>
-**200:** "OK" <br>
+**200:** "OK" 
+Search is successful, list of json objects are returned as above.<br>
 
 
 ## Get Art Item by ID
@@ -101,6 +102,7 @@ Example Response Body:
  
 * **Responses:** <br>
 **200:** "OK" <br>
+Search is successful, list of json objects are returned as above. <br>
 **404:** "Not Found": "Any art item with the given ID doesn't exist." <br>
 
 ## Get Art Items of the User by ID
@@ -164,6 +166,7 @@ Example Response Body:
  
 * **Responses:** <br>
 **200:** "OK" <br>
+Search is successful, list of json objects are returned as above. <br>
 **404:** "Not Found": "Any user with the given ID doesn't exist." <br>
 
 
@@ -229,6 +232,7 @@ Example Response Body:
 * **Responses:** <br>
 
 **200:** "OK" <br>
+Search is successful, list of json objects are returned as above. <br>
 **404:** "Not Found": "Any user with the given ID doesn't exist." <br>
 
 ## Create an Art Item
@@ -310,6 +314,7 @@ This creates an art item with the title: "Portrait of Joel Miller", description:
  
 * **Responses:** <br>
 **201:** "CREATED" <br>
+Search is successful, list of json objects are returned as above. <br>
 **400:** "BAD REQUEST": It returns the specific error why this is a bad request. Bad request can occur because of missing required fields: **title**, **description**, **owner**.<br> **tag** and **artitem_image** fields are not required. If not provided, **artitem_image** defaults to **artitem/defaultart.jpg**<br>
 
 # External APIs
@@ -392,6 +397,7 @@ Example Response Body:
 * **Responses:** <br>
 We have to check internal server error this time since we can't be sure that [tvmaze/api](https://www.tvmaze.com/api) will always be working.<br>
 **200:** "OK" <br>
+Search is successful, list of json objects are returned as above. <br>
 **404:** "status": "TV Series with the specified name cannot be found." <br>
 **500:** "status": "An internal server error has occurred in the system. Please try again." <br>
 
