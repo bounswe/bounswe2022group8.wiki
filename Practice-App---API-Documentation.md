@@ -14,7 +14,7 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [Create an Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-an-art-item)
 * [User Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#user-endpoints)
   * [Get All Users](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-all-users)
-  * [as]()
+  * [Create a User](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-a-user)
   * [well]()
 * [Comment Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#comment-endpoints)
   * [Get Comments Of Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-comments-of-art-item)
@@ -450,6 +450,51 @@ Example Response Body:
         "created_at": "2022-05-11T13:14:14.715533Z",
         "updated_at": "2022-05-11T13:14:14.716570Z"
     }
+]
+
+```
+
+## Create a User
+ ```POST api/v1/users/```  
+
+* **Author:** _Furkan Keskin_
+* **Definition:** _Creates a user with given parameters._ 
+
+* **Parameters**
+
+|  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+|  :----:        |  :----:   |  :----: | :----: |  
+|  username |  Username of the user |  Body | String |
+|  password |  Password of the user |  Body | String |
+|  name     |  Name of the user     |  Body | String |
+|  surname  |  Surname of the user  |  Body | String |
+|  email    |  Email of the user    |  Body | String |
+|  profile_image |  Base64 decoded version of an image file |  Body | String |
+
+* **Responses:** 
+
+**201:** "_CREATED_" <br>
+Example Response Body: 
+```javascript
+{
+    "id": 7,
+    "username": "narcose",
+    "name": "ufuk",
+    "surname": "atay",
+    "follower": [],
+    "following": [],
+    "email": "horizon@gmail.com",
+    "profile_image": "/media/avatar/profiledef.png",
+    "created_at": "2022-05-18T20:35:24.932213Z",
+    "updated_at": "2022-05-18T20:35:24.932213Z"
+}
+```
+
+**400:** "_BAD REQUEST_": The cause of this error can be: user did not fill all fields, entered invalid data, or tried to retrieve a username that is already taken. <br>
+Example Response Body: 
+```javascript
+[
+    "Username is already taken"
 ]
 
 ```
