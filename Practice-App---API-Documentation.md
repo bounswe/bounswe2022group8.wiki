@@ -6,8 +6,11 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
 
 # Contents 
 * [Art Item Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#art-item-endpoints)
-  * [endpoints]()
-  * [here]()
+  * [Get All Art Items](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-all-art-items)
+  * [Get Art Item by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-item-by-id)
+  * [Get Art Items of the User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-items-of-the-user-by-id)
+  * [Get Art Items of the User by Username](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-art-items-of-the-user-by-username)
+  * [Create an Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-an-art-item)
 * [User Endpoints]()
   * [here]()
   * [as]()
@@ -18,12 +21,13 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
 * [Tag Endpoints]()
 * [Follow Endpoints]()
 * [...]()
-* [External API - Episodes Related Endpoint]
+* [External APIs](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#episodes-endpoint-external-api-related)
+  * [Episodes Endpoint]()
 
 
 # Art Item Endpoints
 ## Get All Art Items
- ```GET api/v1/artitems```  
+ ```GET api/v1/artitems/```  
 
 * **Author:** _Karahan Sarıtaş_
 * **Definition:** _Returns all of the art items in the system._ 
@@ -230,7 +234,7 @@ Example Response Body:
 ## Create an Art Item
 * **Author:** _Karahan Sarıtaş_
 * **Definition:** _Create an art item for the given user with given parameters._ 
-
+```POST api/v1/artitems/```
 Example Response Body: 
 ```javascript
 [
@@ -306,7 +310,8 @@ This creates an art item with the title: "Portrait of Joel Miller", description:
 **201:** "CREATED" <br>
 **400:** "BAD REQUEST": It returns the specific error why this is a bad request. Bad request can occur because of missing required fields: **title**, **description**, **owner**.<br> **tag** and **artitem_image** fields are not required. If not provided, **artitem_image** defaults to **artitem/defaultart.jpg**<br>
 
-# Episodes Endpoint (External API Related)
+# External APIs
+## Episodes Endpoint
  ```GET api/v1/episodes/<str:series>```  
 
 * **Author:** _Karahan Sarıtaş_
