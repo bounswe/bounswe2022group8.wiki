@@ -15,7 +15,8 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
 * [User Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#user-endpoints)
   * [Get All Users](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-all-users)
   * [Create a User](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-a-user)
-  * [well]()
+  * [Get User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-user-by-id)
+  * [Delete User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-user-by-id)
 * [Comment Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#comment-endpoints)
   * [Get Comments Of Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-comments-of-art-item)
   * [Post Comment on Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#post-comments-on-an-art-item)
@@ -294,7 +295,7 @@ Example Response Body:
 
  |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
  |  :----:        |  :----:   |  :----: | :----: |  
- |  user_id |   ID of the user |  Path | Integer |
+ |  username |   username of the user |  Path | String |
  
 * **Responses:** <br>
 
@@ -498,6 +499,73 @@ Example Response Body:
 ]
 
 ```
+
+
+
+
+
+
+
+
+
+## Get User by ID
+```GET api/v1/users/<int:id>``` 
+
+
+* **Author:** _Furkan Keskin_
+* **Definition:** _Get a user with the given user ID._ 
+
+* **Parameters**
+
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  user_id |   ID of the user |  Path | Integer |
+
+* **Responses:** 
+
+**200:** "_OK_" <br>
+Example Response Body: 
+```javascript
+{
+    "id": 25,
+    "username": "k.dot",
+    "name": "Kendrick",
+    "surname": "Lamar",
+    "follower": [
+        {
+            "id": 4,
+            "username": "vince",
+            "name": "Vincent",
+            "surname": "Van Gogh"
+        }
+    ],
+    "following": [],
+    "email": "kung_fu_kenny@hotmail.com",
+    "profile_image": "/media/avatar/decode_kxXcGqH.png",
+    "created_at": "2022-05-18T12:30:01.697196Z",
+    "updated_at": "2022-05-18T12:30:01.697196Z"
+}
+
+```
+
+**404:** "_NOT FOUND_" <br>
+Example Response Body:
+```javascript
+[
+    "Not Found:",
+    "Any user with the given ID doesn't exist."
+]
+```
+
+
+
+
+
+
+
+
+
+
 
 
 
