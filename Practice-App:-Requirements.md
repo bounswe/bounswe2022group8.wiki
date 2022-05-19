@@ -29,15 +29,19 @@ It might be too late apply it to our endpoints (edit&modify them) when the authe
 * 1.1.2.2. End-user shall be able to add new tags to the system.
 * 1.1.2.3. End-user shall be able to delete a tag from the system.
 
+#### 1.1.3. Comments
+* 1.1.2.1. End-user shall be able to list all of the comments of a specific art item in the system by providing id of the art item.
+* 1.1.2.2. End-user shall be able to post comment on an art item in the system by providing comment body, ID of user who comments, and ID of art item.
+* 1.1.2.3. End-user shall be able to delete a comment of an art item from the system by providing comment ID and user ID who posted the comment.
 
 #### 1.1.x Miscellaneous
 * 1.1.x.1. End-user shall be able to list information and episodes of the given TV series.
 
  ### 1.2. System Requirements
 #### 1.2.1. Art Items
-* 1.1.2.1. End-user shall be able to upload only one image for an art item. If not provided, the image of the art item is set as a default image in the system.
-
-
+* 1.2.1.1. End-user shall be able to upload only one image for an art item. If not provided, the image of the art item is set as a default image in the system.
+#### 1.2.2. Comments
+* 1.2.2.1. End-user shall be able to provide comment body, ID of user who comments, and ID of art item to post comment. Comment ID, date created, and date updated are provided by the system.
 # 2. Non-Functional Requirements
 <details>
     <summary> 2.1. Portability</summary>
