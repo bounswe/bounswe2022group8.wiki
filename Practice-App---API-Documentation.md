@@ -677,7 +677,7 @@ Example Response Body:
 ```
 
 ## Delete Comment with given id
- ```GET api/v1/user/<int:id>/comment/<int:commentid>```  
+ ```GET api/v1/users/<int:id>/comment/<int:commentid>```  
 * **Author:** _Sinem Koçoğlu_ 
 * **Definition:** _Delete the comment with given commentid posted by the user with given id_ 
 * **Parameters:**  
