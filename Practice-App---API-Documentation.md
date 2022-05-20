@@ -743,6 +743,107 @@ Example Response Body:
 # Tag Endpoints
 ## Search by tag
 
+```GET api/v1/searchbytag/<str:tag>```
+
+* **Author:** _Elif Bayraktar_ 
+* **Definition:** _Returns all of the art items that include the given tag in their **tags** field._ 
+
+* **Parameters**
+
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  tag |  Takes the **name** of the tag from the user.  |  Path | String |
+
+* **Responses:** 
+**200:** "_OK_": This is the case when both the tag and at least one ArtItem with the given tag exist.   
+Example Response Body: (_tag = "#oilpaint"_) `(%23oilpaint in the URL)`     
+``` javascript
+[
+    {
+        "id": 2,
+        "title": "Stars",
+        "description": "stars in the sky",
+        "owner": {
+            "id": 1,
+            "username": "joel.miller",
+            "name": "Joey",
+            "surname": "Miller"
+        },
+        "tags": [
+            {
+                "id": 3,
+                "tagname": "#oilpaint",
+                "description": "oil painting",
+                "created_at": "2022-05-11T22:08:48.709491Z",
+                "updated_at": "2022-05-11T22:08:48.709491Z"
+            }
+        ],
+        "artitem_image": "/media/Sky-Stars-Pattern-0.jpg"
+    },
+    {
+        "id": 3,
+        "title": "stars2",
+        "description": "same thing",
+        "owner": {
+            "id": 4,
+            "username": "vince",
+            "name": "Vincent",
+            "surname": "Van Gogh"
+        },
+        "tags": [
+            {
+                "id": 3,
+                "tagname": "#oilpaint",
+                "description": "oil painting",
+                "created_at": "2022-05-11T22:08:48.709491Z",
+                "updated_at": "2022-05-11T22:08:48.709491Z"
+            }
+        ],
+        "artitem_image": "/media/artitem/Sky-Stars-Pattern-0.jpg"
+    },
+    {
+        "id": 4,
+        "title": "stars3",
+        "description": "same",
+        "owner": {
+            "id": 3,
+            "username": "hamdi.tanpınar",
+            "name": "Ahmet Hamdi",
+            "surname": "Tanpınar"
+        },
+        "tags": [
+            {
+                "id": 3,
+                "tagname": "#oilpaint",
+                "description": "oil painting",
+                "created_at": "2022-05-11T22:08:48.709491Z",
+                "updated_at": "2022-05-11T22:08:48.709491Z"
+            }
+        ],
+        "artitem_image": "/media/artitem/Sky-Stars-Pattern-0_KeX7p27.jpg"
+    }
+]
+```
+
+**204:** "_NO_CONTENT_": This is the case when the tag exists but currently there are no ArtItems with the given tag.     
+Example Response Body:
+```javascript
+
+    {
+    "message": "Sorry, currently there are no art items tagged with the given tag. Perhaps try get all art items API to see what art items are available."
+}
+
+```
+
+
+**404:** "_NOT FOUND_": This is the case when the tag does not even exist in the database.   
+Example Response Body:
+```javascript
+{
+    "message": "Sorry, the given tag does not exist. Perhaps try get all tags API to see what tags are available."
+}
+```
+
 
 
 ## Search by tag keyword
@@ -926,6 +1027,251 @@ Search is successful, list of json objects are returned as above. <br>
 **503:** "status": "An internal server error has occurred in the system. Please try again." <br>
 _I prefer returning a 503 => 'Service Unavailable' response since our service will be unavailable until the 3rd party API works._
 
+
+## Questions Endpoint
+```GET api/v1/questions/<str:tag>```
+
+* **Author:** _Elif Bayraktar_ 
+* **Definition:** _Uses stackexchange API to get all of the unanswered questions from stackexchange, then selects the ones with 0 answer count. After that returns the titles, links and tags of the questions with the given tag. There is also an option to select all unanswered questions, by typing **all** as the tag._ 
+
+* **Parameters**
+
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  tag |  Takes the **name** of the tag from the user.  |  Path | String |
+
+* **Responses:** 
+**200:** "_OK_": This is the case when unanswered questions with the given tag exist.   
+Example Response Body (_tag = "all"_):   
+```javascript
+{
+    "allquestions": [
+        {
+            "title": "Python search a specific text file in multiple subdirectories for a specific string &amp; then replace another string within same file with found string",
+            "link": "https://stackoverflow.com/questions/72318970/python-search-a-specific-text-file-in-multiple-subdirectories-for-a-specific-str",
+            "tags": [
+                "python",
+                "string",
+                "search"
+            ]
+        },
+        {
+            "title": "How to align the 0s of two y-axes on chart.js",
+            "link": "https://stackoverflow.com/questions/72318907/how-to-align-the-0s-of-two-y-axes-on-chart-js",
+            "tags": [
+                "javascript",
+                "charts",
+                "module"
+            ]
+        },
+        {
+            "title": "How to export the configuration of webpack.config.js` using pure ESM?",
+            "link": "https://stackoverflow.com/questions/72318969/how-to-export-the-configuration-of-webpack-config-js-using-pure-esm",
+            "tags": [
+                "node.js",
+                "es6-modules",
+                "webpack.config.js"
+            ]
+        },
+        {
+            "title": "How do I find the command causing a replication error in MySQL",
+            "link": "https://stackoverflow.com/questions/72318967/how-do-i-find-the-command-causing-a-replication-error-in-mysql",
+            "tags": [
+                "mysql",
+                "database-replication"
+            ]
+        },
+        {
+            "title": "Chainlink newbie doubts",
+            "link": "https://stackoverflow.com/questions/72318627/chainlink-newbie-doubts",
+            "tags": [
+                "model",
+                "ethereum",
+                "solidity",
+                "chainlink"
+            ]
+        },
+        {
+            "title": "Nextjs getStaticProps passes undefined to page",
+            "link": "https://stackoverflow.com/questions/72318966/nextjs-getstaticprops-passes-undefined-to-page",
+            "tags": [
+                "javascript",
+                "reactjs",
+                "typescript",
+                "next.js"
+            ]
+        },
+        {
+            "title": "Input 0 of layer &quot;sequential&quot; is incompatible with the layer: expected shape=(None, 223460, 5), found shape=(64, 5)",
+            "link": "https://stackoverflow.com/questions/72318964/input-0-of-layer-sequential-is-incompatible-with-the-layer-expected-shape-no",
+            "tags": [
+                "python",
+                "tensorflow",
+                "deep-learning",
+                "classification",
+                "sigmoid"
+            ]
+        },
+        {
+            "title": "Can we recreate pdb$seed in Oracle database 19c",
+            "link": "https://stackoverflow.com/questions/72318677/can-we-recreate-pdbseed-in-oracle-database-19c",
+            "tags": [
+                "oracle",
+                "multi-tenant",
+                "database-administration",
+                "oracle19c"
+            ]
+        },
+        {
+            "title": "How to retain the tag or accessibility in pdf using Itext",
+            "link": "https://stackoverflow.com/questions/72318962/how-to-retain-the-tag-or-accessibility-in-pdf-using-itext",
+            "tags": [
+                "java",
+                "itext",
+                "underscore-java"
+            ]
+        },
+        {
+            "title": "How to Convert postgres query to mongo query",
+            "link": "https://stackoverflow.com/questions/72316626/how-to-convert-postgres-query-to-mongo-query",
+            "tags": [
+                "mongodb",
+                "postgresql",
+                "aggregation-framework"
+            ]
+        },
+        {
+            "title": "How i can stop an array from repeating an index in java?",
+            "link": "https://stackoverflow.com/questions/72318960/how-i-can-stop-an-array-from-repeating-an-index-in-java",
+            "tags": [
+                "java",
+                "algorithm",
+                "data-structures"
+            ]
+        },
+        {
+            "title": "Unable to received notification in device notification section in android",
+            "link": "https://stackoverflow.com/questions/72318959/unable-to-received-notification-in-device-notification-section-in-android",
+            "tags": [
+                "android"
+            ]
+        },
+        {
+            "title": "Problem with a string from an API, which contains Unicode-Characters?",
+            "link": "https://stackoverflow.com/questions/72318948/problem-with-a-string-from-an-api-which-contains-unicode-characters",
+            "tags": [
+                "javascript",
+                "reactjs"
+            ]
+        },
+        {
+            "title": "No access to existing Heroku account",
+            "link": "https://stackoverflow.com/questions/72318958/no-access-to-existing-heroku-account",
+            "tags": [
+                "heroku"
+            ]
+        },
+        {
+            "title": "How can I create html css table like this excel table",
+            "link": "https://stackoverflow.com/questions/72318905/how-can-i-create-html-css-table-like-this-excel-table",
+            "tags": [
+                "html",
+                "css",
+                "twitter-bootstrap"
+            ]
+        },
+        {
+            "title": "Why do an error accour in the following group statement?",
+            "link": "https://stackoverflow.com/questions/72318928/why-do-an-error-accour-in-the-following-group-statement",
+            "tags": [
+                "sql",
+                "date",
+                "case",
+                "group"
+            ]
+        },
+        {
+            "title": "How to assign a user to a model in my database",
+            "link": "https://stackoverflow.com/questions/72318957/how-to-assign-a-user-to-a-model-in-my-database",
+            "tags": [
+                "python",
+                "django",
+                "database",
+                "class",
+                "model"
+            ]
+        },
+        {
+            "title": "Make Calendar Input Boostrap 4",
+            "link": "https://stackoverflow.com/questions/72318956/make-calendar-input-boostrap-4",
+            "tags": [
+                "date",
+                "bootstrap-4",
+                "jquery-ui-datepicker"
+            ]
+        },
+        {
+            "title": "How to migrate from Lotus Notes to Office 365?",
+            "link": "https://stackoverflow.com/questions/72318937/how-to-migrate-from-lotus-notes-to-office-365",
+            "tags": [
+                "migration",
+                "office365",
+                "lotus-notes"
+            ]
+        },
+        {
+            "title": "I&#39;m trying to pass an ArrayList&lt;CustomObject&gt; into a fragment activity&gt; in Kotlin. How would I do that?",
+            "link": "https://stackoverflow.com/questions/72318824/im-trying-to-pass-an-arraylistcustomobject-into-a-fragment-activity-in-kotli",
+            "tags": [
+                "android",
+                "kotlin",
+                "android-fragments"
+            ]
+        }
+    ]
+}
+```
+
+**404:** "_NOT FOUND_": This is the case when no unanswered questions with the given tag exist.   
+Example Response Body (_tag = "all"_):
+```javascript
+{
+    "message": "Sorry there are no unanswered questions at the moment, please try again later."
+}
+```
+
+Example Response Body (_tag = "python"_):  
+**200:** "_OK_": This is the case when unanswered questions with the given tag exist.  
+```javascript
+{
+    "allquestions": [
+        {
+            "title": "Python script to take date from the command prompt and enter into excel worksheet",
+            "link": "https://stackoverflow.com/questions/72308144/python-script-to-take-date-from-the-command-prompt-and-enter-into-excel-workshee",
+            "tags": [
+                "python",
+                "excel"
+            ]
+        },
+        {
+            "title": "Why i get KeyError: &#39;TIME&#39; running this code. This error i got when tried fasten graph with slider",
+            "link": "https://stackoverflow.com/questions/72318983/why-i-get-keyerror-time-running-this-code-this-error-i-got-when-tried-fasten",
+            "tags": [
+                "python",
+                "pandas",
+                "plotly-dash"
+            ]
+        }
+    ]
+}
+```
+**404:** "_NOT FOUND_": This is the case when no unanswered questions with the given tag exist.   
+Example Response Body (_tag = "python"_):
+```javascript
+{
+    "message": "Sorry there are no unanswered questions with the given tag at the moment, please try again later."
+}
+```
 
 
 
