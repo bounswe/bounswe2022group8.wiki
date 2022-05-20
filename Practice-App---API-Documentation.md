@@ -1068,7 +1068,7 @@ Example Response Body:
 
  ```GET api/v1/get_followings/<int:id>```  
 * **Author:** _Serdar Akol_ 
-* **Definition:** _List followers of a user with their user_id_ 
+* **Definition:** _List followings of a user with their user_id_ 
 * **Parameters:**  
 
 |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
