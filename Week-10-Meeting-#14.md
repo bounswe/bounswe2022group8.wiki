@@ -32,7 +32,7 @@
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Adding meeting notes to wiki | Sinem  Koçoğlu| 08.05.2022 @20:00 |
 |2        | Implementation for the endpoint 'search user' | Serhat Hebun Şimşek | 18.05.2022 @20.00 |
-|3        | Implementation for the endpoint 'post an art item' and<br> 'return episodes of a TV series using an external API'  | Karahan Sarıtaş |  11.05.2022 @20.00 |
+|3        | Implementation for the endpoint 'post an art item' and<br> 'return episodes of a TV series using an external API'  | Karahan Sarıtaş |  18.05.2022 @20.00 |
 |4        |  Implementation for the endpoint 'search by tag' | Elif Bayraktar |  18.05.2022 @20.00|
 |5        |  Implementation for the endpoint 'follow/get follower' | Serdar Akol | 18.05.2022 @20.00 |
 |6        |  Implementation for the endpoint 'comment on an art item' | Sinem Koçoğlu |  18.05.2022 @20.00 |
