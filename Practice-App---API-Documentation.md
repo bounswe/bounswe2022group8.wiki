@@ -27,6 +27,9 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
 * [Tag Endpoints]()
   * [Search by tag](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#search-by-tag)
   * [Search by tag keyword](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#search-by-tag-keyword)
+  * [List all tags](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#list-all-tags)
+  * [Create a new tag](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-a-new-tag)
+  * [Delete tag by id](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-tag-by-id)
 * [Follow Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#follow-endpoints)
   * [Follow a user](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#follow-a-user)
   * [List followers of a user](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#list-followers-of-a-user)
@@ -984,10 +987,101 @@ Example Response Body:
 ```
 
 
+## List all tags
+```GET api/v1/tags```
+
+* **Author:** _Sena Mumcu_
+* **Definition:** _Allows user to list all of the tags existing in the system._
+
+* **Parameters**
+
+_no parameters_
+
+* **Responses:** 
+
+**200:** "_OK_": Returns a list of tags. <br>
+Example Response Body:  
+```javascript
+[
+    {
+        "id": 1,
+        "tagname": "#oilpainting",
+        "description": "oil painting",
+        "created_at": "2022-05-11T22:08:48.709491Z",
+        "updated_at": "2022-05-11T22:08:48.709491Z"
+    },
+    {
+        "id": 1,
+        "tagname": "#oilpainting",
+        "description": "oil painting",
+        "created_at": "2022-05-11T22:08:48.709491Z",
+        "updated_at": "2022-05-11T22:08:48.709491Z"
+    },
+    
+]
+```
+
+## Create a new tah
+```POST api/v1/tags```
+
+* **Author:** _Sena Mumcu_
+* **Definition:** _Allows users to create a new tag by providing its tagname and description._
+
+* **Parameters**
+
+_no parameters_
+
+* **Responses:** 
+
+**201:** _CREATED_": Adds a new tag to the system and displays its information. <br>
+Example Response Body:  
+```javascript
+[
+    {
+        "id": 2,
+        "tagname": "#watercolor",
+        "description": "water color",
+        "created_at": "2022-05-11T22:08:48.709491Z",
+        "updated_at": "2022-05-11T22:08:48.709491Z"
+    }
+]
+```
+
+## Delete tag by id
+```DELETE api/v1/tags/<int:id>```
+
+* **Author:** _Sena Mumcu_
+* **Definition:** _Allows user to delete an existing tag by providing its id._
+
+* **Parameters**
+|  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  tag_id |  User entered id to delete a tag with the given id |  Path | Integer |
 
 
+* **Responses:** 
 
-
+**204:** "_NO_CONTENT_": Returns a list of tags. <br>
+Example Response Body:  
+```javascript
+[
+    {
+        "id": 1,
+        "tagname": "#oilpainting",
+        "description": "oil painting",
+        "created_at": "2022-05-11T22:08:48.709491Z",
+        "updated_at": "2022-05-11T22:08:48.709491Z"
+    },
+    {
+        "id": 1,
+        "tagname": "#oilpainting",
+        "description": "oil painting",
+        "created_at": "2022-05-11T22:08:48.709491Z",
+        "updated_at": "2022-05-11T22:08:48.709491Z"
+    },
+    
+]
+```
 
 
 # External APIs
