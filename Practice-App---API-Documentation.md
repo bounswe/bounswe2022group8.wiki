@@ -598,6 +598,52 @@ Example Response Body:
 ]
 ```
 
+## Get User by Username
+``` GET api/v1/users/username/<str:username>/ ```
+
+* **Author:** _Serhat Hebun Şimşek_
+* **Definition:** _Get a user with the given username_ 
+
+* **Parameters**
+
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  username |   Username of the user |  Path | String |
+
+* **Responses:** 
+**200:** "_OK_" <br>
+Example Response Body:
+```javascript
+{
+    "id": 4,
+    "username": "vince",
+    "name": "Vincent",
+    "surname": "Van Gogh",
+    "follower": [],
+    "following": [
+        {
+            "id": 1,
+            "username": "joel.miller",
+            "name": "Joey",
+            "surname": "Miller"
+        }
+    ],
+    "email": "[vincent@gmail.com](mailto:vincent@gmail.com)",
+    "profile_image": null,
+    "created_at": "2022-05-11T22:17:09.448355Z",
+    "updated_at": "2022-05-11T22:18:15.740086Z"
+}
+```
+
+**404:** "_NOT FOUND_" <br>
+Example Response Body: 
+```javascript
+[
+    "Error, user not found!"
+]
+```
+
+
 
 ## Get User by Credentials
 ```GET api/v1/user/<str:username>/<str:password>``` 
