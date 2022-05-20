@@ -1021,7 +1021,7 @@ Example Response Body:
 ]
 ```
 
-## Create a new tah
+## Create a new tag
 ```POST api/v1/tags```
 
 * **Author:** _Sena Mumcu_
@@ -1061,28 +1061,11 @@ Example Response Body:
 
 * **Responses:** 
 
-**204:** "_NO_CONTENT_": Returns a list of tags. <br>
+**204:** "_NO_CONTENT_": 
 Example Response Body:  
-```javascript
-[
-    {
-        "id": 1,
-        "tagname": "#oilpainting",
-        "description": "oil painting",
-        "created_at": "2022-05-11T22:08:48.709491Z",
-        "updated_at": "2022-05-11T22:08:48.709491Z"
-    },
-    {
-        "id": 1,
-        "tagname": "#oilpainting",
-        "description": "oil painting",
-        "created_at": "2022-05-11T22:08:48.709491Z",
-        "updated_at": "2022-05-11T22:08:48.709491Z"
-    },
-    
-]
 ```
-
+```
+**404:** "_NOT_FOUND_": 
 
 # External APIs
 ## Episodes Endpoint
