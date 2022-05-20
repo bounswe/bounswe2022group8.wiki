@@ -1054,6 +1054,7 @@ Example Response Body:
 * **Definition:** _Allows user to delete an existing tag by providing its id._
 
 * **Parameters**
+
 |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
 |  :----:        |  :----:   |  :----: | :----: |  
 |  tag_id |  User entered id to delete a tag with the given id |  Path | Integer |
