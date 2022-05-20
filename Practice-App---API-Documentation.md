@@ -932,5 +932,221 @@ _I prefer returning a 503 => 'Service Unavailable' response since our service wi
 # Follow Endpoints
 ## Follow a user
 
+ ```POST api/v1/follow_user/```  
+* **Author:** _Serdar Akol_ 
+* **Definition:** _Follow a user with the given information who follows whom, their user ids_ 
+* **Parameters:**  
+
+|  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+|  :----:        |  :----:   |  :----: | :----: |   
+| _from_user_ |   _Id of the user who wants to follow_  | Body | integer |
+| _to_user_ | _Id of the user who would be followed_ |  Body | integer |
 
 
+* **Responses:** 
+
+**200:** "_OK_" <br>
+Example:
+```
+{
+    "from_user": 1,
+    "to_user": 4
+}
+```
+
+Example Response Body: 
+
+```
+{
+    "id": 3,
+    "from_user": 1,
+    "to_user": 4,
+    "created_at": "2022-05-20T12:22:05.887167Z"
+}
+```
+
+## List followers of a user
+ ```GET api/v1/get_followers/<int:id>```  
+* **Author:** _Serdar Akol_ 
+* **Definition:** _List followers of a user with their user_id_ 
+* **Parameters:**  
+
+|  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+|  :----:        |  :----:   |  :----: | :----: |   
+| _id_ |   _Id of the user whose followers will be listed_  | path | integer |
+
+* **Responses:** 
+
+**200:** "_OK_" <br>
+Example: ```GET api/v1/get_followers/4``` : _**followers of the user with id 4 are 1,2 and 7**_
+
+Example Response Body: 
+
+```
+[
+    {
+        "id": 1,
+        "username": "joel.miller",
+        "name": "Joey",
+        "surname": "Miller",
+        "follower": [
+            {
+                "id": 4,
+                "username": "vince",
+                "name": "Vincent",
+                "surname": "Van Gogh"
+            }
+        ],
+        "following": [
+            {
+                "id": 2,
+                "username": "Ivan.Aivazovsky",
+                "name": "Ivan",
+                "surname": "Aivazovsky"
+            },
+            {
+                "id": 4,
+                "username": "vince",
+                "name": "Vincent",
+                "surname": "Van Gogh"
+            }
+        ],
+        "email": "joeyyyyy@hotmail.com",
+        "profile_image": "/media/avatar/None_thumb-114074.jpg",
+        "created_at": "2022-05-11T13:13:22.704185Z",
+        "updated_at": "2022-05-17T01:03:34.943100Z"
+    },
+    {
+        "id": 2,
+        "username": "Ivan.Aivazovsky",
+        "name": "Ivan",
+        "surname": "Aivazovsky",
+        "follower": [
+            {
+                "id": 1,
+                "username": "joel.miller",
+                "name": "Joey",
+                "surname": "Miller"
+            }
+        ],
+        "following": [
+            {
+                "id": 4,
+                "username": "vince",
+                "name": "Vincent",
+                "surname": "Van Gogh"
+            }
+        ],
+        "email": "ivan@marine.com",
+        "profile_image": "/media/avatar/None_WhatsApp_Image_2022-02-21_at_16.29.36.jpeg",
+        "created_at": "2022-05-11T13:14:14.715533Z",
+        "updated_at": "2022-05-11T13:14:14.716570Z"
+    },
+    {
+        "id": 7,
+        "username": "Deneme",
+        "name": "Burak",
+        "surname": "Yılmaz",
+        "follower": [],
+        "following": [
+            {
+                "id": 4,
+                "username": "vince",
+                "name": "Vincent",
+                "surname": "Van Gogh"
+            }
+        ],
+        "email": "burak@example.com",
+        "profile_image": "/media/avatar/profiledef.png",
+        "created_at": "2022-05-17T01:00:47.530827Z",
+        "updated_at": "2022-05-17T01:00:47.530827Z"
+    }
+]
+```
+
+## List followings of a user
+
+ ```GET api/v1/get_followings/<int:id>```  
+* **Author:** _Serdar Akol_ 
+* **Definition:** _List followers of a user with their user_id_ 
+* **Parameters:**  
+
+|  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+|  :----:        |  :----:   |  :----: | :----: |   
+| _id_ |   _Id of the user whose followings will be listed_  | path | integer |
+
+* **Responses:** 
+
+**200:** "_OK_" <br>
+Example: ```GET api/v1/get_followings/1``` : _**followers of the user with id 1 are 2 and 4**_
+
+Example Response Body: 
+
+```
+[
+    {
+        "id": 2,
+        "username": "Ivan.Aivazovsky",
+        "name": "Ivan",
+        "surname": "Aivazovsky",
+        "follower": [
+            {
+                "id": 1,
+                "username": "joel.miller",
+                "name": "Joey",
+                "surname": "Miller"
+            }
+        ],
+        "following": [
+            {
+                "id": 4,
+                "username": "vince",
+                "name": "Vincent",
+                "surname": "Van Gogh"
+            }
+        ],
+        "email": "ivan@marine.com",
+        "profile_image": "/media/avatar/None_WhatsApp_Image_2022-02-21_at_16.29.36.jpeg",
+        "created_at": "2022-05-11T13:14:14.715533Z",
+        "updated_at": "2022-05-11T13:14:14.716570Z"
+    },
+    {
+        "id": 4,
+        "username": "vince",
+        "name": "Vincent",
+        "surname": "Van Gogh",
+        "follower": [
+            {
+                "id": 1,
+                "username": "joel.miller",
+                "name": "Joey",
+                "surname": "Miller"
+            },
+            {
+                "id": 2,
+                "username": "Ivan.Aivazovsky",
+                "name": "Ivan",
+                "surname": "Aivazovsky"
+            },
+            {
+                "id": 7,
+                "username": "Deneme",
+                "name": "Burak",
+                "surname": "Yılmaz"
+            }
+        ],
+        "following": [
+            {
+                "id": 1,
+                "username": "joel.miller",
+                "name": "Joey",
+                "surname": "Miller"
+            }
+        ],
+        "email": "vincent@gmail.com",
+        "profile_image": null,
+        "created_at": "2022-05-11T22:17:09.448355Z",
+        "updated_at": "2022-05-11T22:18:15.740086Z"
+    }
+]
+```
