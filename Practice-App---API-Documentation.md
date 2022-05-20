@@ -886,7 +886,8 @@ We have to check internal server error this time since we can't be sure that [tv
 **200:** "OK" <br>
 Search is successful, list of json objects are returned as above. <br>
 **404:** "status": "TV Series with the specified name cannot be found." <br>
-**500:** "status": "An internal server error has occurred in the system. Please try again." <br>
+**503:** "status": "An internal server error has occurred in the system. Please try again." <br>
+_I prefer returning a 503 => 'Service Unavailable' response since our service will be unavailable until the 3rd party API works._
 
 
 
