@@ -1,6 +1,3 @@
-Note: Authentication system isn't implemented yet. It makes some of the functionalities provided below a little bit vague. For now, I'm supposing that we created an admin panel (application management system etc.) - So an admin can view what we listed below and create art items/follow relationships/comments etc. in the name of others.
-It might be too late apply it to our endpoints (edit&modify them) when the authentication system is implemented. Therefore my assumption above seems like 'the solution'.
-
 # Glossary
 
 * **End-user (admin)**: A person or other entity that consumes or makes use of this application. End User is considered as an admin and functionalities are provided accordingly. 
@@ -35,10 +32,10 @@ It might be too late apply it to our endpoints (edit&modify them) when the authe
 * 1.1.2.2. End-user shall be able to post comment on an art item in the system by providing comment body, ID of user who comments, and ID of art item.
 * 1.1.2.3. End-user shall be able to delete a comment of an art item from the system by providing comment ID and user ID who posted the comment.
 
-#### 1.1.x Miscellaneous
-* 1.1.x.1. End-user shall be able to list information and episodes of the given TV series.
-* 1.1.x.2. End-user shall be able to get a list of all of the unanswered questions in stackexchange.
-* 1.1.x.3. End-user shall be able to get a list of all of the unanswered questions in stackexchange that are tagged with the given tag, via providing the name of the tag.
+#### 1.1.4 Miscellaneous
+* 1.1.4.1. End-user shall be able to list information and episodes of the given TV series.
+* 1.1.4.2. End-user shall be able to get a list of all of the unanswered questions in stackexchange.
+* 1.1.4.3. End-user shall be able to get a list of all of the unanswered questions in stackexchange that are tagged with the given tag, via providing the name of the tag.
 
  ### 1.2. System Requirements
 #### 1.2.1. Art Items
