@@ -28,6 +28,7 @@ It might be too late apply it to our endpoints (edit&modify them) when the authe
 * 1.1.2.1. End-user shall be able to list all of the tags in the system.
 * 1.1.2.2. End-user shall be able to add new tags to the system.
 * 1.1.2.3. End-user shall be able to delete a tag from the system.
+* 1.1.2.4. End-user shall be able to get a list of all of the ArtItems that have the tag in their tags field, via providing the name of the tag.
 
 #### 1.1.3. Comments
 * 1.1.2.1. End-user shall be able to list all of the comments of a specific art item in the system by providing id of the art item.
@@ -36,6 +37,8 @@ It might be too late apply it to our endpoints (edit&modify them) when the authe
 
 #### 1.1.x Miscellaneous
 * 1.1.x.1. End-user shall be able to list information and episodes of the given TV series.
+* 1.1.x.2. End-user shall be able to get a list of all of the unanswered questions in stackexchange.
+* 1.1.x.3. End-user shall be able to get a list of all of the unanswered questions in stackexchange that are tagged with the given tag, via providing the name of the tag.
 
  ### 1.2. System Requirements
 #### 1.2.1. Art Items
