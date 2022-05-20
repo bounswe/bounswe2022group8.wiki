@@ -595,7 +595,7 @@ Example Response Body:
 ```
 
 
-##Get User by Credentials
+## Get User by Credentials
 ```GET api/v1/user/<str:username>/<str:password>``` 
 
 * **Author:** _Doğukan Türksoy_
