@@ -75,9 +75,9 @@
 </details>
 
 
-</details>
+<details>
 
-# Milestone1 Work Summary
+<summary> Milestone1 Work Summary </summary> 
 
 ## Sinem Koçoğlu
 | Task Type| Task Description |
@@ -104,3 +104,8 @@
 | Project Planning/Milestone1| Planned Milestone1 report in meetings along with other team members. |
 |Milestone1| Created Project planning with Karahan, Furkan and Elif |
 | Review| Review of all the requirements. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/56) |
+</details>
+
+<details>
+<summary> Milestone2 Work summary </summary>
+</details>
