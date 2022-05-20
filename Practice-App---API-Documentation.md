@@ -26,8 +26,11 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
 * [Tag Endpoints]()
   * [Search by tag]()
   * [Search by tag keyword](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#search-by-tag-keyword)
-* [Follow Endpoints]()
-* [...]()
+* [Follow Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#follow-endpoints)
+  * [Follow a user](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#follow-a-user)
+  * [List followers of a user](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#list-followers-of-a-user)
+  * [List followings of a user](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#list-followings-of-a-user) 
+ 
 * [External APIs](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#external-apis)
   * [Episodes Endpoint](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#episodes-endpoint)
 
@@ -922,6 +925,12 @@ Search is successful, list of json objects are returned as above. <br>
 **404:** "status": "TV Series with the specified name cannot be found." <br>
 **503:** "status": "An internal server error has occurred in the system. Please try again." <br>
 _I prefer returning a 503 => 'Service Unavailable' response since our service will be unavailable until the 3rd party API works._
+
+
+
+
+# Follow Endpoints
+## Follow a user
 
 
 
