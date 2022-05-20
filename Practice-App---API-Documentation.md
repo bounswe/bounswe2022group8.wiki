@@ -24,7 +24,7 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [Post Comment on Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#post-comments-on-an-art-item)
   * [Delete Comment with given id](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-comment-with-given-id)
 * [Tag Endpoints]()
-  * [Search by tag]()
+  * [Search by tag](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#search-by-tag)
   * [Search by tag keyword](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#search-by-tag-keyword)
 * [Follow Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#follow-endpoints)
   * [Follow a user](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#follow-a-user)
@@ -33,6 +33,7 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
  
 * [External APIs](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#external-apis)
   * [Episodes Endpoint](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#episodes-endpoint)
+  * [Questions Endpoint](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#questions-endpoint)
 
 
 # Art Item Endpoints
