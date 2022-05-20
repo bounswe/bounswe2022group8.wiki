@@ -17,6 +17,8 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [Create a User](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-a-user)
   * [Get User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-user-by-id)
   * [Delete User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-user-by-id)
+  * [Get User by Credentials](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-user-by-credentials)
+
 * [Comment Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#comment-endpoints)
   * [Get Comments Of Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-comments-of-art-item)
   * [Post Comment on Art Item](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#post-comments-on-an-art-item)
@@ -593,11 +595,43 @@ Example Response Body:
 ```
 
 
+##Get User by Credentials
+```GET api/v1/user/<str:username>/<str:password>``` 
 
+* **Author:** _Doğukan Türksoy_
+* **Definition:** _Get a user with the given username and password._ 
 
+* **Parameters**
 
+ |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
+ |  :----:        |  :----:   |  :----: | :----: |  
+ |  username |   Username of the user |  Path | String |
+ |  password|   Password of the user |  Path | String |
+* **Responses:** 
 
+**404:** "_NOT FOUND_" <br>
+Example Response Body: 
+```javascript
+[
+    "Any user with the given credentials doesn't exist."
+]
+```
 
+**200:** "_OK_" <br>
+Example Response Body:
+```javascript
+{
+    "id": 15,
+    "username": "dogukan.turksoy",
+    "name": "adfadf",
+    "surname": "adfadf",
+    "follower": [],
+    "following": [],
+    "email": "[adfadf@adfadf.com](mailto:adfadf@adfadf.com)",
+    "created_at": "2022-05-20T08:42:24.575757Z",
+    "updated_at": "2022-05-20T08:42:24.575757Z"
+}
+```
 # Comment Endpoints
 ## Get Comments Of Art Item
  ```GET api/v1/comments/artitem/<int:id>```  
