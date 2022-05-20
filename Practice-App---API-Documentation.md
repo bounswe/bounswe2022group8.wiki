@@ -1055,14 +1055,13 @@ Example Response Body:
 
 * **Parameters**
 |  **Parameter**  | **Description** |  **Parameter Type** | **Data Type** | 
- |  :----:        |  :----:   |  :----: | :----: |  
- |  tag_id |  User entered id to delete a tag with the given id |  Path | Integer |
+|  :----:        |  :----:   |  :----: | :----: |  
+|  tag_id |  User entered id to delete a tag with the given id |  Path | Integer |
 
 
 * **Responses:** 
 
 **204:** "_NO_CONTENT_": 
-Example Response Body:  
 ```
 ```
 **404:** "_NOT_FOUND_": 
