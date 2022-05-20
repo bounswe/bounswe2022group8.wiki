@@ -74,7 +74,6 @@
 
 </details>
 
-
 <details>
 
 <summary> Milestone1 Work Summary </summary> 
@@ -104,6 +103,31 @@
 | Project Planning/Milestone1| Planned Milestone1 report in meetings along with other team members. |
 |Milestone1| Created Project planning with Karahan, Furkan and Elif |
 | Review| Review of all the requirements. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/56) |
+</details>
+
+<details>
+    <summary> Week 7 </summary>
+
+</details>
+
+<details>
+    <summary> Week 8 </summary>
+
+</details>
+
+<details>
+    <summary> Week 9 </summary>
+
+</details>
+
+<details>
+    <summary> Week 10 </summary>
+
+</details>
+
+<details>
+    <summary> Week 11 </summary>
+
 </details>
 
 <details>
