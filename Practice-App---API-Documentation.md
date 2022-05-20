@@ -17,6 +17,7 @@ Path for the API is .../api/v1/  **(fill here after deployment)**
   * [Create a User](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#create-a-user)
   * [Get User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-user-by-id)
   * [Delete User by ID](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#delete-user-by-id)
+  * [Get User by Username](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-user-by-username)
   * [Get User by Credentials](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#get-user-by-credentials)
 
 * [Comment Endpoints](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation#comment-endpoints)
