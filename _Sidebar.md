@@ -23,7 +23,7 @@
 * Diagrams
     * Use Case Diagram
     * [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Class-Diagram)
-    * Sequence Diagram
+    * [Sequence Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App:-Sequence-Diagram)
 ## Group members 👨‍💻
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
