@@ -21,7 +21,7 @@
 * [Practice App: API Documentation](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---API-Documentation)
 * [Practice App: Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App:-Requirements)
 * Diagrams
-    * Use Case Diagram
+    * [Use Case Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Sequence-Diagrams)
     * [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Class-Diagram)
     * [Sequence Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App:-Sequence-Diagram)
 ## Group members 👨‍💻
