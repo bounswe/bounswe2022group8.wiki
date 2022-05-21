@@ -383,7 +383,7 @@ Example Response Body:
 |  description |   Description about an art item |  Body| String|
 |  owner |   ID of the owner |  Body | Integer |
 |  tags|   list of IDs of tag(s) or a single tag ID |  Body | List of Integers or Integer|
-|  artitem_image |  Base64 decoded version of an image file |  Body | String|
+|  artitem_image |  Base64 encoded version of an image file |  Body | String|
 
 Example body:
 ```
@@ -480,7 +480,7 @@ Example Response Body:
 |  name     |  Name of the user     |  Body | String |
 |  surname  |  Surname of the user  |  Body | String |
 |  email    |  Email of the user    |  Body | String |
-|  profile_image |  Base64 decoded version of an image file |  Body | String |
+|  profile_image |  Base64 encoded version of an image file |  Body | String |
 
 * **Responses:** 
 
