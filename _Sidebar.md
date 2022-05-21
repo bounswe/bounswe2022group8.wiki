@@ -24,6 +24,7 @@
     * [Use Case Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App-Use-Case-Diagrams)
     * [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Class-Diagram)
     * [Sequence Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Sequence-Diagrams)
+* [Milestone Report II](https://github.com/bounswe/bounswe2022group8/wiki/Milestone-Report-II)
 ## Group members 👨‍💻
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
