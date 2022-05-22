@@ -1,1 +1,1 @@
-### You can find our Milestone Report II [here](https://github.com/bounswe/bounswe2022group8/blob/master/Deliverables/cmpe352_milestone2.pdf).
+### You can find our Milestone Report II [here](https://github.com/bounswe/bounswe2022group8/blob/master/Deliverables/M2_Report_Group8.pdf).
