@@ -146,6 +146,59 @@
 
 </details>
 
+<details>
+
+<summary> Week 10 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  Countless hours (seriousy way too many)      |  research/learning   |  Researched and learned about Django and web development in general. (+ REST API's) |
+|     2 hours    |  project planning |  Attended [Meeting#15](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-15%F0%9F%97%92%EF%B8%8F), actively participated, created ER diagram for practice app, allocated implementation tasks.  |
+|  3 hours 45 minutes      |  implementation   |  Created the initial database for practice app, via use of django models. (This task was allocated to Karahan and I, there were many later changes and improvements.) [Pull request](https://github.com/bounswe/bounswe2022group8/pull/93#issue-1231759586) [#96](https://github.com/bounswe/bounswe2022group8/issues/96#issue-1232250587) |
+|    22 minutes     |  documentation   |  Wrote this list.  |
+
+
+</details>
+
+<details>
+
+<summary> Week 11 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  2 hours     |  learning   |  Attended PS. |
+|  4+ hours     |  reviewing/coding   |  Went over Karahan's changes for the models, changed a few things myself. [Pull request](https://github.com/bounswe/bounswe2022group8/pull/97#issue-1232674940) |
+|  1 hour     |  research/learning   |  Researched implementation of unit tests (for django). |
+|  6.5 hours     |  coding   |  Created the search by tag API, along with the interface for it. [Pull request](https://github.com/bounswe/bounswe2022group8/pull/114#issue-1237522210) [#107](https://github.com/bounswe/bounswe2022group8/issues/107#issue-1236342465) [#111](https://github.com/bounswe/bounswe2022group8/issues/111#issue-1236979030) |
+|  2 hours     |  coding   |  Created the frontend html templates for homepage and base html. [Pull request](https://github.com/bounswe/bounswe2022group8/pull/114#issue-1237522210) [#109](https://github.com/bounswe/bounswe2022group8/issues/109#issue-1236963316) [#110](https://github.com/bounswe/bounswe2022group8/issues/110#issue-1236970510) |
+|  1 hour     |  coding   |  Worked on an API for creating new tags. This was just for practice, I didn't upload it to the repo. |
+|  4.5 hours     |  coding   |  Implemented testing for search by tag. [#107](https://github.com/bounswe/bounswe2022group8/issues/107#issue-1236342465) |
+|     2 hours    |  project planning |  Attended [Meeting#16](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-16%F0%9F%97%92%EF%B8%8F), actively participated.  |
+|    30 minutes     |  documentation   |  Wrote this list.  |
+
+
+</details>
+
+<details>
+
+<summary> Week 12 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  2+ hours     |  learning   |  Attended PS. I think this one sort of turned into a group meeting in the end and exceeded the timeslot. |
+|  1.5 hours     |  research/learning   |  Researched and learned about Docker. |
+|     45 minutes    |  reviewing code |  Reviewed and merged the pull request for feature/users_frontend branch. [Pull request](https://github.com/bounswe/bounswe2022group8/pull/138#issue-1241987887)  |
+|  3+ hours      |  implementation/coding   |  Created questions API along with frontend and testing. [Pull request](https://github.com/bounswe/bounswe2022group8/pull/141#issue-1242268554) [#139](https://github.com/bounswe/bounswe2022group8/issues/139#issue-1242180412) |
+|  2+ hours     |  reviewing/project planning   |  We met over discord, went over the status of the project, corrected some things, answered some teammates questions. This wasn't an official meeting. |
+|  1.25 hours       |  reviewing   |  Helped a teammate with their questions. |
+|  2 hours       |  documentation   |  Wrote API documentation for my APIs. Made some contributions to the Milestone 2 report. [#116](https://github.com/bounswe/bounswe2022group8/issues/116#issue-1237566662)|
+|  30 minutes      |  documentation   |  Made additions to the requirements. [#121](https://github.com/bounswe/bounswe2022group8/issues/121#issue-1239097471)|
+|  ~8 hours     |  documentation   |  Created 3 sequence diagrams, contributed to the usecase diagram, made my personal effort table for milestone 2 group report. Created individual report for milestone 2. [#125](https://github.com/bounswe/bounswe2022group8/issues/125#issue-1240180975), [#126](https://github.com/bounswe/bounswe2022group8/issues/126#issue-1240183377)|
+|    35 minutes     |  documentation   |  Wrote this list.  |
+
+
+</details>
+
 
 <details>
 
@@ -184,4 +237,9 @@
 | Design/Documentation| Reviewed the entire [requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements) made several changes. Here's the related [issue](https://github.com/bounswe/bounswe2022group8/issues/56#issuecomment-1098899918) |
 | Project Planning/Milestone1| Reviewed Milestone1 report. |
 
-</details>
+</details>  
+
+**Note**  I attended all of the lectures as well, didn't add them to the tables as it was given.  
+
+**Note2:**  I was also checking the repo, and reviewing the changes made, communicating with teammates frequently during the last few weeks of the practice app, but ofcourse didn't track time for all of that.  
+
