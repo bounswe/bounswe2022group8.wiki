@@ -163,9 +163,27 @@ Not really sure about the hours spent for this week.
 | Practice App: Implementation| Completed working on HTML pages for **Art item** and **episodes** related endpoints. Written Javascript to take an input from end-user and consume our REST API, encode image files into base64 and take [CSRF](https://docs.djangoproject.com/en/4.0/ref/csrf/) tokens. Written CSS to give some style to the pages. | ~6 hours? |
 | Practice App: Implementation & Code Review | _Peer programming_ with Furkan. Our workspace was a little bit messy, we restructured it to comply with the structure given in [#104](https://github.com/bounswe/bounswe2022group8/issues/104). Tested **tag by search** functionality and written a new unittest. Related PR: [#117](https://github.com/bounswe/bounswe2022group8/pull/117)| ~5 hours? | 
 | Practice App: Code Review | Resolved the conflicts in PR [#119](https://github.com/bounswe/bounswe2022group8/pull/119). Left the testing for others in accordance with our discussion, so I didn't merge it. | 30 minutes |
+| Practice App: Implementation & Code Review | Helped people on several occasions. | ~2 hours? |
 
 </details>
 
+<details>
+   <summary> Week 12 (17.05.22 - 24.05.22)</summary>
+Not really sure about the hours spent for this week.
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+|  PS & Project Planning | Attended PS. Afterwards we held an unofficial meeting in which we talked about the status of the current tasks and how to proceed. | ~2 hours |
+|  Practice App: Code Review| Reviewed code and accepted pull requests. PRs: ,[#128](https://github.com/bounswe/bounswe2022group8/pull/128), [#130](https://github.com/bounswe/bounswe2022group8/pull/130), [#135](https://github.com/bounswe/bounswe2022group8/pull/135).| ~2 hours |
+| Practice App: Implementation | Worked on the HTML page for **art items by tag - keyword** endpoint. Also updated the CSS of the homepage. Related PR: [#148](https://github.com/bounswe/bounswe2022group8/pull/148) | ~1.5 hours |
+|Practice App: Documentation | Created one sequence diagram, contributed to the usecase diagram, made my personal effort table for milestone 2 group report. Created individual report for milestone 2. [#125](https://github.com/bounswe/bounswe2022group8/issues/125#issue-1240180975), [#126](https://github.com/bounswe/bounswe2022group8/issues/126#issue-1240183377)| ~5 hours |
+|Practice App: Documentation | Created the class diagram using an external tool. Related issue: [#127](https://github.com/bounswe/bounswe2022group8/issues/127). | ~30 minutes |
+|Practice App: Documentation | Prepared _list of status_ section of the Milestone 2. Related issue: [#137](https://github.com/bounswe/bounswe2022group8/issues/137) | ~30 minutes |
+|Practice App: Documentation | Prepared requirements and API documentation about the endpoints I have implemented. Related issues: [#115](https://github.com/bounswe/bounswe2022group8/issues/115), [#121](https://github.com/bounswe/bounswe2022group8/issues/121)| ~1 hour |
+| Practice App: Implementation & Code Review | Helped people on several occasions. | lots of hours |
+| Practice App: Demo | Attended demo. Explained the functionalities of our application. | ~1 hour|
+
+</details>
 I haven't stated them explicitly but please consider the time spent to write these timesheets each week as well.
 <details>
    <summary> Milestone I Timesheet </summary>
