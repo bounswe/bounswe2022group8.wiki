@@ -1,3 +1,31 @@
+# Table of Contents
+* [Glossary](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#glossary)
+* [1. Functional Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#1-functional-requirements)
+     * [1.1 User Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#11-user-requirements)
+       * 1.1.1. Registration/Login 
+       * 1.1.2. Guest Users 
+       * 1.1.3. Profile Management
+       * 1.1.4. User Interaction
+       * 1.1.5. Copyright Infringement
+       * 1.1.6. Exhibitions
+       * 1.1.7. Annotations
+     * [1.2 System Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#12-system-requirements)
+       * 1.2.1. Notification
+       * 1.2.2. Search
+       * 1.2.3. Recommendation System
+       * 1.2.5. Verification
+       * 1.2.6. Location
+       * 1.2.7. Annotation
+       * 1.2.8. Level System
+* [2. Non-Functional Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#2-non-functional-requirements)
+   * 2.1. Portability
+   * 2.2. Performance
+   * 2.3. Accessibility
+   * 2.4. Availability
+   * 2.5. Privacy
+   * 2.6. Security
+   * 2.7. Annotations
+   * 2.8. Capacity
 # Glossary 
 * **User**: A person who opens and uses the application or website. A user can be registered or unregistered. 
 * **Unregistered User/Guest User**: A user who opens and uses the application or website without signing in. It can also be referred to as a _level 0_ user. 
@@ -52,7 +80,7 @@
  ### 1.1. User Requirements
    
 <details>
-<summary> 1.1.1. Registration/Login </summary>
+<summary>1.1.1. Registration/Login</summary>
 
 * 1.1.1.1. Users shall be able to sign up for the application using their e-mail, username and password. E-mail and username shall be unique for each account. 
    * 1.1.1.1.1. Users who are registered by providing their credentials listed above, shall confirm their accounts by clicking on the link provided in the confirmation email sent to their e-mail accounts.
