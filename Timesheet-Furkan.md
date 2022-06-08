@@ -158,7 +158,39 @@
 
 | Hours spent  | Task Type| Task Description |
 |   :----:     |  :----:  |  :----:          |
-| | | |
+| 3 hours | Learning | Scanned slides for week 8 9 and 10 in order to catch up what has been done and get ready for the API project. Also reviewed Karahan's and Elif's precious work to get familier with the coding environment. |
+
+</details>
+
+<details>
+ <summary> Week 11&12 </summary>
+
+| Hours spent  | Task Type| Task Description |
+|   :----:     |  :----:  |  :----:          |
+| 20 minutes | Project Planning | Reviewed the meeting notes [#15](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-15%F0%9F%97%92%EF%B8%8F) as I was not able to attend. |
+| 1 hours 45 minutes| Project Planning | Attended and took notes for weekly meeting [#16](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-16%F0%9F%97%92%EF%B8%8F). Related [issue](https://github.com/bounswe/bounswe2022group8/issues/108).|
+| 2 hours | Learning | Attended PS.|
+| 6-8 hours | Learning/Research| Watched lots of videos and read lots of tutorials regarding APIs, Django, RESTFramework; went through codes of group members and repos from previous years. |
+| 1 hours 30 minutes | Research | Created a research page for Django so that group members can benefit from it when they start implementing. Also added some links. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/103). |
+| 45 minutes| Review | Reviewed and merged Karahan's serializers code. Related [pull request](https://github.com/bounswe/bounswe2022group8/pull/101). |
+| 2 hours | Implementation| Implemented _Delete & Edit Art Item_ endpoint for the Practice App. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/112). |
+| 1 hour | Review/Implementation | Reviewed and merged _Search by Tag_ endpoint for the Practice App. Related [pull request](https://github.com/bounswe/bounswe2022group8/pull/114). |
+| ~ 1 day | Implementation | Implemented several endpoints for _User_ class of our project. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/113) and related [pull request](https://github.com/bounswe/bounswe2022group8/pull/117).|
+| 3 hours | Review/Implementation| Reviewed Karahan's episodes api endpoint and merged it into the main branch. Related [pull request](https://github.com/bounswe/bounswe2022group8/pull/118). |
+| 3 hours | Documentation | Researched about documentations of API and prepared an API Documentation template for the group. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/115). Opened an issue regarding the documentation. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/116).|
+| 4 hours | Implementation | Wrote unit tests for all of my endpoints. Related [pull request](https://github.com/bounswe/bounswe2022group8/pull/128). |
+| 1 hour| Design | Made contributions to the use case diagram. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/125). |
+| 2 hours | Design | Created sequence diagrams for my endpoints. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/126). |
+| 6 hours | Implementation | Implemented HTML pages for my endpoints. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/129) and related [pull request](https://github.com/bounswe/bounswe2022group8/pull/138). |
+| 1 hour 30 minutes| Documentation | Reviewed, made contributions and finalized the Project Plan for Milestone 2. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/132). |
+| 2 hours | Documentation | Prepared the necessary documentation for the Milestone 2 - Group Deliverable on the Evaluation of Tools and Processes we have used to manage our team project. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/140). |
+| 8+ hours | Dockerization | Figured out how to dockerize our Practice App and documented how it is done so that other group members can benefit from it. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/143) and related [pull request](https://github.com/bounswe/bounswe2022group8/pull/142).|
+| 6+ hours| Documentation | Wrote my individual report for Milestone 2. |
+
+</details>
+
+
+
 
 
 
