@@ -130,5 +130,37 @@
 </details>
 
 
+<details>
+     <summary> Week 8 </summary>
+
+| Hours spent  | Task Type| Task Description |
+|   :----:     |  :----:  |  :----:          |
+| 15 minutes | Project Planning | Reviewed the meeting notes of meeting [#13](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%2313) since I wasn't able to attend.|
+| 3 hours | Learning | Studied Git: played with virtual environments, branches and watched tutorials including PS. |
+
+</details>
+
+<details>
+ <summary> Week 9 </summary>
+
+| Hours spent  | Task Type| Task Description |
+|   :----:     |  :----:  |  :----:          |
+| 40 minutes | Project Planning| Attended our weekly meeting [#14](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314). |
+| 1 hour | Research | Researched on Postman. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/89). |
+| 1 hour| Research| Checked repositories from previous years to have an idea about the API Project.|
+
+
+</details>
+
+
+<details>
+ <summary> Week 10 </summary>
+
+| Hours spent  | Task Type| Task Description |
+|   :----:     |  :----:  |  :----:          |
+| | | |
+
+
+
 
 
