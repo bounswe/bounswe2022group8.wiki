@@ -69,9 +69,66 @@
 | 5 | 30 minutes | Review and Wiki | Reviewed [week 7 meeting notes](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237). |
 
 
+</details>
 
+<details>
+     <summary> Week 6 </summary>
+
+| Hours spent  | Task Type| Task Description |
+|   :----:     |  :----:  |  :----:          |
+| 2 hours | Project Planning| Designed _Following a user_ sequence diagram. Required functions and fields are added to Registered User Class and NotificationType in the class diagram. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/50#issuecomment-1094246958).| 
+| 1 hour 45 minutes| PS & Project Planning| Attended PS and [weekly meeting 10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)).|
+| 45 minutes| Requirements Elicitation| Revised notification system and updated necessary parts in the requirements. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/66).|
+|45 minutes | Requirements Elicitation| Create capacity title under non-functional requirements and add subtitles. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/75).|
+| 45 minutes| Requirements Elicitation | Reviewed Requirements for Scenario 2 and updated necessary parts. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/59).|
+
+</details>
+
+<details>
+     <summary> Week 7 </summary>
+
+| Hours spent  | Task Type| Task Description |
+|   :----:     |  :----:  |  :----:          |
+| 2 hours 30 minutes| Project Planning| Attended our weekly meetings [#11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311) and [#12](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-Meeting-Notes-%2312).|
+| 3 hours | Milestone | Created Project planning with Sinem, Karahan and Elif. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/80). |
+| 1 hour 30 minutes | Milestone | Wrote Evaluation of Tools and Processes for Milestone I Report. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/79).|
+| 1 hour 30 minutes| Milestone | Wrote my work summary for Milestone 1 deliverables. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/65). |
+| 2 hours | Requirements | Improved the glossary. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/35). |
+
+</details>
+
+<details>
+     <summary> Milestone I Timesheet </summary>
+
+| Task Type| Task Description |
+|  :----:   |  :----: |
+| Documentation  |  Created [my personal wiki page.](https://github.com/bounswe/bounswe2022group8/wiki/Furkan-Keskin) |
+| Research |  Researched about git & github |
+| Research |  Researched for interesting github repositories and added [my favorite one.](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories) |
+| Customization | Created new issue labels. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/17) |
+| Research |  Researched about [art community patforms.](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Art-Community-Platforms)
+| Requirements | Added non-functional requirements. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/34) |
+| Documentation | Took meeting notes of [Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233) and [Meeting #9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239) |
+| Project Planning |  Attended weekly meetings. [Meeting#1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231), [Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-%233), [Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%234-(13.03.2022)), [Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Meeting-%235), [Meeting #6](https://github.com/bounswe/bounswe2022group8/wiki/Week-4-Meeting-%236---Customer-Meeting-I), [Meeting #7](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-%237), [Meeting #8](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-8-%F0%9F%97%92%EF%B8%8F), [Meeting #9](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-%239), [Meeting #10](https://github.com/bounswe/bounswe2022group8/wiki/Week6---Meeting-%2310-(06.04.2022)-(PS)), [Meeting #11](https://github.com/bounswe/bounswe2022group8/wiki/Week-6-Meeting-Notes-%2311). |
+| PS | Attended PS sessions regularly. |
+| Documentation | Updated my [timesheet](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Furkan) regularly. |
+| Review | Reviewed _review needed_ issues as much as possible. |
+| Design & Scenarios | Designed [Scenario 2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)'s website UI for the mock up meeting. Wrote actings for it and added UI frames to the wiki page. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/44).  |
+| Requirements | Added terms to the glossary. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/35) |
+| Research | Researched about mock-up scenarios, UML diagrams and project planning from both previous years and the web. |
+| Software Design | Reviewed the use case diagram many times and actively involved in the design of bidding and moderation part. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/47) |
+| Software Design | Reviewed the class diagram many times and actively involved in the design of user, level system, recommendation engine, search engine, bidding system and notification classes. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/49) |
+| Software Design | Created the _Following a User_ sequence diagram. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/50) |
+| Design/Documentation | Updated [Scenario2](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2) with Sena and Elif as remarkable changes had been made to the requirements. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/59) |
+| Requirements | Reviewed and made contributions to following and notification system. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/66) |
+| Requirements | Created _capacity_ non-functional requirement in line with what we talked about at the meeting. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/75) |
+| Project Planning/Milestone1 | Evaluated tools and processes we used for the deliverables. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/79)  |
+| Project Planning/Milestone1 | Planned Milestone1 report in meetings along with other team members. |
+| Project Planning/Milestone1 | Created Project Planning with Karahan, Elif and Sinem. Related [issue.](https://github.com/bounswe/bounswe2022group8/issues/80) |
 
 
 </details>
+
+
 
 
