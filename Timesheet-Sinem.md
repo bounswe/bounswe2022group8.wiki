@@ -108,26 +108,56 @@
 <details>
     <summary> Week 8 </summary>
 
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|  40 minutes      | Project Planning|  Attending weekly meetings on discord |
+|  1.5        |  PS  | Attending PS about git |
 </details>
 
 <details>
     <summary> Week 9 </summary>
 
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|1.5 |Research|Research on AWS EC2. [#87](https://github.com/bounswe/bounswe2022group8/issues/87)|
+|30 minutes |Documentation|Meeting notes #14 documentation. [#91](https://github.com/bounswe/bounswe2022group8/issues/91)|
 </details>
 
 <details>
     <summary> Week 10 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
 
 </details>
 
 <details>
     <summary> Week 11 </summary>
 
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|2 |Design|Worked together on ER diagram at the meeting. [#94](https://github.com/bounswe/bounswe2022group8/issues/94)|
+|25 minutes|Documentation|Documented my API endpoints.[#104](https://github.com/bounswe/bounswe2022group8/issues/104), [#116](https://github.com/bounswe/bounswe2022group8/issues/116)|
+|30 minutes|Documentation|Documented comment endpoint requirements for practice app.[#121](https://github.com/bounswe/bounswe2022group8/issues/121)|
+|>8|Practice App |Implemented comment feature and unit test of it for practice app.[#102](https://github.com/bounswe/bounswe2022group8/issues/102),[#119](https://github.com/bounswe/bounswe2022group8/pull/119)|
+</details>
+
+<details>
+    <summary> Week 12 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+| 40 minutes|Design|Created sequence diagram for comment feature. [#126](https://github.com/bounswe/bounswe2022group8/issues/126)|
+|30 minutes|Design|Created use case diagram for comment feature. [#125](https://github.com/bounswe/bounswe2022group8/issues/125)|
+|45 minutes|Milestone2|Created the project plan file and added tasks and resource names. [#132](https://github.com/bounswe/bounswe2022group8/issues/132), [#137](https://github.com/bounswe/bounswe2022group8/issues/137)|
+|>8 |Practice App|Implemented html files for comment on practice app.[#102](https://github.com/bounswe/bounswe2022group8/issues/102),[#130](https://github.com/bounswe/bounswe2022group8/pull/130)|
+|35 minutes|Review|Reviewed pr feature/artitem.[#120](https://github.com/bounswe/bounswe2022group8/pull/120)|
+|45 minutes|Review|Reviewed pr feature/tags.[#136](https://github.com/bounswe/bounswe2022group8/pull/136)|
+
 </details>
 
 <details>
 <summary> Milestone2 Work summary </summary>
-
 
 | Task Type| Task Description |
 |  :----:   |  :----: |
