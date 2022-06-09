@@ -35,11 +35,10 @@
 FROM python:3
 # define the present working directory in the virtual machine
 WORKDIR /usr/src/app  
-# copy the requirements into current working folder and install them
-COPY requirements.txt ./
-RUN pip install --no-cache-dir -r requirements.txt
 # copy the code into the working directory
 COPY . . 
+# Install the required packages
+RUN pip install --no-cache-dir -r requirements.txt
 # Expose a port so that service in the container is accessible from anywhere
 EXPOSE 80
 # define the command to start the container
@@ -50,6 +49,7 @@ CMD ["python", "app.py"]
    * First line you'll add in your Dockerfile is ```FROM```. It will pull an already existing image from [Docker Hub](https://hub.docker.com/). You should most of the time use an image that fits your application language (Node, Python, Java, etc.) so that you don't have to install everything from scratch, but you can go a step backward and begin with a simple Linux image. Syntax of this layer should be: ```FROM <image_name>:<image_version>```
    * Using ```WORKDIR``` set up a working directory for your project in the container.
    * Now you have defined your base image and your working directory, it's time to add your code in. ```COPY``` works like ```cp``` Linux command. First argument is the source and second one is the destination.
+   * Install the required packages by running ```RUN pip install --no-cache-dir -r requirements.txt```.
    * If your app needs to be reached from outside the container, you have to open its listening port. ```EXPOSE``` is made for this.
    * The last thing to do is to specify how to execute it. Add the ```CMD``` line with the same command with all the arguments you use locally to launch your application. It must be in the format of ```CMD [ "<command>", "<argument_1>", "<argument_2>" ]```.
 
