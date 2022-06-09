@@ -106,11 +106,6 @@
 </details>
 
 <details>
-    <summary> Week 7 </summary>
-
-</details>
-
-<details>
     <summary> Week 8 </summary>
 
 </details>
@@ -132,4 +127,20 @@
 
 <details>
 <summary> Milestone2 Work summary </summary>
+
+
+| Task Type| Task Description |
+|  :----:   |  :----: |
+|Research|Research on AWS EC2. [#87](https://github.com/bounswe/bounswe2022group8/issues/87)|
+|Documentation|Meeting notes #14 documentation. [#91](https://github.com/bounswe/bounswe2022group8/issues/91)|
+|Design|Worked together on ER diagram. [#94](https://github.com/bounswe/bounswe2022group8/issues/94)|
+|Design|Created sequence diagram for comment feature. [#126](https://github.com/bounswe/bounswe2022group8/issues/126)|
+|Design|Created use case diagram for comment feature. [#125](https://github.com/bounswe/bounswe2022group8/issues/125)|
+|Milestone2|Created the project plan file and added tasks and resource names. [#132](https://github.com/bounswe/bounswe2022group8/issues/132), [#137](https://github.com/bounswe/bounswe2022group8/issues/137)|
+|Documentation|Documented my API endpoints.[#104](https://github.com/bounswe/bounswe2022group8/issues/104), [#116](https://github.com/bounswe/bounswe2022group8/issues/116)|
+|Documentation|Documented comment endpoint requirements for practice app.[#121](https://github.com/bounswe/bounswe2022group8/issues/121)|
+|Practice App |Implemented comment feature and unit test of it for practice app.[#102](https://github.com/bounswe/bounswe2022group8/issues/102),[#119](https://github.com/bounswe/bounswe2022group8/pull/119)|
+|Practice App|Implemented html files for comment on practice app.[#102](https://github.com/bounswe/bounswe2022group8/issues/102),[#130](https://github.com/bounswe/bounswe2022group8/pull/130)|
+|Review|Reviewed pr feature/artitem.[#120](https://github.com/bounswe/bounswe2022group8/pull/120)|
+|Review|Reviewed pr feature/tags.[#136](https://github.com/bounswe/bounswe2022group8/pull/136)|
 </details>
