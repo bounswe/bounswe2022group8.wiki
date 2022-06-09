@@ -41,7 +41,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 # copy the code into the working directory
 COPY . . 
 # Expose a port so that service in the container is accessible from anywhere
-EXPOSE 5000
+EXPOSE 80
 # define the command to start the container
 CMD ["python", "app.py"]
 ```
