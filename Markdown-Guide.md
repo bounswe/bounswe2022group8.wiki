@@ -1,4 +1,4 @@
-This page is created to help us become familiar with some of the Markdown tricks which may become very useful for our wiki page. Click on the <b>edit</b> button to see syntax of each feature. This page is still under progress. Syntax of the feature will be explicitly written and new feature will be added later on.
+This page is created to help us become familiar with some of the Markdown tricks which may become very useful for our wiki page.
 
 ---
 ### Listing <br>
