@@ -79,6 +79,7 @@ These are the most commonly used Git commands while working on a repository.<br>
 In order to delete it from local, you can follow these steps:
   * Delete the local branch using ```git branch -d <branch>```. After this step, if you see that ```remotes/origin/branch``` still exists, then do the following:
   * Delete the remote branch that doesn't have any correspondence in remote repository: ```git fetch --prune```
+* ``` git branch -vv```: Lists your local branches along with the remote branches they are tracking.
 
 
 # Useful Video Tutorials on Git and Github 📺 
