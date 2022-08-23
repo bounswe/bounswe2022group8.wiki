@@ -55,6 +55,7 @@ These are the most commonly used Git commands while working on a repository.<br>
    * ```git commit -m "message"```: Commit the staged files and add a message.
    * ```git commit -a -m "message"```: Commit staged and unstaged files (by staging them) and add a message.
    * ```git commit --amend -m "message"```: Changes the description of the most recent unpushed commit. Although content doesn't change, hash of the commit changes.
+   * ```git commit -m "message" -- [path of the file]```: Commit only a certain group of file(s) from the stage area. (Useful command I found out while working, can be used to improve the readability of commits)
 * ```git tag```: See the current tags.
    * ```git tag [tag] [hash] -m "message"```: Tag the commit with the given hash and put a message.
    * ```git push [tag] origin```: Push the tag to the remote repository. Tags can be observed on Github.
