@@ -1,7 +1,6 @@
 # Karahan Sarıtaş
 
-"_Attended meeting x_" means being present in the meeting, actively participating in the discussion, distributing the tasks and planning the next moves. It also includes reading the material and planning the content of the tasks that will be distributed among the team members beforehand. <br>So, it's not just "_attended meeting x_".
-
+## CMPE 352
 <details>
     <summary> Week 1 (01.03.22 - 08.03.22) </summary>
 
@@ -214,4 +213,13 @@ I haven't stated them explicitly but please consider the time spent to write the
 | Milestone | Created Project planning with Sinem, Furkan and Elif. Related issue: [#80](https://github.com/bounswe/bounswe2022group8/issues/80) |
 | Milestone | Prepared the list and evaluation of deliverables. Related issue: [#74](https://github.com/bounswe/bounswe2022group8/issues/74) | 
 
+</details>
+
+## CMPE 451
+<details>
+    <summary> Week 1 (05.10.22 - 12.10.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+ |  Planning |  Attended weekly meeting    |  1 hour  |
 </details>
