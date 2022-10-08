@@ -36,6 +36,7 @@
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Furkan-Keskin)
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
+* [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Emre-Erengül)
 
 ## Research 🔍 
 * [Favourite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
@@ -57,6 +58,7 @@
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Furkan)
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Metehan)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem)
+* [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa-Emre)
 
 
 ## Meeting Notes 🗒️
