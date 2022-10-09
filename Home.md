@@ -55,6 +55,9 @@ You can access any of our meeting notes from the below links.
 * [Week 11 - Meeting Notes #15 🗒️ (10.05.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-15%F0%9F%97%92%EF%B8%8F)
 * [Week 11 - Meeting Notes #16 🗒️ (15.05.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-16%F0%9F%97%92%EF%B8%8F)
 
+### CmpE 451
+* [Week 1 - Meeting Notes #1 🗒️  (04.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1)
+
 ## Research 🔍
 You can find our research findings on various topics throughout the semester.
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
