@@ -91,7 +91,14 @@
 |  9 |  2 hours        |  Research   |  Did a research about Postman. Created and contributed to the Postman wiki page. [Related Issue](https://github.com/bounswe/bounswe2022group8/issues/89) |
 |  9   | 1 hour | Research | Made some research about AWS EC2 and Docker. |
 | 9 | 40 mins | Project Planning | Attended weekly meeting [#14](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314).|
+</details>
 
+## CMPE 451
+<details>
+    <summary> Week 1 (05.10.22 - 12.10.22) </summary>
 
-
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+ |  Planning |  Attended weekly meeting    |  1 hour  |
+ | General | Added meeting note and edited sidebar (related [issue](https://github.com/bounswe/bounswe2022group8/issues/155)) |75 minutes |
 </details>
