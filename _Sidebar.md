@@ -25,7 +25,7 @@
     * [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Class-Diagram)
     * [Sequence Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Sequence-Diagrams)
 * [Milestone Report II](https://github.com/bounswe/bounswe2022group8/wiki/Milestone-Report-II)
-## Group members 👨‍💻
+## Group Members 👨‍💻
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
 * [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F)
@@ -37,7 +37,7 @@
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 * [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Emre-Erengül)
 
-### Former group members 👨‍💻
+### Former Group Members 👨‍💻
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 
 ## Research 🔍 
