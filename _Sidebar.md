@@ -47,7 +47,7 @@
 * [Research on AWS EC2 ☁️](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Amazon-Web-Services-EC2)
 * [Research on Postman](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Postman)
 
-## Timesheet 📝
+## Timesheets 📝
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serdar)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sena)
 * [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Karahan)
