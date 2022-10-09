@@ -222,4 +222,5 @@ I haven't stated them explicitly but please consider the time spent to write the
 |  Task Type   | Task Description |  Time Spent    |
  |  :----:        |  :----:   |  :----: |
  |  Planning |  Attended weekly meeting    |  1 hour  |
+ | Communication | Set up the Discord channel for CmpE451 | 45 minutes |
 </details>
