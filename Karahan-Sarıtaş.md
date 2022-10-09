@@ -1,11 +1,11 @@
 ## About
-I am studying in the third year of my bachelor's degree in Computer Engineering at Boğaziçi University. I'm curios about algorithms and Machine Learning.
+I am studying in the third year of my bachelor's degree in Computer Engineering at Boğaziçi University. Interested in Artificial Intelligence and Theoretical Computer Science.
 
 ## Languages & Tools
 * Java
 * Python
 * C++
-* C#
+* Scala
 * LaTeX
 
 ## Contact
