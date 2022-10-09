@@ -61,6 +61,12 @@
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem)
 * [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa-Emre)
 
+## CMPE451 Meeting Notes 🗒️
+### GENERAL MEETINGS
+* [Week1 - Meeting #1 (04.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1)
+### FRONTEND MEETINGS
+### BACKEND MEETINGS
+### MOBILE MEETINGS
 
 ## CMPE352 Meeting Notes 🗒️
 * [Week1 - Meeting #1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
@@ -79,10 +85,3 @@
 * [Week10 - Meeting #14 (01.05.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%2314)
 * [Week11 - Meeting #15 (10.05.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-15%F0%9F%97%92%EF%B8%8F)
 * [Week11 - Meeting #16 (15.05.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-11-Meeting-Notes-16%F0%9F%97%92%EF%B8%8F)
-
-## CMPE451 Meeting Notes 🗒️
-### GENERAL MEETINGS
-* [Week1 - Meeting #1 (04.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1)
-### FRONTEND MEETINGS
-### BACKEND MEETINGS
-### MOBILE MEETINGS
