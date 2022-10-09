@@ -1,4 +1,17 @@
 # Elif Bayraktar
+## CMPE 451
+
+<details>
+    <summary> Week 1 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour?  |  planning   |  Attended weekly meeting/lab. |
+|  15 minutes       |  documentation   |  Caught up with the repo updated necessary things.  |
+
+</details>
+
+## CMPE 352
 <details>
     <summary> Week 1 </summary>
 
