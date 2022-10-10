@@ -69,3 +69,4 @@ Codes:
 |1        | Renaming project name and redesigning logo | Everyone | - |
 |2        | Updating the team photo | Anyone | - |
 |3        | Creating personal wiki page.  | Mustafa Emre Erengul |  10.10.2022 @22.00 |
+|4        | Clearing out the Discord channel. | Karahan Sarıtaş | 12.10.2022 @19.00 |
