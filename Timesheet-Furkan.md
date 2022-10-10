@@ -1,5 +1,18 @@
 # Furkan Keskin
+## CMPE 451
 
+<details>
+    <summary> Week 1 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour  |  Planning   |  Attended weekly meeting/lab and explained the repo of our project to our new assistant. |
+|  45 minutes |  Research  |  Went through our repo and looked at CmpE 451 parts of the repos from the previous years.  |
+|  10 minutes | Review | Reviewed our new Discord scheme. Related [issue](https://github.com/bounswe/bounswe2022group8/issues/154). |
+
+</details>
+
+## CMPE 352
 <details>
     <summary> Week 1 </summary>
 
