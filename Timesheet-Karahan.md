@@ -1,5 +1,15 @@
 # Karahan Sarıtaş
 
+## CMPE 451
+<details>
+    <summary> Week 1 (05.10.22 - 12.10.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |
+ |  :----:        |  :----:   |  :----: |
+ |  Planning |  Attended weekly meeting. I introduced our Github repository to our new friend and <br>talked about what we have been up to in the previous course in general.    |  1 hour  |
+ | Communication | Set up the Discord channel for CmpE451 (related [issue](https://github.com/bounswe/bounswe2022group8/issues/154)) | 45 minutes |
+</details>
+
 ## CMPE 352
 <details>
     <summary> Week 1 (01.03.22 - 08.03.22) </summary>
@@ -213,14 +223,4 @@ I haven't stated them explicitly but please consider the time spent to write the
 | Milestone | Created Project planning with Sinem, Furkan and Elif. Related issue: [#80](https://github.com/bounswe/bounswe2022group8/issues/80) |
 | Milestone | Prepared the list and evaluation of deliverables. Related issue: [#74](https://github.com/bounswe/bounswe2022group8/issues/74) | 
 
-</details>
-
-## CMPE 451
-<details>
-    <summary> Week 1 (05.10.22 - 12.10.22) </summary>
-
-|  Task Type   | Task Description |  Time Spent    |
- |  :----:        |  :----:   |  :----: |
- |  Planning |  Attended weekly meeting    |  1 hour  |
- | Communication | Set up the Discord channel for CmpE451 (related [issue](https://github.com/bounswe/bounswe2022group8/issues/154)) | 45 minutes |
 </details>
