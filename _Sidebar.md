@@ -62,11 +62,11 @@
 * [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa-Emre)
 
 ## CMPE451 Meeting Notes 🗒️
-### GENERAL MEETINGS
+### General Meetings
 * [Week1 - Meeting #1 (04.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1)
-### FRONTEND MEETINGS
-### BACKEND MEETINGS
-### MOBILE MEETINGS
+### Frontend Meetings
+### Backend Meetings
+### Mobile Meetings
 
 ## CMPE352 Meeting Notes 🗒️
 * [Week1 - Meeting #1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
