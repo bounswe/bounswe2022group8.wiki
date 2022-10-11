@@ -43,7 +43,7 @@
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Taking notes and adding meeting notes to wiki | Karahan Sarıtaş | 16.10.2022 @18:00 |
 |2        | Project planning review | Everybody | 16.10.2022 @18:00 |
-|3        | Project planning revise | Everybody | 20.10.2022 @18:00 |
+|3        | Project planning revise | Everybody | 18.10.2022 @18:00 |
 |4        | A wiki page for our code and issue conventions will be created. | Mustafa Cihan | 16.10.2022 @18:00 |
 |5        | Registration/Login revise | Mustafa Cihan, Doğukan Türksoy | 16.10.2022 @18:00 |
 |6      | Profile Management revise | Furkan Keskin, Sinem Koçoğlu | 16.10.2022 @18:00 |
