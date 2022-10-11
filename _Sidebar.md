@@ -64,6 +64,7 @@
 ## CMPE451 Meeting Notes 🗒️
 ### General Meetings
 * [Week1 - Meeting #1 (04.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1)
+* [Week2 - Meeting #2 (11.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week2---Meeting-%232-(11.10.2022))
 ### Frontend Meetings
 ### Backend Meetings
 ### Mobile Meetings
