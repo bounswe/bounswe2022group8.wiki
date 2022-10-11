@@ -70,7 +70,7 @@ You can find our research findings on various topics throughout the semester.
 ## Timesheets 📝
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serdar)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sena)
-* [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet---Karahan)
+* [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Karahan)
 * [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa)
 * [Serhat Hebun Şimşek](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serhat)
 * [Elif Bayraktar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Elif)
