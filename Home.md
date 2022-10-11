@@ -23,8 +23,6 @@ We are developing an online art community platform where users can share their a
 * [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Cihan)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
 * [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Emre-Erengül)
-
-### Former Group Members 👨‍💻
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 
 ## Communication Plan 💬
