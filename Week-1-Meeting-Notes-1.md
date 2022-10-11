@@ -69,3 +69,4 @@ Codes:
 |2        | Updating the team photo | Anyone | - |
 |3        | Creating personal wiki page.  | Mustafa Emre Erengul |  10.10.2022 @22.00 |
 |4        | Clearing out the Discord channel. | Karahan Sarıtaş | 12.10.2022 @19.00 |
+| 5 | Update the communication plan according what we've talked in the meeting. | Karahan Sarıtaş | 12.10.2022 @19.00 |
