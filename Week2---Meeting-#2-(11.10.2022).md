@@ -29,7 +29,7 @@
 
 
 # Discussion
-1. Brief presentation of some of our requirements to the customer.
+1. Brief presentation of some of our requirements to the TA. Also asked some of our questions to her such as the requirements about annotation.
 2. Each member is assigned to a team (BE, FE or MOBILE). Please keep in mind these assignments are tentative and number of developers for each team might change in the future.
 3. Discussed possible languages/frameworks to use.
 4. Briefly talked about the documentation of our conventions (especially the rules regarding the issue templates).
@@ -37,7 +37,7 @@
 6. Decided to update the already existing wiki page for [Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) to add new questions.
 7. Stated that everyone _MUST_ read the requirements and remind themselves of what we've discussed previously. Additionally, distributed specific review tasks to the teams of 2 or 3 people for each subtitle of our requirements.
 
-> Please notice that _review_ and _revise_ are used with very different meanings below. _Review_ simply corresponds to reading and remembering our requirements and project planning (in a more passive manner), whereas _revise_ stands for updating/correcting the requirement or project plan in a more active way.
+> Please notice that _review_ and _revise_ are used with very different meanings below. _Review_ simply corresponds to reading and remembering our requirements and project planning (a passive activity), whereas _revise_ stands for updating/correcting the requirement or project plan in a more active way.
 # Action Items
 | Task No | Task           | Assignee  | Deadline|
 |  :----: |  :----:        |  :----:   |  :----: |
@@ -61,6 +61,8 @@
 
 # Teams
 Our tentative team organization is as follows:
-* Backend: Elif Bayraktar, Sena Mumcu, Karahan Sarıtaş, Metehan Dündar
-* Frontend: Sinem Koçoğlu, Furkan Keskin, Serhat Hebun Şimşek
-* Mobile: Serdar Akol, Mustafa Emre Erengül, Mustafa Cihan, Doğukan Türksoy
+* `Backend`: Elif Bayraktar, Sena Mumcu, Karahan Sarıtaş, Metehan Dündar
+* `Frontend`: Sinem Koçoğlu, Furkan Keskin, Serhat Hebun Şimşek
+* `Mobile`: Serdar Akol, Mustafa Emre Erengül, Mustafa Cihan, Doğukan Türksoy
+
+> Although we briefly discussed about them, date of the team meetings and tech stack will be determined in the next week.
