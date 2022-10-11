@@ -35,10 +35,9 @@
 * [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Do%C4%9Fukan-T%C3%BCrksoy)
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Furkan-Keskin)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
+* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 * [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Emre-Erengül)
 
-### Former Group Members 👨‍💻
-* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
 
 ## Research 🔍 
 * [Favourite Github Repositories](https://github.com/bounswe/bounswe2022group8/wiki/Favourite-Github-Repositories)
