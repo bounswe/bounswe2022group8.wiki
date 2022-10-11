@@ -59,6 +59,7 @@
 * [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Doğukan)
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Furkan)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem)
+* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Metehan)
 * [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa-Emre)
 
 ## CMPE451 Meeting Notes 🗒️
