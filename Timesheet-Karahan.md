@@ -8,6 +8,7 @@
  |  :----:        |  :----:   |  :----: |
  |  Planning |  Attended weekly meeting. I introduced our Github repository to our new friend and <br>talked about what we have been up to in the previous course in general.    |  1 hour  |
  | Communication | Set up the Discord channel for CmpE451 (related [issue](https://github.com/bounswe/bounswe2022group8/issues/154)) | 45 minutes |
+ | Communication | Update the communication plan (related [issue](https://github.com/bounswe/bounswe2022group8/issues/159)). | 15 minutes |
 </details>
 
 ## CMPE 352
