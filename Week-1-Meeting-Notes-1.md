@@ -27,9 +27,8 @@
 1. @KarahanS introduced the team and the project to new group member.
 2. @kostanya introduced the team and the project to new course assistant.
 3. Revised all the work done in the CMPE352 course and decided to take no further actions.
-4. Decided to change status of Metehan Dündar to inactive team member as he is left the team.
-5. Discussed the means of communication and format of the meetings.
-6. Decided to standardize the issue names.
+4. Discussed the means of communication and format of the meetings.
+5. Decided to standardize the issue names.
 
 
 # Communication Plan
