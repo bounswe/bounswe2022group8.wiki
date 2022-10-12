@@ -58,6 +58,7 @@
 |15      | Verification and Level System revise | Karahan Sarıtaş, Elif Bayraktar | 16.10.2022 @18:00 |
 |16      | Location revise | Mustafa Emre Erengül, Metehan Dündar | 16.10.2022 @18:00 |
 |17      | Add the project plan for CmpE451 to navigation sidebar | Furkan Keskin | 16.10.2022 @18:00 |
+|18      | Update [Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers) for CMPE451 use. | Elif Bayraktar | 16.10.2022 @18:00 |
 
 # Teams
 Our tentative team organization is as follows:
