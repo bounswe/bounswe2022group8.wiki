@@ -1,4 +1,15 @@
-Here you can find our questions related to the requirement elicitations and answers collected during the customer meetings. 
+## Meeting Agenda
+Here you can add topics you want discussed in the next general group meeting.
+* A review of project plan.
+* Possibility of migrating project plan to [ganttproject](https://www.ganttproject.biz/).
+
+
+## CMPE451
+Here you can find our questions related to the requirement elicitations and answers. Dont forget to add any extra questions you might have! 
+#### 1. What are the specifications of the annotation that we are required to follow?
+> Answer
+
+## CMPE352
 
 #### 1. Are users allowed to create new tags?
 > Yes, users shall be allowed to create new tags provided that they exceed a certain level. Tags should be case insensitive.
