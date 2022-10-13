@@ -2,6 +2,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 * [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)
 * [Work Summary](https://github.com/bounswe/bounswe2022group8/wiki/Work-Summary-by-Each-Member)
+* [Agenda & Questions](https://github.com/bounswe/bounswe2022group8/wiki/Agenda-&-Questions-&-Answers)
 ## Project 💻
 * [Elevator Pitch](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform)
 * [Project Description](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
@@ -13,7 +14,6 @@
     * [Artist](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)
     * [Collaboration](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3)
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
-* [Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Questions-&-Answers)
 * Diagrams
     * [Use Case Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Use-case-diagram)
     * [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Class-Diagram)
@@ -27,8 +27,10 @@
     * [Use Case Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App-Use-Case-Diagrams)
     * [Class Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Class-Diagram)
     * [Sequence Diagram](https://github.com/bounswe/bounswe2022group8/wiki/Practice-App---Sequence-Diagrams)
-* [Milestone Report II](https://github.com/bounswe/bounswe2022group8/wiki/Milestone-Report-II)
-## Group Members 👨‍💻
+* [Milestone Report II](https://github.com/bounswe/bounswe2022group8/wiki/Milestone-Report-II)    
+
+## Group Members 👨‍💻  
+
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
 * [Karahan Sarıtaş](https://github.com/bounswe/bounswe2022group8/wiki/Karahan-Sar%C4%B1ta%C5%9F)
