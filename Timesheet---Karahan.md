@@ -2,13 +2,28 @@
 
 ## CMPE 451
 <details>
-    <summary> Week 1 (05.10.22 - 12.10.22) </summary>
+    <summary> Week 1 (05.10.22 - 11.10.22) </summary>
 
-|  Task Type   | Task Description |  Time Spent    |
- |  :----:        |  :----:   |  :----: |
- |  Planning |  Attended weekly meeting. I introduced our Github repository to our new friend and <br>talked about what we have been up to in the previous course in general.    |  1 hour  |
- | Communication | Set up the Discord channel for CmpE451 (related [issue](https://github.com/bounswe/bounswe2022group8/issues/154)) | 45 minutes |
- | Communication | Update the communication plan (related [issue](https://github.com/bounswe/bounswe2022group8/issues/159)). | 15 minutes |
+|  Task Type   | Task Description |  Time Spent    | Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Planning |  Attended weekly meeting #1. I introduced our Github repository to our new friend and <br>talked about what we have been up to in the previous course in general.    |  1 hour  | [Weekly Meeting #1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1) |
+ | Communication | Set up the Discord channel for CmpE451 | 45 minutes |  [#154](https://github.com/bounswe/bounswe2022group8/issues/154)|
+ | Communication | Update the communication plan. | 15 minutes |  [#159](https://github.com/bounswe/bounswe2022group8/issues/159) |
+</details>
+
+<details>
+    <summary> Week 2 (12.10.22 - 18.10.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Planning |  Attended weekly meeting #2.    |  1 hour 45 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232) |
+ | Documentation | Documentation of our weekly meeting notes. | 20 minutes | [#160](https://github.com/bounswe/bounswe2022group8/issues/160) |
+ | Planning | Review the project planning for CmpE451.  |  | [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
+ | Requirements Elicitation | Review all the requirements to recall our design.  |  | [#162](https://github.com/bounswe/bounswe2022group8/issues/162)|
+ | Requirements Elicitation| Revise the requirements _Notifications_ critically.   |  | [#163](https://github.com/bounswe/bounswe2022group8/issues/163)|
+ | Requirements Elicitation| Revise the requirements _Bidding System_ critically.   |  | [#x](https://github.com/bounswe/bounswe2022group8/issues/x)|
+ | Requirements Elicitation| Revise the requirements _Verification and Level System_ critically.   |  | [#x](https://github.com/bounswe/bounswe2022group8/issues/x)|
+
 </details>
 
 ## CMPE 352
