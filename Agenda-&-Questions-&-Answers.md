@@ -2,9 +2,11 @@
 Here you can add topics you want discussed in the next general group meeting.
 * A review of the project plan.
 * Possibility of migrating the project plan to [ganttproject](https://www.ganttproject.biz/).
+* A comprehensive review of requirements.
 * A brief discussion about branch naming conventions.
 * Selection of team leaders and their rights/responsibilities.
 * Since a majority of (maybe all, idk) APIs and models are implemented by backend, I believe we should add one more team member to backend so that it becomes 5-3-3. If a team is overwhelmed by the amount of work they have to do, we can switch from one team to another for help. But I believe it's better to start with 5-3-3.
+
 
 
 
