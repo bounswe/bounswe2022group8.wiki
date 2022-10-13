@@ -4,6 +4,7 @@ Here you can add topics you want discussed in the next general group meeting.
 * Possibility of migrating the project plan to [ganttproject](https://www.ganttproject.biz/).
 * A comprehensive review of requirements.
 * A brief discussion about branch naming conventions.
+   * To put it simply, it should be something like this: Let's say there is an issue named BE-13 (13th issue belonging to Backend team). Then the related branch name should be in this format: `feature/BE-13`.  First part indicates the purpose of the branch. It can be `test`, `bugfix`, `hotfix` and `feature`. `feature` simply stands for the implementation of anything new. `bugfix` is used for fix of a bug (not too small). `hotfix` is again used for bugs, but this time you just change 1-2 line of codes. `test` stands for branches we opened for testing, they are not really important and probably won't be merged to master. I think these are good practice (in the previous semester we put very weird names :D this time let's have a convention)
 * Selection of team leaders and their rights/responsibilities.
 * Since a majority of (maybe all, idk) APIs and models are implemented by backend, I believe we should add one more team member to backend so that it becomes 5-3-3. If a team is overwhelmed by the amount of work they have to do, we can switch from one team to another for help. But I believe it's better to start with 5-3-3.
 
