@@ -23,6 +23,7 @@
  | Requirements Elicitation| Revise the requirements _Notifications_ critically.   |  | [#163](https://github.com/bounswe/bounswe2022group8/issues/163)|
  | Requirements Elicitation| Revise the requirements _Bidding System_ critically.   |  | [#x](https://github.com/bounswe/bounswe2022group8/issues/x)|
  | Requirements Elicitation| Revise the requirements _Verification and Level System_ critically.   |  | [#x](https://github.com/bounswe/bounswe2022group8/issues/x)|
+| Communication | Creating an agenda and determining some of <br> the topics we have to discuss in the next meeting.| 20 minutes |[Agenda & Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Agenda-&-Questions-&-Answers)| 
 
 </details>
 
