@@ -1,4 +1,16 @@
 # Sinem Koçoğlu
+
+## CMPE 451
+<details>
+    <summary> Week 1 </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|  1       |  Planning|  Attending weekly meeting on lab session |
+|  5 minutes        |  Review  | [Issue](https://github.com/bounswe/bounswe2022group8/issues/155) review |
+
+</details>
+
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
@@ -176,13 +188,3 @@
 |Review|Reviewed pr feature/tags.[#136](https://github.com/bounswe/bounswe2022group8/pull/136)|
 </details>
 
-## CMPE 451
-<details>
-    <summary> Week 1 </summary>
-
-| Hours spent         | Task Type| Task Description |
-|  :----:        |  :----:   |  :----: |
-|  1       |  Planning|  Attending weekly meeting on lab session |
-|  5 minutes        |  Review  | [Issue](https://github.com/bounswe/bounswe2022group8/issues/155) review |
-
-</details>
