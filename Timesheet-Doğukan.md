@@ -1,4 +1,23 @@
 # Doğukan Türksoy
+
+## CMPE 451
+<details>
+    <summary> Week 1 </summary>
+
+| Week | Minutes spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+</details>
+
+<details>
+
+  <summary> Week 2 </summary>
+
+| Week | Minutes spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+</details>
+
+## CMPE 352
+
 <details>
     <summary> Week 1 </summary>
 
