@@ -1,5 +1,23 @@
 # Metehan Dündar
+## CMPE 451
+<details>
+    <summary> Week 1 </summary>
 
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+| 1 | 0.5   | Research     | Examined CmpE451 sections of the archives from earlier years.|
+</details>
+
+<details>
+    <summary> Week 2 </summary>
+
+| Week | Hours spent         | Task Type| Task Description |
+|  :----: |  :----:        |  :----:   |  :----: |
+| 2 | 2   | Planning     | Attended weekly meeting #2.|
+
+</details>
+
+## CMPE 352
 <details>
     <summary> Week 1 </summary>
 
