@@ -1,4 +1,17 @@
 # Serhat Hebun Şimşek
+## CMPE 451
+
+<details>
+    <summary> Week 1 </summary>
+
+| Week | Hours spent | Task Type| Task Description |
+|  :----:  |  :----:  |  :----:  |  :----:  |
+| 1 | 1 | Planning | Attended to [Weekly Meeting #1](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1). |
+ 
+
+</details>
+
+## CMPE 352
 
 <details>
     <summary> Week 1 </summary>
@@ -13,6 +26,9 @@
 | 1 | 30 mins | Documentation | Created my timesheet for this week | 
 
 </details>
+
+
+
 
 <details>
     <summary> Week 2 </summary>
