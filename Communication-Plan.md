@@ -6,4 +6,3 @@
 | Discord      | Task review meetings, short stand-up meeting, <br> quick check-in within the team and evaluation of the week       | TBA              |  Mobile Team | 
 | Github       | Progress tracking with issues and wiki| Always               |  All members  | 
 | Whatsapp        | General & immediate communication      | Always | All members             |  
-| Slack |  General communication |Always | All members |
