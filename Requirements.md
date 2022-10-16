@@ -217,10 +217,9 @@ gallery or uploading a new art item.
    * 1.2.1.3.1. Users shall be notified when they receive a follow request.
    * 1.2.1.3.2. Users shall be notified when their follow request is accepted. 
    * 1.2.1.3.3. Users shall not be notified when their follow request is rejected.
-* 1.2.1.4. System shall send notifications to the users regarding the copyright actions.
-   * 1.2.1.4.1. Moderator shall be notified when a ticket about a problem or copyright is submitted by an active user.
-   * 1.2.1.4.2. Users shall be notified when an error is occurred during an action.
-   * 1.2.1.4.3. Users shall be notified when removal of one of their art items is requested due to copyright claims.
+* 1.2.1.4. Moderator shall be notified when a ticket about a problem or copyright is submitted by an active user.
+* 1.2.1.5. Users shall be notified when one of their art items is removed due to copyright claims.
+* 1.2.1.6. Users shall be notified when an error occurs during an action.
 
 </details>
 
@@ -261,7 +260,7 @@ gallery or uploading a new art item.
 * 1.2.4.7. Provided that their notifications are on, registered users that have bid on a specific item, shall receive notifications, whenever that item receives an offer.
 * 1.2.4.8. The system shall provide the active user with the opportunity to either accept or decline an offer for their art item, within the duration specified by the bidder.
 * 1.2.4.9. In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
-* 1.2.4.10. Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
+* 1.2.4.10. Registered users shall have the option to bid (make an offer) on art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
 * 1.2.4.11. The system shall automatically expire the bid, when the duration specified by the bidder is reached.
 * 1.2.4.12. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
 * 1.2.4.13. In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to a moderator specifying the problem.
