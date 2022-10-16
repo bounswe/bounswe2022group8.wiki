@@ -144,8 +144,8 @@
 * 1.1.4.8. Registered users shall be able to edit their comments. Same functionality applies for replies.
 * 1.1.4.9. Registered users shall be able to attend an online exhibition as an attendee.
 * 1.1.4.10. Registered users shall be able to mark themselves as attendee to an offline exhibition by giving their location.
-* 1.1.4.10. Registered users shall be able to chat with other users. They shall be able to send and receive private messages.
-* 1.1.4.11. Registered users shall be able to bid on art items put for sale. (refer to 1.2.4.)
+* 1.1.4.11. Registered users shall be able to chat with other users. They shall be able to send and receive private messages.
+* 1.1.4.12. Registered users shall be able to bid on art items put for sale. (refer to 1.2.4.)
 
 
  
