@@ -26,7 +26,8 @@
 # Discussion
 1. Discussion on possible changes we thought on requirements before the meeting. Requirements under each title were reviewed in detail.
 2. Briefly talked about the number of people in every team (BE, FE or MOBILE).
-3. Briefly talked about branch name conventions.
+3. A brief discussion about branch naming conventions.
+   * * To put it simply, it should be something like this: Let's say there is an issue named BE-13 (13th issue belonging to Backend team). Then the related branch name should be in this format: `feature/BE-13`.  First part indicates the purpose of the branch. It can be `test`, `bugfix`, `hotfix` and `feature`. `feature` simply stands for the implementation of anything new. `bugfix` is used for fix of a bug (not too small). `hotfix` is again used for bugs, but this time you just change 1-2 line of codes. `test` stands for branches we opened for testing, they are not really important and probably won't be merged to master.
 4. Examined project plans from previous years and ldecided what to do until the first milestone. 
 5. Decided on each team will meet in this week to talk about configurations of tools.
 6. Discussed on bidding system to agree on how bidding system should work.
