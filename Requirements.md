@@ -108,8 +108,8 @@
 <details>
 <summary> 1.1.3. Profile Management</summary>
 
-* 1.1.3.1. Registered users shall be able to edit their personal information shown on their profile page.
-     * 1.1.3.1.1. Registered users shall be able to add short descriptions about themselves to their profile page.
+* 1.1.3.1. Registered users shall be able to edit their personal information shown on their profile pages.
+     * 1.1.3.1.1. Registered users shall be able to add short descriptions about themselves on their profile pages.
      * 1.1.3.1.2. Registered users shall be able to provide name, surname, age and location.
      * 1.1.3.1.3. Registered users shall be able to upload/change their profile picture.
 * 1.1.3.2. Registered users shall be able to see their personal attributes provided by the platform according to their activities.
@@ -167,9 +167,9 @@
 <details>
 <summary> 1.1.6. Exhibitions </summary>
 
-* 1.1.6.1. Registered Users shall be able to organize online or physical exhibitions.
-    * 1.1.6.1.1. Exhibition organizers shall be able to add other users as collaborator or exhibition organizer to the exhibition.
-    * 1.1.6.1.2. Exhibition organizer shall be able to add art items to the online exhibition either by adding an existing art item from their 
+* 1.1.6.1. Registered users shall be able to organize online or physical exhibitions.
+    * 1.1.6.1.1. Exhibition organizers shall be able to add other users to the exhibition as collaborators or exhibition organizers.
+    * 1.1.6.1.2. Exhibition organizers shall be able to add art items to the online exhibition either by adding an existing art item from their 
 gallery or uploading a new art item.
     * 1.1.6.1.3. Exhibition organizers shall be able to send notifications to their followers about the exhibition (refer to 1.2.1.).
     * 1.1.6.1.4. Exhibition organizers shall be able to set the start and end date of the exhibition.
