@@ -108,21 +108,20 @@
 <details>
 <summary> 1.1.3. Profile Management</summary>
 
-* 1.1.3.1. Registered users shall have a profile page with some functionalities provided below.
-* 1.1.3.2. Registered users shall edit their personal information shown on their profile page.
-     * 1.1.3.2.1. Registered users shall be able to add short descriptions about themselves to their profile page.
-     * 1.1.3.2.2. Registered users shall be able to provide name, surname, age and location.
-     * 1.1.3.2.3. Registered users shall be able to upload/change their profile picture.
-* 1.1.3.3. Registered users shall see personal attributes provided by the platform according to the activity of the user.
-     * 1.1.3.3.1. Registered Users shall be able to see their level based on their _interaction_ in the application. _Interaction_ shall be measured 
+* 1.1.3.1. Registered users shall be able to edit their personal information shown on their profile page.
+     * 1.1.3.1.1. Registered users shall be able to add short descriptions about themselves to their profile page.
+     * 1.1.3.1.2. Registered users shall be able to provide name, surname, age and location.
+     * 1.1.3.1.3. Registered users shall be able to upload/change their profile picture.
+* 1.1.3.2. Registered users shall be able to see their personal attributes provided by the platform according to their activities.
+     * 1.1.3.2.1. Registered users shall be able to see their level based on their _interaction_ in the application. _Interaction_ shall be measured 
      according to the number of comments and shares they did on the platform. 
-     * 1.1.3.3.2. Registered Users shall be able to see their _popularity_ in the application. _Popularity_ metrics are listed in (1.2.5.1).
-* 1.1.3.4. Registered users shall change settings on the profile.
-     * 1.1.3.4.1. Registered users shall be able to mute or enable notifications.
-     * 1.1.3.4.2. Registered users shall be able to change visibility of a specific art item posted by them. If the visibility of the art item is set to private, then only the followers of the user shall be able to view it.
-* 1.1.3.5. Active users perform advanced operations on their profile page.
-     * 1.1.3.5.1. Active users shall be able to create new tags for the art items.
-     * 1.1.3.5.2. Active users shall be able to apply for a account verification.
+     * 1.1.3.2.2. Registered users shall be able to see their _popularity_ in the application. _Popularity_ metrics are listed in (1.2.5.1).
+* 1.1.3.3. Registered users shall be able to change settings on the profile.
+     * 1.1.3.3.1. Registered users shall be able to mute or enable notifications.
+     * 1.1.3.3.2. Registered users shall be able to change visibility of a specific art item posted by them. If the visibility of the art item is set to private, then only the followers of the user shall be able to view it.
+* 1.1.3.4. Active users shall be able to perform advanced operations on their profile page.
+     * 1.1.3.4.1. Active users shall be able to create new tags for the art items.
+     * 1.1.3.4.2. Active users shall be able to apply for an account verification.
 
 
 </details>
