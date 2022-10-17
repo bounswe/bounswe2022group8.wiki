@@ -16,6 +16,9 @@ Here you can find our questions related to the requirement elicitations and answ
 #### 1. What are the specifications of the annotation that we are required to follow?
 > Answer
 
+#### 2. What kind of a level system are we supposed to implement? Which privileges should we grant to higher level(s)? 
+> Answer
+
 ## CMPE352
 
 #### 1. Are users allowed to create new tags?
