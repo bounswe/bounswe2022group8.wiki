@@ -69,7 +69,7 @@
 * **Ticket**: A request sent to a moderator for help with a problem with copyright or transaction issues by an active user. 
 * **Message**: A piece of information that a registered user sends to another registered user through chatting system. When a message is sent, message receiver gets a notification. 
 * **Chat**: User-to-user messaging interface that also keeps track of conversation history.
-* **Follower**: A registered user following another registered user. A follower can see the latest art items posted by users she follows on her homepage and also gains access to the profile of users who use their profile privately.
+* **Follower**: A registered user following another registered user. A follower can see the latest art items posted by users she follows on her homepage.
 * **Inappropriate Content**: Hate speech, predatory behavior, graphic violence, malicious attacks, and content that promotes harmful or dangerous behavior.
 * **Geotagging**: Geotagging is the process of appending geographic coordinates to media based on the location of a mobile device. Geotags can be applied to photos, videos, websites, text messages, and QR codes, and could also include time stamps or other contextual information.
 * **Bookmark**: Bookmarking is recording the address (URL) of a webpage to enable quick access in the future. Bookmarking an art item, exhibition or comment is storing the URLs of related entities for later reference.
@@ -118,7 +118,6 @@
      * 1.1.3.2.2. Registered users shall be able to see their _popularity_ in the application. _Popularity_ metrics are listed in (1.2.5.1).
 * 1.1.3.3. Registered users shall be able to change settings on the profile.
      * 1.1.3.3.1. Registered users shall be able to mute or enable notifications.
-     * 1.1.3.3.2. Registered users shall be able to change visibility of a specific art item posted by them. If the visibility of the art item is set to private, then only the followers of the user shall be able to view it.
 * 1.1.3.4. Active users shall be able to perform advanced operations on their profile page.
      * 1.1.3.4.1. Active users shall be able to create new tags for the art items.
      * 1.1.3.4.2. Active users shall be able to apply for an account verification.
@@ -129,11 +128,10 @@
 <details>
 <summary> 1.1.4. User Interaction </summary>
 
-* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users, follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
+* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users, follower users shall be able to see the activities of the user followed, such as, art items and exhibitions on his homepage.
 * 1.1.4.2. Registered users shall be able to unfollow the users they have followed before.
 * 1.1.4.3. Registered users shall be able to upload and share art items.
    * 1.1.4.3.1. Registered users shall be able to specify the type of the art item they upload.
-   * 1.1.4.3.2. Registered users shall be able to specify the visibility settings of the art item they upload. Art items can be visible to the public or to the followers of the user.
    * 1.1.4.3.3. Registered users shall be able to add a title to the art item they upload.
    * 1.1.4.3.4. Registered users shall be able to add tag(s) to the art item they upload.
    * 1.1.4.3.5. Registered users shall be able to add a description to the art item they upload. 
@@ -212,13 +210,9 @@ gallery or uploading a new art item.
    * 1.2.1.2.2. Bidder shall be notified when the seller accepts the given offer.
    * 1.2.1.2.3. Bidder shall be notified when the seller declines the given offer.
    * 1.2.1.2.4. Users making an offer on an art item shall be notified when the art item receives a new offer.
-* 1.2.1.3. System shall send notifications to the users related to the following functionality.
-   * 1.2.1.3.1. Users shall be notified when they receive a follow request.
-   * 1.2.1.3.2. Users shall be notified when their follow request is accepted. 
-   * 1.2.1.3.3. Users shall not be notified when their follow request is rejected.
-* 1.2.1.4. Moderator shall be notified when a ticket about a problem or copyright is submitted by an active user.
-* 1.2.1.5. Users shall be notified when one of their art items is removed due to copyright claims.
-* 1.2.1.6. Users shall be notified when an error occurs during an action.
+* 1.2.1.3. Moderator shall be notified when a ticket about a problem or copyright is submitted by an active user.
+* 1.2.1.4. Users shall be notified when one of their art items is removed due to copyright claims.
+* 1.2.1.5. Users shall be notified when an error occurs during an action.
 
 </details>
 
