@@ -278,7 +278,7 @@ gallery or uploading a new art item.
 <details>
 <summary> 1.2.6. Location </summary> 
 
-* 1.2.6.1. The system shall be able to track users' locations.
+* 1.2.6.1. The system shall be able to keep a record of users' locations when they share by using geotagging.
 * 1.2.6.2. The system should be able to keep and process users' location history.
 </details>
 
