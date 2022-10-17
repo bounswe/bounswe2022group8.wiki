@@ -155,8 +155,8 @@
 * 1.1.5.1. Active users shall be able to demand copyright for an art item they created.
 * 1.1.5.2. Active users shall be able to submit a copyright ticket to a moderator regarding a copyright issue.
 * 1.1.5.3. A moderator shall be able to receive a copyright ticket from another user.
-* 1.1.5.4. A moderator shall be able to ban a user that was mentioned in the copyright ticket and that didn't remove the art item related to the copyright ticket.
-* 1.1.5.5. A moderator shall be able to send an item removal request notation to the user that was mentioned in the copyright ticket.
+* 1.1.5.4. A moderator shall be able to ban a user if moderator(s) decided that a user constantly uploads art items that infringe copyrights or constantly uploads art items that are labeled as inappropriate content.
+* 1.1.5.5. A moderator shall be able to remove an art item that was mentioned in the copyright ticket.
 * 1.1.5.6. Registered users shall be able to write reports to a moderator about inappropriate content.
 
  
