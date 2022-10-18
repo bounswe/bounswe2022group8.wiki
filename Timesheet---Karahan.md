@@ -18,12 +18,24 @@
  |  :----:        |  :----:   |  :----: |  :----: |
  |  Planning |  Attended weekly meeting #2.    |  1 hour 45 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232) |
  | Documentation | Documentation of our weekly meeting notes. | 20 minutes | [#160](https://github.com/bounswe/bounswe2022group8/issues/160) |
- | Planning | Review the project planning for CmpE451.  |  | [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
- | Requirements Elicitation | Review all the requirements to recall our design.  |  | [#162](https://github.com/bounswe/bounswe2022group8/issues/162)|
- | Requirements Elicitation| Revise the requirements _Notifications_ critically.   |  | [#163](https://github.com/bounswe/bounswe2022group8/issues/163)|
- | Requirements Elicitation| Revise the requirements _Bidding System_ critically.   |  | [#x](https://github.com/bounswe/bounswe2022group8/issues/x)|
- | Requirements Elicitation| Revise the requirements _Verification and Level System_ critically.   |  | [#x](https://github.com/bounswe/bounswe2022group8/issues/x)|
+ | Planning | Review the project planning for CmpE451.  | 10 minutes | [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
+ | Requirements Elicitation | Review all the requirements to recall our design.  | 20 minutes | [#162](https://github.com/bounswe/bounswe2022group8/issues/162)|
+ | Requirements Elicitation| Revise the requirements _Notifications_ critically.   | 20 minutes | [#163](https://github.com/bounswe/bounswe2022group8/issues/163)|
+ | Requirements Elicitation| Revise the requirements _Bidding System_ critically.   | 20 minutes  | [#166](https://github.com/bounswe/bounswe2022group8/issues/166)|
+ | Requirements Elicitation| Revise the requirements _Verification and Level System_ critically.   | 20 minutes  | [#167](https://github.com/bounswe/bounswe2022group8/issues/167)|
 | Communication | Creating an agenda and determining some of <br> the topics we have to discuss in the next meeting.| 20 minutes |[Agenda & Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Agenda-&-Questions-&-Answers)| 
+| Requirements Elicitation | Made the necessary corrections on _follow_ and _visibility of art item_ features as decided in the meeting. | 15 minutes | [#169](https://github.com/bounswe/bounswe2022group8/issues/168), [#172](https://github.com/bounswe/bounswe2022group8/issues/172)|
+
+</details>
+
+<details>
+    <summary> Week 3 (19.10.22 - 25.10.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Planning |  Attended first backend meeting.   |  1 hour 15 minutes  |  [BE Week #3 Meeting #1](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Backend-Meeting-Notes-1) |
+ | Documentation | Documentation of our weekly meeting notes. | 30 minutes | [#181](https://github.com/bounswe/bounswe2022group8/issues/181) |
+ | Implementation | Made the initials for our Djano project. Prepared a detailed _README_ <br> file to make sure that everyone is one the page. | 1 hour 30 minutes | [#179](https://github.com/bounswe/bounswe2022group8/issues/179), [PR](https://github.com/bounswe/bounswe2022group8/pull/180) |
 
 </details>
 
