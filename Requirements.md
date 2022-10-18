@@ -185,13 +185,12 @@ gallery or uploading a new art item.
 <details>
 <summary> 1.1.7. Annotations </summary>
 
-* 1.1.7.1. Registered users shall be able to bookmark art items, online/offline exhibitions and comments.
-* 1.1.7.2. Registered users shall be able to annotate the text content with semantic tags, text or image. Text may be a URL that serves as a hyperlink.
-   * 1.1.7.2.1. Registered users shall be able to annotate content in the comments/replies. 
-   * 1.1.7.2.2 Registered users shall be able to annotate content in the descriptions of the art items.
-   * 1.1.7.2.3 Registered users shall be able to annotate content in the titles of the art items.
-   * 1.1.7.2.4. Registered users shall be able to annotate content in the descriptions of the online/offline exhibitions.
-   * 1.1.7.2.5. Registered users shall be able to annotate content in the titles of the online/offline exhibitions.
+* 1.1.7.1. Registered users shall be able to annotate the text content with semantic tags, text or image. Text may be a URL that serves as a hyperlink.
+   * 1.1.7.1.1. Registered users shall be able to annotate content in the comments/replies. 
+   * 1.1.7.1.2 Registered users shall be able to annotate content in the descriptions of the art items.
+   * 1.1.7.1.3 Registered users shall be able to annotate content in the titles of the art items.
+   * 1.1.7.1.4. Registered users shall be able to annotate content in the descriptions of the online/offline exhibitions.
+   * 1.1.7.1.5. Registered users shall be able to annotate content in the titles of the online/offline exhibitions.
 
 
 </details>
