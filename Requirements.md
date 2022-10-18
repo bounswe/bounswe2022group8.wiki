@@ -286,7 +286,6 @@ gallery or uploading a new art item.
 
 * 1.2.7.1. The system shall provide an annotation system with text or images for users.
 * 1.2.7.2. Annotations must comply with the W3C Web Annotation Data Model and follow W3C standards.
-* 1.2.7.3. Semantic tags in the annotations shall be used for semantic search by the system.
 </details>
 <details>
 <summary>  1.2.8. Level System </summary>
