@@ -12,6 +12,24 @@
 
 </details>
 
+
+<details>
+    <summary> Week 2 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+| 3 hours 45 minutes | Planning | Attended weekly meetings [#2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232) and [#3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-3). |
+| 2 hours | Requirements Elicitation| Revision of the Requirements. Related issues: [#168](https://github.com/bounswe/bounswe2022group8/issues/168), [#169](https://github.com/bounswe/bounswe2022group8/issues/169), [#172](https://github.com/bounswe/bounswe2022group8/issues/172).  |
+| 1 hour 30 minutes | Research | Researched for a free Project Management Software tool as we didn't want to use ProjectLibre anymore. Found [GanttProject](https://www.ganttproject.biz/).|
+| 75 minutes | Research/Project Planning | Investigated previous years' project plannings and took notes to discuss in the meeting.|
+| 1 hour | Wiki/Project Planning| Created seperate Project Plan sections for CmpE 352 and CmpE 451 on the homepage. Also, created a draft project plan for CmpE 451 based on the project plan we prepared previous year.|
+| 15 minutes| Review | Reviewed [weekly meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232). Related [issue](https://github.com/bounswe/bounswe2022group8/issues/160).|
+| 45 minutes | Issues | Created necessary issues ([#170](https://github.com/bounswe/bounswe2022group8/issues/170), [#171](https://github.com/bounswe/bounswe2022group8/issues/171), [#172](https://github.com/bounswe/bounswe2022group8/issues/172)) and had a look at the issues I have been assigned to by my teammates. ([#162](https://github.com/bounswe/bounswe2022group8/issues/162), [#168](https://github.com/bounswe/bounswe2022group8/issues/168), [#169](https://github.com/bounswe/bounswe2022group8/issues/169)) |
+|3 hours | Project Planning | Created a detailed initial project plan in GanttChart. It can be found [here](https://github.com/bounswe/bounswe2022group8/wiki/CmpE-451-Project-Plan).|
+
+
+</details>
+
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
