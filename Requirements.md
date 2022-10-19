@@ -13,6 +13,7 @@
        * 1.2.1. Notification
        * 1.2.2. Search
        * 1.2.3. Recommendation System
+       * 1.2.4. Bidding System
        * 1.2.5. Verification
        * 1.2.6. Location
        * 1.2.7. Annotation
