@@ -244,24 +244,23 @@ gallery or uploading a new art item.
 <summary> 1.2.4. Bidding System </summary>
 
 * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
-* 1.2.4.2. The system shall provide the active(level 2) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
+* 1.2.4.2. The system shall provide the regisered(level 1) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
 * 1.2.4.3. The system shall automatically close item to sale, when the deadline specified by the seller (active user) is reached.
-* 1.2.4.4. The system shall provide active users the opportunity to open item for sale, in the item addition stage.
-* 1.2.4.5. Active users shall be able to receive offers for their art items that are open for sale.
+* 1.2.4.4. The system shall provide registered users the opportunity to open item for sale, in the item addition stage.
+* 1.2.4.5. Registered users shall be able to receive offers for their art items that are open for sale.
 * 1.2.4.6. Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
 * 1.2.4.7. Provided that their notifications are on, registered users that have bid on a specific item, shall receive notifications, whenever that item receives an offer.
-* 1.2.4.8. The system shall provide the active user with the opportunity to either accept or decline an offer for their art item, within the duration specified by the bidder.
+* 1.2.4.8. The system shall provide the registered user with the opportunity to either accept or decline an offer for their art item.
 * 1.2.4.9. In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
-* 1.2.4.10. Registered users shall have the option to bid (make an offer) on art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
-* 1.2.4.11. The system shall automatically expire the bid, when the duration specified by the bidder is reached.
-* 1.2.4.12. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
-* 1.2.4.13. In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to a moderator specifying the problem.
-* 1.2.4.14. A moderator shall be able to receive tickets about sale conflicts.
-* 1.2.4.15. The system should keep records of all the bids on an item.
-* 1.2.4.16. The system should provide the seller with the ability to view a list of previous bids on a specific art item tha is (or was) on sale, with sorting option according to date (hence price).
-* 1.2.4.17. The system shall provide sellers (active user), with the ability to change the deadline and the minimum price for an art item that is for sale.
-* 1.2.4.18. The system should provide the seller and the buyer, a medium of communication via private messages (1.1.4.10?).
-* 1.2.4.19. The transaction should take place out of the system as specified in the glossary and with the help of communication channels provided by the system (1.2.4.18.). 
+* 1.2.4.10. Registered users shall have the option to bid (make an offer) on art items, via specifying amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
+* 1.2.4.11. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
+* 1.2.4.12. In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to a moderator specifying the problem.
+* 1.2.4.13. A moderator shall be able to receive tickets about sale conflicts.
+* 1.2.4.14. The system should keep records of all the bids on an item.
+* 1.2.4.15. The system should provide the seller with the ability to view a list of previous bids on a specific art item that is (or was) on sale, with sorting options according to date and price.
+* 1.2.4.16. The system shall provide sellers (registered user), with the ability to change the deadline and the minimum price for an art item that is for sale.
+* 1.2.4.17. The system should provide the seller and the buyer, a medium of communication via private messages (1.1.4.10).
+* 1.2.4.18. The transaction should take place out of the system as specified in the glossary and with the help of communication channels provided by the system (1.2.4.17). 
 </details>
 
 <details>
