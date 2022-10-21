@@ -16,7 +16,7 @@ Examples:<br/>
 `BE-3: PostreSQL Integration to the application`<br/>
 `GEN-7: Update the Communication Plan`<br/>
 
-### Branch Naming <br\>
+### Branch Naming <br/>
 
 Let's say there is an issue named BE-13 (13th issue belonging to Backend team).<br/>
  Then the related branch name should be in this format: `feature/BE-13`.  First part indicates the purpose of the branch.<br/> It can be `test`, `bugfix`, `hotfix` and `feature`.<br/>
