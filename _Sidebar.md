@@ -3,6 +3,7 @@
 * [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)
 * [Work Summary](https://github.com/bounswe/bounswe2022group8/wiki/Work-Summary-by-Each-Member)
 * [Agenda & Questions](https://github.com/bounswe/bounswe2022group8/wiki/Agenda-&-Questions-&-Answers)
+* [Conventions](https://github.com/bounswe/bounswe2022group8/wiki/Conventions)
 ## Project 💻
 * [Elevator Pitch](https://github.com/bounswe/bounswe2022group8/wiki/Art-Community-Platform)
 * [Project Description](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
