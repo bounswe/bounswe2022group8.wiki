@@ -68,6 +68,7 @@ You can find our research findings on various topics throughout the semester.
 * [Research on Docker 🐳 ](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Docker)
 * [Research on AWS EC2 ☁️](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Amazon-Web-Services-EC2)
 * [Research on Postman](https://github.com/bounswe/bounswe2022group8/wiki/Research-On-Postman)
+* [Research on Frontend Tools](https://github.com/bounswe/bounswe2022group8/wiki/Research-on-Frontend-Tools)
 
 ## Timesheets 📝
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Serdar)
