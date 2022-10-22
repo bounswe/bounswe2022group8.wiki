@@ -35,7 +35,7 @@
  |  :----:        |  :----:   |  :----: |  :----: |
  |  Planning |  Attended first backend meeting.   |  1 hour 15 minutes  |  [BE Week #3 Meeting #1](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Backend-Meeting-Notes-1) |
  | Documentation | Documentation of our weekly meeting notes. | 30 minutes | [#181](https://github.com/bounswe/bounswe2022group8/issues/181) |
- | Implementation | Made the initials for our Djano project. Prepared a detailed _README_ <br> file to make sure that everyone is one the page. | 1 hour 30 minutes | [#179](https://github.com/bounswe/bounswe2022group8/issues/179), [PR](https://github.com/bounswe/bounswe2022group8/pull/180) |
+ | Implementation | Made the initials for our Django project. Prepared a detailed _README_ <br> file to make sure that everyone is one the page. | 1 hour 30 minutes | [#179](https://github.com/bounswe/bounswe2022group8/issues/179), [PR](https://github.com/bounswe/bounswe2022group8/pull/180) |
 
 </details>
 
