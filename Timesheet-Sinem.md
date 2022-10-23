@@ -2,7 +2,7 @@
 
 ## CMPE 451
 <details>
-    <summary> Week 1 </summary>
+    <summary> Week 1 (05.10.22-11.10.22)</summary>
 
 | Hours spent         | Task Type| Task Description |
 |  :----:        |  :----:   |  :----: |
@@ -10,6 +10,33 @@
 |  5 minutes        |  Review  | [Issue](https://github.com/bounswe/bounswe2022group8/issues/155) review |
 
 </details>
+
+<details>
+    <summary> Week 2(12.10.22-18.10.22) </summary>
+
+| Hours spent         | Task Type| Task Description |
+|  :----:        |  :----:   |  :----: |
+|  1 hour 45 minutes      |  Planning|  Attending weekly [Week2 Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232) on lab session |
+|  2      |  Planning|  Attending 2nd meeting on discord [Week2 Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-3) |
+| 20 minutes  | Documentation | Documentation of 2nd meeting notes.  [#177](https://github.com/bounswe/bounswe2022group8/issues/177) |
+| 10 minutes | Planning | Review the project planning for CmpE451.    [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
+| 30 minutes  | Requirements Elicitation| Review and revise the requirements _Profile Management_ .    [#168](https://github.com/bounswe/bounswe2022group8/issues/168)|
+ | 30 minutes| Requirements Elicitation|  Review and revise the requirements _Exhibition_ .    [#169](https://github.com/bounswe/bounswe2022group8/issues/169)|
+| 10 minutes | Requirements Elicitation| Clarification in the requirements _Location_       [#175](https://github.com/bounswe/bounswe2022group8/issues/175)|
+
+</details>
+
+<details>
+    <summary> Week 3 (19.10.22 - 25.10.22) </summary>
+
+| Hours spent         | Task Type| Task Description |
+ |  :----:        |  :----:   |  :----: |  
+|  1 hour 15 minutes  |  Planning |  Attended first frontend meeting.    |   
+|  4 hour   |  Research |  Research on tools compatible with React.js, Css tutorials, and design ideas. [#185](https://github.com/bounswe/bounswe2022group8/issues/185)|
+| 6 hour | Implementation | Creation of project and css files for login and signup pages. [#186](https://github.com/bounswe/bounswe2022group8/issues/186), []() |
+
+</details>
+
 
 ## CMPE 352
 <details>
