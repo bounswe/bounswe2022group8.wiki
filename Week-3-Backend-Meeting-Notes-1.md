@@ -27,6 +27,6 @@
 |2        | PostreSQL Integration to the application | Sena Mumcu | 20.10.2022 @18:00 |
 |3        | CI/CD Integration | Elif Bayraktar | 25.10.2022 @18:00 |
 |4        | Initial dockerization | Karahan Sarıtaş | 25.10.2022 @18:00 |
-|5        | Implementation of Signup API| Karahan Sarıtaş| 22.10.2022 @18:00 |
+|5        | Implementation of Registration API| Karahan Sarıtaş| 22.10.2022 @18:00 |
 |6      | Implementation of Login API | Sena Mumcu | 22.10.2022 @18:00 |
 |7      | Implementation of Logout API | Metehan Dündar | 22.10.2022 @18:00 |
