@@ -30,3 +30,4 @@
 |5        | Implementation of Registration API| Karahan Sarıtaş| 22.10.2022 @18:00 |
 |6      | Implementation of Login API | Sena Mumcu | 22.10.2022 @18:00 |
 |7      | Implementation of Logout API | Metehan Dündar | 22.10.2022 @18:00 |
+|8        | Initial configurations for the models | Elif Bayraktar | 25.10.2022 @18:00 |
