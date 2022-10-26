@@ -42,7 +42,7 @@
  | Implementation | Made some research on Django folder structures and re-organized our directory. | 50 minutes | [#192](https://github.com/bounswe/bounswe2022group8/issues/192), [PR](https://github.com/bounswe/bounswe2022group8/pull/191) |
  | Implementation | Implemented of login/logout APIs using tokenization for authentication. | 1 hour 30 minutes | [#195](https://github.com/bounswe/bounswe2022group8/issues/195), [#199](https://github.com/bounswe/bounswe2022group8/issues/199), [PR](https://github.com/bounswe/bounswe2022group8/pull/200) |
 |Implementation| Implemented API for registration. | 3 hours | [#194](https://github.com/bounswe/bounswe2022group8/issues/194), [PR](https://github.com/bounswe/bounswe2022group8/pull/196) |
-| Research | Trying to find out what is tokenization, examining previous repositories, asking people from different teams and googling. (they should have talked about these stuff in CmpE352) | ? | - |
+| Research | Trying to find out what is tokenization, examining previous repositories, asking people from different teams and googling. (I think we should have learned this concept in CmpE352 along with REST APIs.) | ? | - |
 
 </details>
 <details>
@@ -53,6 +53,7 @@
  |  Planning |  Attended weekly meeting #4.    |  1 hour 15 minutes  |  Weekly Meeting #4 |
  |  Documentation | Prepared the deliverables folder, opened a general issue.   | 20 minutes  |  [#201](https://github.com/bounswe/bounswe2022group8/issues/201) |
  |  Requirements | Reviewed the signup/login requirements and update them.   | 20 minutes  |  [#202](https://github.com/bounswe/bounswe2022group8/issues/202) |
+| Milestone I Documentation | Added _the requirements addressed in this milestone_ subsection to Milestone document. | 15 minutes | [#201](https://github.com/bounswe/bounswe2022group8/issues/201) |
 </details>
 
 ## CMPE 352
