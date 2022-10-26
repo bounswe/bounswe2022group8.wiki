@@ -90,9 +90,9 @@
    * 1.1.1.1.3. Passwords of the user must have at least 10 characters, cannot be similar to his e-mail or username and cannot be a **common password**. 
 * 1.1.1.2. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
 * 1.1.1.3. Logged-in users shall be able to safely log out.
-* 1.1.1.6. Registered users shall be able to reset their passwords when logged in from profile settings.
-* 1.1.1.7. Registered users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
-* 1.1.1.8. Users shall be able to safely delete their accounts. Deletion of an account leads to the removal of art items, comments and likes belonging to the deleted user from the platform.
+* 1.1.1.4. Registered users shall be able to reset their passwords when logged in from profile settings.
+* 1.1.1.5. Registered users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
+* 1.1.1.6. Users shall be able to safely delete their accounts. Deletion of an account leads to the removal of art items, comments and likes belonging to the deleted user from the platform.
 </details>
 
 <details>
