@@ -348,8 +348,8 @@ gallery or uploading a new art item.
 <details>
     <summary> 2.6. Security</summary>
 
-* 2.6.1. User passwords shall be at least 8 characters long and include both letters and numbers.
-* 2.6.2. User passwords shall be stored in a database using SHA-256 hashing function.
+* 2.6.1. User passwords shall be at least 10 characters long and cannot consist entirely of letters.
+* 2.6.2. User passwords shall be stored in a database using PBKDF2 algorithm with a SHA256 hash.
 * 2.6.3. The system shall run frequent and regular backups.
 * 2.6.4. The system should be secure against malicious attacks. 
 * 2.6.5. The website shall be able to work with up to date softwares.
