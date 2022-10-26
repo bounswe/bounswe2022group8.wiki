@@ -16,7 +16,7 @@
 
 |  Task Type   | Task Description |  Time Spent    |Related Link(s) |
  |  :----:        |  :----:   |  :----: |  :----: |
- |  Planning |  Attended weekly meeting #2.    |  1 hour 45 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232) |
+ |  Planning |  Attended weekly meeting #2 and weekly meeting #3.    |  3 hour 45 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232), [Weekly Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-3) |
  | Documentation | Documentation of our weekly meeting notes. | 20 minutes | [#160](https://github.com/bounswe/bounswe2022group8/issues/160) |
  | Planning | Review the project planning for CmpE451.  | 10 minutes | [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
  | Requirements Elicitation | Review all the requirements to recall our design.  | 20 minutes | [#162](https://github.com/bounswe/bounswe2022group8/issues/162)|
@@ -25,6 +25,7 @@
  | Requirements Elicitation| Revise the requirements _Verification and Level System_ critically.   | 20 minutes  | [#167](https://github.com/bounswe/bounswe2022group8/issues/167)|
 | Communication | Creating an agenda and determining some of <br> the topics we have to discuss in the next meeting.| 20 minutes |[Agenda & Questions & Answers](https://github.com/bounswe/bounswe2022group8/wiki/Agenda-&-Questions-&-Answers)| 
 | Requirements Elicitation | Made the necessary corrections on _follow_ and _visibility of art item_ features as decided in the meeting. | 15 minutes | [#169](https://github.com/bounswe/bounswe2022group8/issues/168), [#172](https://github.com/bounswe/bounswe2022group8/issues/172)|
+
 
 </details>
 
@@ -36,7 +37,22 @@
  |  Planning |  Attended first backend meeting.   |  1 hour 15 minutes  |  [BE Week #3 Meeting #1](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Backend-Meeting-Notes-1) |
  | Documentation | Documentation of our weekly meeting notes. | 30 minutes | [#181](https://github.com/bounswe/bounswe2022group8/issues/181) |
  | Implementation | Made the initials for our Django project. Prepared a detailed _README_ <br> file to make sure that everyone is one the page. | 1 hour 30 minutes | [#179](https://github.com/bounswe/bounswe2022group8/issues/179), [PR](https://github.com/bounswe/bounswe2022group8/pull/180) |
+ | Implementation | Dockerized the backend. | 2 hour 30 minutes | [#188](https://github.com/bounswe/bounswe2022group8/issues/188), [PR](https://github.com/bounswe/bounswe2022group8/pull/189) |
+ | Implementation & Review | Reviewed the pull request and also made some additions to solve a possible merge conflict. | 30 minutes | [#187](https://github.com/bounswe/bounswe2022group8/issues/187), [PR](https://github.com/bounswe/bounswe2022group8/pull/190) |
+ | Implementation | Made some research on Django folder structures and re-organized our directory. | 50 minutes | [#192](https://github.com/bounswe/bounswe2022group8/issues/192), [PR](https://github.com/bounswe/bounswe2022group8/pull/191) |
+ | Implementation | Implemented of login/logout APIs using tokenization for authentication. | 1 hour 30 minutes | [#195](https://github.com/bounswe/bounswe2022group8/issues/195), [#199](https://github.com/bounswe/bounswe2022group8/issues/199), [PR](https://github.com/bounswe/bounswe2022group8/pull/200) |
+|Implementation| Implemented API for registration. | 3 hours | [#194](https://github.com/bounswe/bounswe2022group8/issues/194), [PR](https://github.com/bounswe/bounswe2022group8/pull/196) |
+| Research | Trying to find out what is tokenization, examining previous repositories, asking people from different teams and googling. (they should have talked about these stuff in CmpE352) | ? | - |
 
+</details>
+<details>
+    <summary> Week 4 (26.10.22 - 01.11.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Planning |  Attended weekly meeting #4.    |  1 hour 15 minutes  |  Weekly Meeting #4 |
+ |  Documentation | Prepared the deliverables folder, opened a general issue.   | 20 minutes  |  [#201](https://github.com/bounswe/bounswe2022group8/issues/201) |
+ |  Requirements | Reviewed the signup/login requirements and update them.   | 20 minutes  |  [#202](https://github.com/bounswe/bounswe2022group8/issues/202) |
 </details>
 
 ## CMPE 352
