@@ -74,6 +74,7 @@
 * **Inappropriate Content**: Hate speech, predatory behavior, graphic violence, malicious attacks, and content that promotes harmful or dangerous behavior.
 * **Geotagging**: Geotagging is the process of appending geographic coordinates to media based on the location of a mobile device. Geotags can be applied to photos, videos, websites, text messages, and QR codes, and could also include time stamps or other contextual information.
 * **Bookmark**: Bookmarking is recording the address (URL) of a webpage to enable quick access in the future. Bookmarking an art item, exhibition or comment is storing the URLs of related entities for later reference.
+* **Common password**: Common password refers to the passwords that are preferred quite commonly by the users - and therefore insecure. System checks if the provided password in the registration procedure is in the list of 20.000 common passwords from created by [Royce Williams](https://gist.github.com/roycewilliams/281ce539915a947a23db17137d91aeb7).
 
 # Requirements
 
@@ -83,12 +84,12 @@
 <details>
 <summary>1.1.1. Registration/Login</summary>
 
-* 1.1.1.1. Users shall be able to sign up for the application using their e-mail, username and password. E-mail and username shall be unique for each account. 
-   * 1.1.1.1.1. Users who are registered by providing their credentials listed above, shall confirm their accounts by clicking on the link provided in the confirmation email sent to their e-mail accounts.
-* 1.1.1.2. Users should be able to register with their Google accounts.
-* 1.1.1.3. Users should be able to login with their Google accounts, provided that they have registered to the application using their Google accounts. (1.1.1.2) 
-* 1.1.1.4. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
-* 1.1.1.5. Users shall be able to safely log out.
+* 1.1.1.1. Users shall be able to register to the application providing their e-mail, username and password.
+   * 1.1.1.1.1. Both e-mail and username shall be unique for each account. 
+   * 1.1.1.1.2. Username of the user must start with a letter, cannot end with an underscore, must have at least 6 characters and can consist of letters, numbers or underscores.
+   * 1.1.1.1.3. Passwords of the user must have at least 10 characters, cannot be similar to his e-mail or username and cannot be a **common password**. 
+* 1.1.1.2. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
+* 1.1.1.3. Logged-in users shall be able to safely log out.
 * 1.1.1.6. Registered users shall be able to reset their passwords when logged in from profile settings.
 * 1.1.1.7. Registered users shall be able to reset their password without being logged in to the application. In such cases, users shall receive a confirmation code to the e-mail accounts they provided in the registration.
 * 1.1.1.8. Users shall be able to safely delete their accounts. Deletion of an account leads to the removal of art items, comments and likes belonging to the deleted user from the platform.
