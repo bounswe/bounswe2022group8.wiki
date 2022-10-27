@@ -1,5 +1,5 @@
 ## About
-I am studying in the third year of my bachelor's degree in Computer Engineering at Boğaziçi University. Interested in Artificial Intelligence and Theoretical Computer Science.
+I am studying in the fourth year of my bachelor's degree in Computer Engineering at Boğaziçi University. Interested in Artificial Intelligence and Theoretical Computer Science.
 
 ## Languages & Tools
 * Java
