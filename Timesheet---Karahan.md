@@ -40,7 +40,7 @@
  | Implementation | Dockerized the backend. | 2 hour 30 minutes | [#188](https://github.com/bounswe/bounswe2022group8/issues/188), [PR](https://github.com/bounswe/bounswe2022group8/pull/189) |
  | Implementation & Review | Reviewed the pull request and also made some additions to solve a possible merge conflict. | 30 minutes | [#187](https://github.com/bounswe/bounswe2022group8/issues/187), [PR](https://github.com/bounswe/bounswe2022group8/pull/190) |
  | Implementation | Made some research on Django folder structures and re-organized our directory. | 50 minutes | [#192](https://github.com/bounswe/bounswe2022group8/issues/192), [PR](https://github.com/bounswe/bounswe2022group8/pull/191) |
- | Implementation | Implemented of login/logout APIs using tokenization for authentication. | 1 hour 30 minutes | [#195](https://github.com/bounswe/bounswe2022group8/issues/195), [#199](https://github.com/bounswe/bounswe2022group8/issues/199), [PR](https://github.com/bounswe/bounswe2022group8/pull/200) |
+ | Implementation | Implemented login/logout APIs using tokenization for authentication. | 1 hour 30 minutes | [#195](https://github.com/bounswe/bounswe2022group8/issues/195), [#199](https://github.com/bounswe/bounswe2022group8/issues/199), [PR](https://github.com/bounswe/bounswe2022group8/pull/200) |
 |Implementation| Implemented API for registration. | 3 hours | [#194](https://github.com/bounswe/bounswe2022group8/issues/194), [PR](https://github.com/bounswe/bounswe2022group8/pull/196) |
 | Research | Trying to find out what is tokenization, examining previous repositories, asking people from different teams and googling. (I think we should have learned this concept in CmpE352 along with REST APIs.) | ? | - |
 
