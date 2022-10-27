@@ -80,6 +80,7 @@
 ### Backend Meetings
 * [Week 3- BE Meeting #1 (18.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Backend-Meeting-Notes-1)
 ### Mobile Meetings
+* [Week 3- MOB Meeting #1 (18.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Mobile-Meeting-Notes-1)
 
 ## CMPE352 Meeting Notes 🗒️
 * [Week1 - Meeting #1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
