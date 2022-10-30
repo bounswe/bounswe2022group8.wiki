@@ -23,12 +23,12 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 11. Now, she is dreaming about to have the art work on the wall of her loft.
 
 # Acceptance Criteria
-* 1.1.1.4. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
+* 1.1.1.1. Users shall be able to register to the application providing their e-mail, username and password.
 * 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users, follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
 * 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
 * 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
 * 1.2.3.1. The platform shall track registered users’ activities and store the activity history.
-* 1.2.3.6. The platform shall recommend different art items based on the activity history of the registered user. Recommended art items shall be displayed on the homepage of the registered user.
+* 1.2.3.7. The platform shall recommend different art items based on the activity history of the registered user. Recommended art items shall be displayed on the homepage of the registered user.
 * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
 * 1.2.4.10. Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
 
