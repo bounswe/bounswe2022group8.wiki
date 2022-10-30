@@ -1,7 +1,7 @@
 # Details
 
 📅 **Date:** 16 October 2022 <br>
-📍 **Location:** Discord <br>
+📍 **Location:** BM B4 <br>
 ✏️ **Note Taker:** Karahan Sarıtaş <br>
 ⌚ **Duration:** 1 hour 15 minutes  <br>
 
