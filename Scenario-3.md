@@ -37,8 +37,7 @@ Ivan Aivazovsky is planning to hold an online art gallery with [Lev Lagorio](htt
 
 
 ### Acceptance Criteria
-* Users should be able to login with their Google accounts, provided that they have registered to the application using their Google accounts.**(1.1.1.3)**
-* Users shall be able to log in to the application using their credentials, (username or e-mail), and password. **(1.1.1.4)**
+* Users shall be able to log in to the application using their credentials, (username or e-mail), and password. **(1.1.1.1)**
 * Registered users shall be able to chat with other users. They shall be able to send and receive private messages. **(1.1.4.11.)**
 * Registered Users shall be able to organize online or physical exhibitions. **(1.1.6.1.)**
 * Exhibition organizers shall be able to add other users to the exhibition as collaborators. **(1.1.6.1.1)**
