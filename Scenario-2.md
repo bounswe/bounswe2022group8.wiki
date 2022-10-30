@@ -55,7 +55,7 @@ Being a verified account holder and a constant user of the app, he logs into his
 
 
 ## Acceptance Criteria
-* He manages to log into his account. (**Requirement 1.1.1.1**)
+* He manages to log into his account. (**Requirement 1.1.1.2**)
 * User manages to add a new art item with his specific requirements such as being for sale. (**Requirement 1.2.4.4, Requirement 1.2.4.2, Requirement 1.2.4.1, Requirement 1.1.3.4.1.**)
 * He makes a copyright request during item addition. (**Requirement 1.1.5.1**)
 * He gets notification for the received offer.(**Requirement 1.2.4.6, Requirement 1.2.4.5, Requirement 1.1.3.3.1., Requirement 1.2.1.2.1.**)
@@ -63,7 +63,7 @@ Being a verified account holder and a constant user of the app, he logs into his
 * Users having bid on that painting receive a notification, to have a chance to raise the current offer. (**Requirement 1.2.4.7, Requirement 1.2.1.2.4., Requirement 1.1.3.3.1.**)
 
 ### Requirements Mentioned Above
-    * 1.1.1.1. Users shall be able to register to the application providing their e-mail, username and password.
+    * 1.1.1.2. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
     * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
     * 1.2.4.2. The system shall provide the registered(level 1) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
     * 1.2.4.4. The system shall provide registered users the opportunity to open item for sale, in the item addition stage.
