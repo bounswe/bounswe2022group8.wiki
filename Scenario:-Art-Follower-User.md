@@ -23,7 +23,7 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 11. Now, she is dreaming about to have the art work on the wall of her loft.
 
 # Acceptance Criteria
-* 1.1.1.1. Users shall be able to register to the application providing their e-mail, username and password.
+* 1.1.1.2. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
 * 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users, follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
 * 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
 * 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
