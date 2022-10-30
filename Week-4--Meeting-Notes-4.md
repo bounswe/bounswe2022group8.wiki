@@ -67,7 +67,7 @@ The purpose of art community platform will be explained. Functionalities will be
 |2        | Completion of development stage | Everyone | 29.10.2022 @12:00 |
 |3        | Deployment | Doğukan Türksoy | 29.10.2022 @17:00 |
 |4        | Updating first and second scenario| Serdar Akol | 30.10.2022 @22:00 |
-|5        | Updating Requirements| Sinem Koçoğlu | 30.10.2022 @22:00 |
+|5        | Updating user requirements| Karahan Sarıtaş | 30.10.2022 @22:00 |
 |6      | Revising project plan | Furkan Keskin | 30.10.2022 @18:00 |
 |7      | Preparing documents | Everyone | 31.10.2022 @18:00 |
 |8      | Executive summary, list and status of deliverables, evaluation of deliverables | Mustafa Emre Erengül | 31.10.2022 @18:00 |
