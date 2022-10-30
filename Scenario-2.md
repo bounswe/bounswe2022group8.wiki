@@ -24,8 +24,7 @@ Being a verified account holder and a constant user of the app, he logs into his
 **2.** After logging into the system, he immediately gets to work introducing his latest work of art to his followers. He enters "Add Art Item" page and starts describing his beautiful artwork. He enters the title, adds tags to make it easier for people to find his work and fills the fields for the marketing part. Finally, after describing his work with his own words, he uploads the item to the system.
 
 
-![2](https://user-images.githubusercontent.com/73854258/159691251-7528f454-abf8-4d09-96c1-36984995baae.png)
-
+![Inked159691251-7528f454-abf8-4d09-96c1-36984995baae](https://user-images.githubusercontent.com/100690512/198893579-aec64ebc-8447-44a7-a5c9-255ec9da33c6.jpg)
 
 
 **3.** Since our beloved artist Charles requested copyright, his work is scanned in the system for copyright issues. Then, it is accepted and successfully added to the artist's collection.
@@ -44,14 +43,14 @@ Being a verified account holder and a constant user of the app, he logs into his
 **5.** Charles' unique work, Magical Smile of the Old Sun, was well liked by the people, and he could clearly see that on its offers page. Moreover, Miss Scarlett has just made an offer that he can't refuse, so he clicked on it to see the details of the offer.
 
 
-![4](https://user-images.githubusercontent.com/73854258/159694968-6dcbf480-5d7a-4174-98dd-50f94c7b8765.png)
+![159694968-6dcbf480-5d7a-4174-98dd-50f94c7b8765](https://user-images.githubusercontent.com/100690512/198893767-2d0fe8da-d468-4c3c-8419-a40945b5fa7e.png)
 
 
 **6.** After considering the details of the offer for a while, Charles succumbed to his love of English teachers and immediately accepted the offer.
 
 
 
-![5](https://user-images.githubusercontent.com/73854258/159695418-0ef0bda1-0128-49ca-ac2c-0883bb941e4b.png)
+![159695418-0ef0bda1-0128-49ca-ac2c-0883bb941e4b](https://user-images.githubusercontent.com/100690512/198893861-70a8dfa4-4749-49bf-bf2c-8fcdcec570a3.png)
 
 
 
