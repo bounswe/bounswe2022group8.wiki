@@ -6,10 +6,23 @@
 
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
-|  1 hour?  |  planning   |  Attended weekly meeting/lab. |
+|  2 hours  |  planning   |  Attended [weekly meeting/lab](https://github.com/bounswe/bounswe2022group8/wiki/Week-1-Meeting-Notes-1). |
 |  15 minutes       |  documentation   |  Caught up with the repo updated necessary things.  |
 
 </details>
+
+<details>
+    <summary> Week 2 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour 45 minutes  |  planning   |  Attended [weekly meeting/lab](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232). |
+|  2 hours       |  revision/documentation   |  Revised the requiremnts, critically revised Bidding system, Notifications, Level and Verification systems. Here are related issues [GEN-10](https://github.com/bounswe/bounswe2022group8/issues/162), [GEN-11](https://github.com/bounswe/bounswe2022group8/issues/163), [GEN-14](https://github.com/bounswe/bounswe2022group8/issues/166), [GEN-15](https://github.com/bounswe/bounswe2022group8/issues/167) |
+|  30 minutes  |  coding/upkeep   |  Updated issue template to include new member [GEN-12](https://github.com/bounswe/bounswe2022group8/issues/164). |
+|  15 minutes  |  documentation/wiki  |  Updated [questions and answers](https://github.com/bounswe/bounswe2022group8/wiki/Agenda-&-Questions-&-Answers) page [GEN-13](https://github.com/bounswe/bounswe2022group8/issues/165). |
+
+</details>
+
 
 ## CMPE 352
 <details>
