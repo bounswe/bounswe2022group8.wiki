@@ -54,6 +54,9 @@
  |  Documentation | Prepared the deliverables folder, opened a general issue.   | 20 minutes  |  [#201](https://github.com/bounswe/bounswe2022group8/issues/201) |
  |  Requirements | Reviewed the signup/login requirements and update them.   | 20 minutes  |  [#202](https://github.com/bounswe/bounswe2022group8/issues/202) |
 | Milestone I Documentation | Added _the requirements addressed in this milestone_ subsection to Milestone document. | 15 minutes | [#201](https://github.com/bounswe/bounswe2022group8/issues/201) |
+| Implementation| Solved an issue in the dockerized database. | 40 minutes | [PR](https://github.com/bounswe/bounswe2022group8/pull/206) |
+| Implementation| Configured `CORS` settings to backend and help frontend team use the APIs. |  1 hour | [#206](https://github.com/bounswe/bounswe2022group8/issues/211), [PR](https://github.com/bounswe/bounswe2022group8/pull/210) |
+| Review | Reviewed a PR related to CI/CD (not merged yet) |  30 minutes |  [PR](https://github.com/bounswe/bounswe2022group8/pull/215) |
 </details>
 
 ## CMPE 352
