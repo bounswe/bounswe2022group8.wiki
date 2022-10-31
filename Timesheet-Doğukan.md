@@ -46,7 +46,10 @@
  | Implementation | Implemented feature/MOB-3: Connecting Mobile App with Backend. | 300 minutes | [#208](https://github.com/bounswe/bounswe2022group8/issues/208), [Pull Request](https://github.com/bounswe/bounswe2022group8/pull/221)  |
  | Implementation | Started to implement Register/Login system with Mobile Team on Discord.  | 60 minutes | [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
  | Deployment | Deployed the Backend App  | 100 minutes |
+
  | Deployment | Deployed the Frontend App  | 100 minutes |
+ | Implementation | Helped the Frontend Team resolving issues about database connection and authentication  | 90 minutes |
+
  | Revisions | Revised and merged the pull requests | 90 minutes | [feature/MOB-1](https://github.com/bounswe/bounswe2022group8/pull/204) , [feature/MOB-5](https://github.com/bounswe/bounswe2022group8/pull/219), [feature/MOB-4](https://github.com/bounswe/bounswe2022group8/pull/216)
 
 </details>
