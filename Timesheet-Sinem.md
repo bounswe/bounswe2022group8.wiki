@@ -44,7 +44,7 @@
  |  :----:        |  :----:   |  :----: |  
 |  1 hour 15 minutes  |  Planning |  Attended first frontend meeting.    |   
 |  4 hour   |  Research and Coding |  Research on dockerization of frontend and dockerize frontend [#217](https://github.com/bounswe/bounswe2022group8/issues/217) [PR](https://github.com/bounswe/bounswe2022group8/pull/218)|
-| 6 hour | Implementation | Authentication for login/logout and signup on frontend. (no pr available because of manuel merge of the files from branch feature/FE-4 to feature/FE-3) []() |
+| 7 hour | Implementation | Authentication for login/logout and signup on frontend. (no pr available because of manuel merge of the files from branch feature/FE-4 to feature/FE-3) []() |
 | 3 hour | Testing | Manuel testing integration of frontend and backend [#203](https://github.com/bounswe/bounswe2022group8/issues/203) |
 
 </details>
