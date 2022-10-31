@@ -17,12 +17,45 @@
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
 |  1 hour 45 minutes  |  planning   |  Attended [weekly meeting/lab](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232). |
-|  2 hours       |  revision/documentation   |  Revised the requiremnts, critically revised Bidding system, Notifications, Level and Verification systems. Here are related issues [GEN-10](https://github.com/bounswe/bounswe2022group8/issues/162), [GEN-11](https://github.com/bounswe/bounswe2022group8/issues/163), [GEN-14](https://github.com/bounswe/bounswe2022group8/issues/166), [GEN-15](https://github.com/bounswe/bounswe2022group8/issues/167) |
+|  2 hours  |  planning   |  Attended [weekly meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-3). |
+|  2 hours       |  revision/documentation   |  Revised the requirements, critically revised Bidding system, Notifications, Level and Verification systems. Here are related issues [GEN-10](https://github.com/bounswe/bounswe2022group8/issues/162), [GEN-11](https://github.com/bounswe/bounswe2022group8/issues/163), [GEN-14](https://github.com/bounswe/bounswe2022group8/issues/166), [GEN-15](https://github.com/bounswe/bounswe2022group8/issues/167) |
 |  30 minutes  |  coding/upkeep   |  Updated issue template to include new member [GEN-12](https://github.com/bounswe/bounswe2022group8/issues/164). |
 |  15 minutes  |  documentation/wiki  |  Updated [questions and answers](https://github.com/bounswe/bounswe2022group8/wiki/Agenda-&-Questions-&-Answers) page [GEN-13](https://github.com/bounswe/bounswe2022group8/issues/165). |
 
 </details>
 
+<details>
+    <summary> Week 3 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour 45 minutes  |  planning   |  Attended [weekly meeting/lab](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Backend-Meeting-Notes-1). |
+|  30 minutes       |  documentation   |  Updated Bidding System requirements in accordance with last group meeting's decisions.[GEN-14](https://github.com/bounswe/bounswe2022group8/issues/166)  |
+|  30 minutes       |  code review   |  Reviewed the initial for pull request. [Pull request](https://github.com/bounswe/bounswe2022group8/pull/180)  |
+|  5 hours  |  Research/Implementation   |  Researched authentication and authorization to set up the initial structure of the project the correct way. Implemented initial models. [BE-4](https://github.com/bounswe/bounswe2022group8/issues/187), [Pull request](https://github.com/bounswe/bounswe2022group8/pull/190) |
+|  30 minutes  |  planning   |  Attended backend catch-up meeting. |
+|  2 hours  |  coding/documentation   |  Wrote the [issue](https://github.com/bounswe/bounswe2022group8/issues/187) for initial models. Implemented serializers, decorator and created/configured admin site. [commit](https://github.com/bounswe/bounswe2022group8/pull/190/commits/c14653b56797783697286c367fc99f694e11f8ff) |
+|  40 minutes |  coding   |  Implemented initial homepage with templates. [commit](https://github.com/bounswe/bounswe2022group8/pull/190/commits/12d8b04e1501b8eeac734901b24529ff90b81f5e) |
+|  30 minutes  |  coding  |  Merging the branch, some updates. [comment](https://github.com/bounswe/bounswe2022group8/pull/190#issuecomment-1288081724) |
+|  45 minutes  |  research/review  |  Extra research about alternative methods of authentication, checking new commits to the repo. |
+|  45 minutes  |  research  |  Researching CI/CD. [BE-11](https://github.com/bounswe/bounswe2022group8/issues/209) |
+</details>
+
+<details>
+    <summary> Week 4 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  2 hours  |  planning   |  Attended [weekly meeting/lab](https://github.com/bounswe/bounswe2022group8/wiki/Week-4--Meeting-Notes-4). |
+|  45 minutes       |  documentation   |  Created [wiki page](https://github.com/bounswe/bounswe2022group8/wiki/Django-Practices) for best django practices, and research links. [GEN-26](https://github.com/bounswe/bounswe2022group8/issues/197)  |
+|  3 hours  |  implementation   |  Implemented alternative register (and part of logout) API's that use django authentication rather than Knox. |
+|  5 hours  |  devops   |  Setting up Docker. |
+|  2.5 hours  |  learning/implementation/devops   |  Learned how to use GitHub Actions. Implemented a workflow including testing and dockerization. Need to make some updates for testing. [BE-11](https://github.com/bounswe/bounswe2022group8/issues/209) [Pull Request](https://github.com/bounswe/bounswe2022group8/pull/215) |
+|  1.5+ hours  |  reviewing   | Keeping up with repo, reviewing/updating mockups. [GEN-19](https://github.com/bounswe/bounswe2022group8/issues/171) |
+|  -  |  planning   |  Naming the app [GEN-28](https://github.com/bounswe/bounswe2022group8/issues/212) |
+|  1.25hours  |  documentation   |  Updating timesheets. |
+
+</details>
 
 ## CMPE 352
 <details>
