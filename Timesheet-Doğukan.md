@@ -14,6 +14,41 @@
 
 | Week | Minutes spent | Task Type             | Task Description |
 |  :----: |  :----:       |  :----:   |  :----: |
+ |  Planning |  Attended weekly meeting #2 and weekly meeting #3.    |  3 hour 45 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232), [Weekly Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-3) |
+ | Documentation | Documentation of our weekly meeting notes. | 20 minutes | [#160](https://github.com/bounswe/bounswe2022group8/issues/160) |
+ | Requirements Elicitation | Review all the requirements to recall our design.  | 20 minutes | [#162](https://github.com/bounswe/bounswe2022group8/issues/162)|
+ | Requirements Elicitation| Revise the requirements Registration/Login   | 30 minutes |
+ | Requirements Elicitation| Revise the requirements _Copyright Infringement_   | 30 minutes  | [#178](https://github.com/bounswe/bounswe2022group8/issues/178)|
+| Requirements Elicitation | Made the necessary corrections on _Copyright Infringement_ feature as decided in the meeting. | 20 minutes | [#178](https://github.com/bounswe/bounswe2022group8/issues/178)
+| Research | Research about the tools we can use as Mobile team. | 60 minutes | 
+
+</details>
+<details>
+
+  <summary> Week 3 </summary>
+
+| Week | Minutes spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+ |  Planning |  Attended Week 3 Mobile Meeting #1.    |  1 hour 30 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Mobile-Meeting-Notes-1)
+ | Implementation | Install and setup Flutter, Android Studio and run a basic application on emulator. | 120 minutes | [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Mobile-Meeting-Notes-1) |
+ | Implementation | Started to implement Register/Login system with Mobile Team on Discord.  | 60 minutes | [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
+ | Deployment | Created AWS EC2 instance and published dockerized Practice App for testing  | 60 minutes |
+ | Research | Research about Flutter | 120 minutes | 
+
+</details>
+<details>
+
+  <summary> Week 4 </summary>
+
+| Week | Minutes spent | Task Type             | Task Description |
+|  :----: |  :----:       |  :----:   |  :----: |
+ |  Planning |  Attended Week 4 Meeting #4.    | 2 hour |  [Weekly Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week-4--Meeting-Notes-4)
+ | Implementation | Implemented feature/MOB-3: Connecting Mobile App with Backend. | 300 minutes | [#208](https://github.com/bounswe/bounswe2022group8/issues/208), [Pull Request](https://github.com/bounswe/bounswe2022group8/pull/221)  |
+ | Implementation | Started to implement Register/Login system with Mobile Team on Discord.  | 60 minutes | [#161](https://github.com/bounswe/bounswe2022group8/issues/161)|
+ | Deployment | Deployed the Backend App  | 100 minutes |
+ | Deployment | Deployed the Frontend App  | 100 minutes |
+ | Revisions | Revised and merged the pull requests | 90 minutes | [feature/MOB-1](https://github.com/bounswe/bounswe2022group8/pull/204) , [feature/MOB-5](https://github.com/bounswe/bounswe2022group8/pull/219), [feature/MOB-4](https://github.com/bounswe/bounswe2022group8/pull/216)
+
 </details>
 
 ## CMPE 352
