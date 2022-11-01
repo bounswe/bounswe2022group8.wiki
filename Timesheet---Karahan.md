@@ -57,6 +57,7 @@
 | Implementation| Solved an issue in the dockerized database. | 40 minutes | [PR](https://github.com/bounswe/bounswe2022group8/pull/206) |
 | Implementation| Configured `CORS` settings to backend and help frontend team use the APIs. |  1 hour | [#206](https://github.com/bounswe/bounswe2022group8/issues/211), [PR](https://github.com/bounswe/bounswe2022group8/pull/210) |
 | Review | Reviewed a PR related to CI/CD (not merged yet) |  30 minutes |  [PR](https://github.com/bounswe/bounswe2022group8/pull/215) |
+| Implementation | Dockerization of frontend and deployment | 2 hours | [#224](https://github.com/bounswe/bounswe2022group8/issues/224), [PR](https://github.com/bounswe/bounswe2022group8/pull/225) |
 </details>
 
 ## CMPE 352
