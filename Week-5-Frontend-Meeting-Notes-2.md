@@ -29,4 +29,5 @@
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Design and implement the profile page | Furkan Keskin, Sinem Koçoğlu | 10.11.2022 @23.59 |
 |2        | Handle the front-end side of the image uploading | Hebun Şimşek | 10.11.2022 @23.59|
-
+|3        | Try to come up with a solution to the cache problem | Everyone | 08.11.2022 @23.59|
+|4        | Think about the settings and how the level system will be depicted in the profile | Everyone | 10.11.2022 @23.59|
