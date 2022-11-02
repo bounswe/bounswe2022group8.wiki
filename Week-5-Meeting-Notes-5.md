@@ -1,6 +1,6 @@
 # Details
 
-📅 **Date:** 2 Novermber 2022 <br>
+📅 **Date:** 2 November 2022 <br>
 📍 **Location:** Discord <br>
 ✏️ **Note Taker:** Furkan Keskin <br>
 ⌚ **Duration:** 1 hour  <br>
