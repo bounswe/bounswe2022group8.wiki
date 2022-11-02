@@ -16,6 +16,7 @@
 - [x] Sinem Kocoglu
 - [x] Serhat Hebun Simsek
 - [x] Dogukan Turksoy
+- [x] Mustafa Emre Erengül
 
 # Agenda
 1. The deliverables will be reviewed and tasks will be distributed.
