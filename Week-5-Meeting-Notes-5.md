@@ -39,4 +39,6 @@
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Review use-case diagram | Sena Mumcu | 08.11.2022 @12:00 |
 |2        | Review executive summary, list and status of deliverables, evaluation of deliverables | Mustafa Cihan | 08.11.2022 @12:00 |
+|3        | Change label format | Metehan Dündar | 08.11.2022 @12:00 |
+|4        | Design a logo | Metehan Dündar| 08.11.2022 @12:00 |
 
