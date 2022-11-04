@@ -4,7 +4,7 @@
 <details>
     <summary> Week 1 </summary>
 
-| Week | Minutes spent | Task Type             | Task Description |
+|  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
 </details>
 
@@ -12,7 +12,7 @@
 
   <summary> Week 2 </summary>
 
-| Week | Minutes spent | Task Type             | Task Description |
+|  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
  |  Planning |  Attended weekly meeting #2 and weekly meeting #3.    |  3 hour 45 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-2-Meeting-%232), [Weekly Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-3) |
  | Documentation | Documentation of our weekly meeting notes. | 20 minutes | [#160](https://github.com/bounswe/bounswe2022group8/issues/160) |
@@ -27,7 +27,7 @@
 
   <summary> Week 3 </summary>
 
-| Week | Minutes spent | Task Type             | Task Description |
+|  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
  |  Planning |  Attended Week 3 Mobile Meeting #1.    |  1 hour 30 minutes  |  [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Mobile-Meeting-Notes-1)
  | Implementation | Install and setup Flutter, Android Studio and run a basic application on emulator. | 120 minutes | [Weekly Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Mobile-Meeting-Notes-1) |
@@ -40,7 +40,7 @@
 
   <summary> Week 4 </summary>
 
-| Week | Minutes spent | Task Type             | Task Description |
+|  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
  |  Planning |  Attended Week 4 Meeting #4.    | 2 hour |  [Weekly Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week-4--Meeting-Notes-4)
  | Implementation | Implemented feature/MOB-3: Connecting Mobile App with Backend. | 300 minutes | [#208](https://github.com/bounswe/bounswe2022group8/issues/208), [Pull Request](https://github.com/bounswe/bounswe2022group8/pull/221)  |
