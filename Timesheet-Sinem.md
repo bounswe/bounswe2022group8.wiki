@@ -31,7 +31,7 @@
 
 | Hours spent         | Task Type| Task Description |
  |  :----:        |  :----:   |  :----: |  
-|  1 hour 15 minutes  |  Planning |  Attended first frontend meeting.    |   
+|  1 hour 15 minutes  |  Planning |  Attended first frontend [meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Frontend-Meeting-Notes-1)    |   
 |  4 hour   |  Research |  Research on tools compatible with React.js, Css tutorials, and design ideas. [#185](https://github.com/bounswe/bounswe2022group8/issues/185)|
 | 6 hour | Implementation | Creation of project and css files for login and signup pages. [#186](https://github.com/bounswe/bounswe2022group8/issues/186), []() |
 
@@ -42,7 +42,7 @@
 
 | Hours spent         | Task Type| Task Description |
  |  :----:        |  :----:   |  :----: |  
-|  1 hour 15 minutes  |  Planning |  Attended first frontend meeting.    |   
+|  1 hour 15 minutes  |  Planning |  Attended 2nd frontend [meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Frontend-Meeting-Notes-2)    |   
 |  4 hour   |  Research and Coding |  Research on dockerization of frontend and dockerize frontend [#217](https://github.com/bounswe/bounswe2022group8/issues/217) [PR](https://github.com/bounswe/bounswe2022group8/pull/218)|
 | 7 hour | Implementation | Authentication for login/logout and signup on frontend. (no pr available because of manuel merge of the files from branch feature/FE-4 to feature/FE-3) []() |
 | 3 hour | Testing | Manuel testing integration of frontend and backend [#203](https://github.com/bounswe/bounswe2022group8/issues/203) |
