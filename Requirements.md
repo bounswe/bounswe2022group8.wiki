@@ -176,7 +176,7 @@ gallery or uploading a new art item.
     * 1.1.6.1.5. Exhibition organizers shall be able to tag the exhibition with the existing tags created by active users.
     * 1.1.6.1.6. Exhibition organizers shall be able to set title and description for the exhibition.
     * 1.1.6.1.7. Exhibition organizers shall be able to approve/reject art items added to the exhibition by participants.
-* 1.1.6.2. Registered users shall colloborate on an exhibition by accepting the invitation of exhibition organizers.
+* 1.1.6.2. Registered users shall collaborate on an exhibition by accepting the invitation of exhibition organizers.
     * 1.1.6.2.1. Participants shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
     * 1.1.6.2.2. Each art item added by a collaborator must be approved by an organizer in order to be visible (properly included) in the exhibition.
 * 1.1.6.3. Registered users shall be able to attend an exhibition as an attendee. This type of involvement only grants viewing rights, no ability to make any changes.
