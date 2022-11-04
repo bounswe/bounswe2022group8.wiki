@@ -50,7 +50,7 @@
 
 |  Task Type   | Task Description |  Time Spent    |Related Link(s) |
  |  :----:        |  :----:   |  :----: |  :----: |
- |  Planning |  Attended weekly meeting #4.    |  1 hour 15 minutes  |  Weekly Meeting #4 |
+ |  Planning |  Attended weekly meeting #4.    |  1 hour 15 minutes  |  [Weekly Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week-4--Meeting-Notes-4) |
  |  Documentation | Prepared the deliverables folder, opened a general issue.   | 20 minutes  |  [#201](https://github.com/bounswe/bounswe2022group8/issues/201) |
  |  Requirements | Reviewed the signup/login requirements and update them.   | 20 minutes  |  [#202](https://github.com/bounswe/bounswe2022group8/issues/202) |
 | Milestone I Documentation | Added _the requirements addressed in this milestone_ subsection to Milestone document. | 15 minutes | [#201](https://github.com/bounswe/bounswe2022group8/issues/201) |
@@ -58,6 +58,14 @@
 | Implementation| Configured `CORS` settings to backend and help frontend team use the APIs. |  1 hour | [#206](https://github.com/bounswe/bounswe2022group8/issues/211), [PR](https://github.com/bounswe/bounswe2022group8/pull/210) |
 | Review | Reviewed a PR related to CI/CD (not merged yet) |  30 minutes |  [PR](https://github.com/bounswe/bounswe2022group8/pull/215) |
 | Implementation | Dockerization of frontend and deployment | 2 hours | [#224](https://github.com/bounswe/bounswe2022group8/issues/224), [PR](https://github.com/bounswe/bounswe2022group8/pull/225) |
+</details>
+<details>
+    <summary> Week 5 (02.11.22 - 08.11.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Planning |  Attended weekly meeting #5.    |  1 hour  |  [Weekly Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-5) |
+ |  Planning |  Attended backend weekly meeting #2.    |  45 minutes |  [Weekly Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-5--BE-Meeting-%232-(02.11.2022)) |
 </details>
 
 ## CMPE 352
