@@ -53,7 +53,19 @@
 |  2.5 hours  |  learning/implementation/devops   |  Learned how to use GitHub Actions. Implemented a workflow including testing and dockerization. Need to make some updates for testing. [BE-11](https://github.com/bounswe/bounswe2022group8/issues/209) [Pull Request](https://github.com/bounswe/bounswe2022group8/pull/215) |
 |  1.5+ hours  |  reviewing   | Keeping up with repo, reviewing/updating mockups. [GEN-19](https://github.com/bounswe/bounswe2022group8/issues/171) |
 |  -  |  planning   |  Naming the app [GEN-28](https://github.com/bounswe/bounswe2022group8/issues/212) |
-|  1.25hours  |  documentation   |  Updating timesheets. |
+|  1.25 hours  |  documentation   |  Updating timesheets. |
+|  2 hours  |  planning   |  Preparing for Milestone presentation. |
+|  1.1 hours  |  documentation   |  Preparing Personal Contribution report for milestone deliverables. |
+
+</details>
+
+<details>
+    <summary> Week 5 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour  |  documentation   |  Organized and added [BE Meeting#2 notes](https://github.com/bounswe/bounswe2022group8/wiki/Week-5--BE-Meeting-%232-(02.11.2022)) to wiki. [Issue link](https://github.com/bounswe/bounswe2022group8/issues/240) |
+|   35 minutes      |  documentation   |  Adding work summary and work performed to Group Review Report, updating timesheet.  |
 
 </details>
 
