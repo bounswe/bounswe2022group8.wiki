@@ -31,12 +31,12 @@
 # Action Items
 | Task No | Task           | Assignee  | Deadline|
 |  :----: |  :----:        |  :----:   |  :----: |
-|1        | Developing an API for profile update (including name, surname and bio). | Serdar Akol | 13.11.2022 @14:00 |
+|1        | Developing an API for profile deletion. | Serdar Akol | 13.11.2022 @14:00 |
 |2        | Developing an API for password update through the profile page. | Serdar Akol | 13.11.2022 @14:00 |
 |3        | Developing an API for tag creation and deletion. | Sena Mumcu | 13.11.2022 @14:00 |
 |4        | Researching superuser/isstaff flags for moderator. | Sena Mumcu | 13.11.2022 @14:00 |
 |5        | Creating Swagger UI for API documentation.| Karahan Sarıtaş| 13.11.2022 @14:00 |
-|6        | Developing an API for Art Item Creation, researching avatar creation. | Karahan Sarıtaş | 13.11.2022 @14:00 |
+|6        | Developing an API for profile update (including name, surname and bio) and researching avatar creation. | Karahan Sarıtaş | 13.11.2022 @14:00|
 |7        | Developing an API for Password update without login (forgot password case). | Elif Bayraktar | 13.11.2022 @14:00 |
 |8        | Developing an API for Comment Creation, Update and Deletion. | Elif Bayraktar | 13.11.2022 @14:00 |
 |9        | Researching Annotations, how we'll use them for semantic search and taking first implementation steps in this direction. | Metehan Dündar | 13.11.2022 @14:00 |
