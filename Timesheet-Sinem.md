@@ -49,6 +49,15 @@
 
 </details>
 
+<details>
+    <summary> Week 5 (02.11.22 - 09.11.22) </summary>
+
+| Hours spent         | Task Type| Task Description |
+ |  :----:        |  :----:   |  :----: |  
+| 7 hour | Implementation | First view of profile page created on branch feature/FE-10 [#241](https://github.com/bounswe/bounswe2022group8/issues/241) |
+
+</details>
+
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
