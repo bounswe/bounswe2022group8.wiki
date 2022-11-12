@@ -32,7 +32,7 @@
 | Task No | Task           | Assignee  | Deadline|
 |  :----: |  :----:        |  :----:   |  :----: |
 |1        | Developing an API for profile deletion. | Serdar Akol | 13.11.2022 @14:00 |
-|2        | Developing an API for password update through the profile page. | Serdar Akol | 13.11.2022 @14:00 |
+|2        | Developing an API for password update through the profile page. | Elif bayraktar | 13.11.2022 @14:00 |
 |3        | Developing an API for tag creation and deletion. | Sena Mumcu | 13.11.2022 @14:00 |
 |4        | Researching superuser/isstaff flags for moderator. | Sena Mumcu | 13.11.2022 @14:00 |
 |5        | Creating Swagger UI for API documentation.| Karahan Sarıtaş| 13.11.2022 @14:00 |
