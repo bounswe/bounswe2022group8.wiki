@@ -66,6 +66,23 @@
  |  :----:        |  :----:   |  :----: |  :----: |
  |  Planning |  Attended weekly meeting #5.    |  1 hour  |  [Weekly Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-5) |
  |  Planning |  Attended backend weekly meeting #2.    |  45 minutes |  [Weekly Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-5--BE-Meeting-%232-(02.11.2022)) |
+| Research + Implementation | Swagger Integration for API documentation and testing | 3 hours | [#244](https://github.com/bounswe/bounswe2022group8/issues/244), [PR](https://github.com/bounswe/bounswe2022group8/pull/245) |
+| Research + Implementation | AWS S3 Integration | 3 hours | [#246](https://github.com/bounswe/bounswe2022group8/issues/246), [PR](https://github.com/bounswe/bounswe2022group8/pull/247) |
+| Research + Documentation | Research and documentation about the <br>image storage architecture from frontend to backend. | 45 minutes | [#246](https://github.com/bounswe/bounswe2022group8/issues/246)|
+| Implementation | Implementation of GET user profile API + Testing | 2 hours | [#248](https://github.com/bounswe/bounswe2022group8/issues/248), [PR](https://github.com/bounswe/bounswe2022group8/pull/249)|
+| Implementation | Implementation of GET currently logged-in user profile API + Testing | 1 hour | [#248](https://github.com/bounswe/bounswe2022group8/issues/248), [PR](https://github.com/bounswe/bounswe2022group8/pull/249)|
+| Implementation | Implementation of PUT API for profile update + AWS S3 Integration + Testing | 3 hours| [#248](https://github.com/bounswe/bounswe2022group8/issues/248), [PR](https://github.com/bounswe/bounswe2022group8/pull/249)|
+</details>
+<details>
+    <summary> Week 6 (09.11.22 - 15.11.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Implementation |  Updated login and signup error messages + integration with frontend.    |  2 hours  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/252)|
+ |  Implementation |  Hotfix for documentation.   |  15 minutes  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/255)|
+ |  Review | Reviewed PR related to reset password API  |  30 minutes  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/259)|
+| Implementation | Implementation of GET all art items API | 30 minutes  | [#250](https://github.com/bounswe/bounswe2022group8/issues/250), [PR](https://github.com/bounswe/bounswe2022group8/pull/251) | 
+| Implementation | Implementation of GET art item by ID API | 1 hour  | [#250](https://github.com/bounswe/bounswe2022group8/issues/250), [PR](https://github.com/bounswe/bounswe2022group8/pull/251) | 
 </details>
 
 ## CMPE 352
