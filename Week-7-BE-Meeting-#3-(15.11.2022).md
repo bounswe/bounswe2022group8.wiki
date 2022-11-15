@@ -32,5 +32,5 @@
 | 2 | Developing an API for searching on tags, users, and art items | Sena Mumcu | 20.11.2022 @23.59 | 
 | 3 | Developing API endpoints for like and dislike functionalities | Serdar Akol  | 20.11.2022 @23.59|
 | 4 | Researching pagination to be able to implement a more user-friendly interface | Everybody | 20.11.2022 @23.59 | 
-| 5 | Researching different ways to implement level upgrading and activity tracking | Elif Bayraktar | 27.11.2022 @23.59 | 
+| 5 | Researching different ways to implement level upgrading and activity tracking and developing required APIs| Elif Bayraktar | 27.11.2022 @23.59 | 
 | 6 | Developing APIs related to art item upload-view-delete | Karahan Saritas | 27.11.2022 @23.59 | 
