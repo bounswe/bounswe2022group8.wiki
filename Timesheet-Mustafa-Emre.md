@@ -50,6 +50,8 @@
 
 |  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
+|  Planning  |  Attended Week5 Group Meeting.    |  1 hour  |  [Week5- Group Meeting #5](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-5) |
+ |  Planning  |  Attended Week5 Mobile Meeting.     |  1 hour  |  [Week5- MOB Meeting #2](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Mobile-Meeting-Notes-2) |
 
 </details>
 <details>
@@ -64,5 +66,6 @@
 
 |  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
+ |  Planning  |  Attended Week7 Mobile Meeting.     |  1 hour  |  [Week7- MOB Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-7--MOB-Meeting-%233-(16.11.2022)) |
 
 </details>
