@@ -89,6 +89,7 @@
 ### Mobile Meetings
 * [Week 3- MOB Meeting #1 (18.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Mobile-Meeting-Notes-1)
 * [Week 5- MOB Meeting #2 (02.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Mobile-Meeting-Notes-2)
+* [Week 7- MOB Meeting #3 (16.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-7--MOB-Meeting-%233-(16.11.2022))
 
 ## CMPE352 Meeting Notes 🗒️
 * [Week1 - Meeting #1 (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
