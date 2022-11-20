@@ -76,6 +76,7 @@
 | 4 hour | Implementation | Research and improvements on recommendation page |
 
 </details>
+
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
