@@ -58,6 +58,24 @@
 
 </details>
 
+<details>
+    <summary> Week 6 (09.11.22 - 15.11.22) </summary>
+
+| Hours spent         | Task Type| Task Description |
+ |  :----:        |  :----:   |  :----: |  
+|3 hours|Research|Study different settings pages to discuss in lab session with frontend team|
+|3 hours|Implementation|Improved profile page [#241](https://github.com/bounswe/bounswe2022group8/issues/241)|
+</details>
+
+<details>
+    <summary> Week 7 (16.11.22 - 22.11.22) </summary>
+
+| Hours spent         | Task Type| Task Description |
+ |  :----:        |  :----:   |  :----: |  
+| 7 hour | Implementation | First view of recommendation page created on branch feature/FE-15 [#267](https://github.com/bounswe/bounswe2022group8/issues/267) |
+| 4 hour | Implementation | Research and improvements on recommendation page |
+
+</details>
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
