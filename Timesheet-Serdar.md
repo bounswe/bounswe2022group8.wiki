@@ -91,5 +91,5 @@
 
 </details>
 
-** reviewing PR BE-17 40 minutes -- 20-11-2022
-** reviewing PR BE-22 40 minutes -- 20-11-2022
+** reviewing and merging PR BE-17 40 minutes -- 20-11-2022
+** reviewing and merging PR BE-22 40 minutes -- 20-11-2022
