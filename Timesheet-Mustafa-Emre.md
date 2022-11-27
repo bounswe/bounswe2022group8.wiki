@@ -68,6 +68,8 @@
 |  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
  |  Planning  |  Attended Week7 Mobile Meeting.     |  1 hour  |  [Week7- MOB Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-7--MOB-Meeting-%233-(16.11.2022)) |
+| Research | Research about how to implement the page navigations. | 60 minutes | 
+| Implementation | Initial version of the profile page with header widget. | 120 minutes | [Pull Request](https://github.com/bounswe/bounswe2022group8/pull/280)  |
 
 </details>
 <details>
@@ -75,6 +77,7 @@
 
 |  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
+| Implementation | Static version of the profile page is completed. | 180 minutes | [Pull Request](https://github.com/bounswe/bounswe2022group8/pull/280)  |
  |  Planning  |  Attended Week8 Mobile Meeting.     |  2 hours  |  [Week8- MOB Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week-8-MOB-Meeting-%234-(26.11.2022)) |
 
 </details>
