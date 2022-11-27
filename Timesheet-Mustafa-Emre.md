@@ -59,6 +59,7 @@
 
 |  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
+ |  Planning  |  Review the plan for the second milestone during the lab time.     |  1 hour  |   |
 
 </details>
 <details>
@@ -67,5 +68,13 @@
 |  Task Type   | Task Description |  Time Spent    | Related Link(s) |
 |  :----: |  :----:       |  :----:   |  :----: |
  |  Planning  |  Attended Week7 Mobile Meeting.     |  1 hour  |  [Week7- MOB Meeting #3](https://github.com/bounswe/bounswe2022group8/wiki/Week-7--MOB-Meeting-%233-(16.11.2022)) |
+
+</details>
+<details>
+    <summary> Week 8 (22.11.22 - 29.11.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    | Related Link(s) |
+|  :----: |  :----:       |  :----:   |  :----: |
+ |  Planning  |  Attended Week8 Mobile Meeting.     |  2 hours  |  [Week8- MOB Meeting #4](https://github.com/bounswe/bounswe2022group8/wiki/Week-8-MOB-Meeting-%234-(26.11.2022)) |
 
 </details>
