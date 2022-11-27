@@ -22,8 +22,8 @@ We are developing an online art community platform where users can share their a
 * [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Do%C4%9Fukan-T%C3%BCrksoy)
 * [Mustafa Cihan](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Cihan)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Sinem-Ko%C3%A7o%C4%9Flu)
-* [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Emre-Erengül)
 * [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Metehan-Dündar)
+* [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Mustafa-Emre-Erengül)
 
 ## Communication Plan 💬
 Our plan and mediums to communicate with each other can be accessed from this page: [Our Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
@@ -81,7 +81,7 @@ You can find our research findings on various topics throughout the semester.
 * [Elif Bayraktar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Elif)
 * [Doğukan Türksoy](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Doğukan)
 * [Furkan Keskin](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Furkan)
-* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Metehan)
 * [Sinem Koçoğlu](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Sinem)
+* [Metehan Dündar](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Metehan)
 * [Mustafa Emre Erengül](https://github.com/bounswe/bounswe2022group8/wiki/Timesheet-Mustafa-Emre)
 
