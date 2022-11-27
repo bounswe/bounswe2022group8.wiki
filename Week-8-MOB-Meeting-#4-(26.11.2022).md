@@ -27,7 +27,6 @@
 
 | Task No | Task           | Assignee  |  Issue&PR Review  | Deadline|
 |  :----: |  :----:        |  :----:   |   :----:          | :----:  |
-
 | 1 | Creating Settings Page and Art Item Upload Screen | Mustafa Emre Erengül | Mustafa Cihan | 29.11.2022 @14.00 | 
 | 2 | Creating Art Item Page and Redesigning the Home Page  | Mustafa Cihan  | Mustafa Emre Erengül |29.11.2022 @14.00|
 | 3 | Backend connections of Art Item, Comments and Profile | Doğukan Türksoy | Metehan Dündar | 29.11.2022 @14.00 | 
