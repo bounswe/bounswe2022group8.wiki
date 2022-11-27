@@ -81,8 +81,24 @@
  |  Implementation |  Updated login and signup error messages + integration with frontend.    |  2 hours  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/252)|
  |  Implementation |  Hotfix for documentation.   |  15 minutes  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/255)|
  |  Review | Reviewed PR related to reset password API  |  30 minutes  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/259)|
-| Implementation | Implementation of GET all art items API | 30 minutes  | [#250](https://github.com/bounswe/bounswe2022group8/issues/250), [PR](https://github.com/bounswe/bounswe2022group8/pull/251) | 
-| Implementation | Implementation of GET art item by ID API | 1 hour  | [#250](https://github.com/bounswe/bounswe2022group8/issues/250), [PR](https://github.com/bounswe/bounswe2022group8/pull/251) | 
+| Implementation | Implementation of art item related APIs | ~6 hours in total  | [#250](https://github.com/bounswe/bounswe2022group8/issues/250), [PR](https://github.com/bounswe/bounswe2022group8/pull/251) | 
+
+</details>
+<details>
+    
+<summary> Week 7 (15.11.22 - 22.11.22) </summary>
+
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Planning |  Attended [Week 7 BE Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-BE-Meeting-%233-(15.11.2022)).   |  2 hours  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/252)|
+ |  Implementation |  Configured `.production.env` for the production side and tested it.   |  1 hour  | [#269](https://github.com/bounswe/bounswe2022group8/issues/269), [PR](https://github.com/bounswe/bounswe2022group8/pull/249)|
+ |  Implementation & Review | Worked on the integration of profile page with the backend APIs with Furkan. | ~6 hours  |  [PR](https://github.com/bounswe/bounswe2022group8/pull/271)|
+| Implementation | Updated how we store the image path and corresponding fields. | 30 minutes | [#269](https://github.com/bounswe/bounswe2022group8/issues/269), [PR](https://github.com/bounswe/bounswe2022group8/pull/271) | 
+| Review & Implementation | Reviewed the comment related APIs in depth - Made small corrections. | 1 hour | [#261](https://github.com/bounswe/bounswe2022group8/issues/261), [PR](https://github.com/bounswe/bounswe2022group8/pull/262) | 
+|Implementation | Implementation of follow related APIs. |  ~4 hours | [#272](https://github.com/bounswe/bounswe2022group8/issues/272), [PR](https://github.com/bounswe/bounswe2022group8/pull/274) | 
+|Review| Reviewed the outcome of a task and provided possible improvements. |  15 minutes | [#273](https://github.com/bounswe/bounswe2022group8/issues/273)|
+
 </details>
 
 ## CMPE 352
