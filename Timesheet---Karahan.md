@@ -100,6 +100,26 @@
 |Review| Reviewed the outcome of a task and provided possible improvements. |  15 minutes | [#273](https://github.com/bounswe/bounswe2022group8/issues/273)|
 
 </details>
+<details>
+    
+<summary> Week 8 (23.11.22 - 29.11.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Planning |  Attended [Week 9 Meeting #6]().   |  2 hours  |  |
+ |  Implementation |  Added an extension to generate class diagram of our Django models. |  15 minutes  | [#293](https://github.com/bounswe/bounswe2022group8/issues/293), [PR](https://github.com/bounswe/bounswe2022group8/pull/294)|
+ |  Review |  Reviewed CI/CD pr, tested the Github packages and our docker-compose file. |  30 minutes  | [#209](https://github.com/bounswe/bounswe2022group8/issues/209), [PR](https://github.com/bounswe/bounswe2022group8/pull/215)|
+ |  Implementation | Upon requests, updated the profile related GET APIs to return number of followers/followings. |  30 minutes  | [PR](https://github.com/bounswe/bounswe2022group8/pull/291)|
+
+</details>
+<details>
+    
+<summary> Week 9 (30.11.22 - 06.12.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+
+</details>
 
 ## CMPE 352
 <details>
