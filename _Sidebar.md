@@ -87,6 +87,7 @@
 * [Week 3- BE Meeting #1 (18.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Backend-Meeting-Notes-1)
 * [Week 5- BE Meeting #2 (02.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5--BE-Meeting-%232-(02.11.2022))
 * [Week 7- BE Meeting #3 (15.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-7-BE-Meeting-%233-(15.11.2022))
+* [Week 9- BE Meeting #4 (29.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-9--BE-Meeting-%234-(29.11.2022))
 ### Mobile Meetings
 * [Week 3- MOB Meeting #1 (18.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Mobile-Meeting-Notes-1)
 * [Week 5- MOB Meeting #2 (02.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Mobile-Meeting-Notes-2)
