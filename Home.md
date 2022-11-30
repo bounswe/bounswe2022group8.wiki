@@ -42,6 +42,7 @@ You can access any of our meeting notes from the below links.
 * [Week 2 - Meeting Notes #3 🗒️  (16.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-2--Meeting-Notes-3)
 * [Week 4 - Meeting Notes #4 🗒️  (25.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-4--Meeting-Notes-4)
 * [Week 5 - Meeting Notes #5 🗒️  (02.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-5)
+* [Week 9 - Meeting Notes #6 🗒️ (29.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%236-(29.11.2022))
 
 ### CmpE 352
 * [Week 1 - Meeting Notes #1 🗒️  (01.03.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-1---Meeting-Notes-%231)
