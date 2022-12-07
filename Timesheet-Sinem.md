@@ -77,6 +77,16 @@
 
 </details>
 
+<details>
+    <summary> Week 9 (29.11.22 - 06.12.22) </summary>
+
+| Hours spent         | Task Type| Task Description |
+ |  :----:        |  :----:   |  :----: |  
+| 30 min | Implementation | Adding logo and correcting typos on frontend. [#305](https://github.com/bounswe/bounswe2022group8/issues/305) and [PR](https://github.com/bounswe/bounswe2022group8/pull/309) |
+| 7 hour | Implementation | Working on branch feature/FE-17 to satisfy tasks stated in issues [#306](https://github.com/bounswe/bounswe2022group8/issues/306) and [#307](https://github.com/bounswe/bounswe2022group8/issues/307) but not completed due to health issues. |
+
+</details>
+
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
