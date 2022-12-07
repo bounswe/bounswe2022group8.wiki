@@ -73,7 +73,7 @@
 | Hours spent         | Task Type| Task Description |
  |  :----:        |  :----:   |  :----: |  
 | 7 hour | Implementation | First view of recommendation page created on branch feature/FE-15 [#267](https://github.com/bounswe/bounswe2022group8/issues/267) |
-| 4 hour | Implementation | Research and improvements on recommendation page |
+| 4 hour | Implementation | Research and improvements on recommendation page |[PR](https://github.com/bounswe/bounswe2022group8/pull/304)|
 
 </details>
 
