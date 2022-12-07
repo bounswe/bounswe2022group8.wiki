@@ -40,7 +40,7 @@
 |4| Updating the project plan | Furkan Keskin | 06.12.2022 |
 | 5 | Writing the executive summary for the Group Review document | Elif Bayraktar |  06.12.2022|
 |6 |  List and status of deliverables. | Mustafa Emre Erengul |  06.12.2022 |
-| 7 | Evaluation of the status of deliverables and its impact on your project plan. | Mustafa Cihan|  06.12.2022 |
+| 7 | Explain the work you have completed towards the application of the W3C standards | Mustafa Cihan|  06.12.2022 |
 | 8 | The requirements addressed in this milestone. | Sena Mumcu| 06.12.2022 |
 | 9 |  Overall description of responsibilities that are assigned to each member and a Summary of work performed by each team member (in tabular format) | Everyone|  06.12.2022 |
 | 10 | Presenting two artist friends for the demo | Sena Mumcu & Serdar Akol |  06.12.2022 |
