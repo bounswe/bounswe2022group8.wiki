@@ -367,7 +367,7 @@ standards](https://www.w3.org/standards/).
     <summary> 2.8. Capacity </summary>
 
 * 2.8.1. Each photo uploaded by a registered user, for an art item shall not exceed 10 MB in size.
-* 2.8.2. At most 12 photos can be uploaded per art item.
+* 2.8.2. One photo can be uploaded per art item.
 
 </details>
 
