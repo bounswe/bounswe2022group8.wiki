@@ -69,6 +69,60 @@
 
 </details>
 
+<details>
+    <summary> Week 6 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour 15 minutes  |  review   |  Reviewed the Swagger PR. [feature/BE-14](https://github.com/bounswe/bounswe2022group8/pull/245) |
+|   5 hours      |  research/coding   |  Researched for and coded the Reset Password APIs. Researched for sending automated emails through the app. Tested through the terminal. |
+|   20 minutes      |  review   |  Reviewed the hotfix PR. [hotfix/BE-14](https://github.com/bounswe/bounswe2022group8/pull/255)  |
+|   5 hours      |  research/coding   |  Researched alternative ways for Reset Password APIs (django-otp), implemented password update API.  |
+|   4 hours      |  research/coding   |  Updated comment model using django-mptt. Implemented Comment APIs .  |
+|   1 hour      |  coding/documentation   |  Added swagger documentaton for comment APIs.  |
+
+</details>
+
+<details>
+    <summary> Week 7 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  2.5 hours   |  coding   |  Updated comment get APIs to not require login.  |
+
+</details>
+
+<details>
+    <summary> Week 8 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1h+ hour   |  coding   |  Configured production email settings, solved merge conflicts and and merged.  |
+|  6.5 hours   |  devops/coding   |  Created Github Workflow for building and pushing docker images to Github Packages.  |
+|  2 hours   |  research   |  Researched annotation.  |
+
+</details>
+
+<details>
+    <summary> Week 9 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  1 hour   |  review   |  Reviewed,fixed account deletion API PR.  |
+|  1 hour   |  research   |  Researched annotation.  |
+|  0.5 hour   |  research/upkeep   |  Investigated frontend code to add quasi-static content for milestone demo.  |
+
+</details>
+<details>
+    <summary> Week 10 </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  2 hours   |  documentation   |  Wrote executive summary for milestone2 report.  |
+|  1.5 hours   |  documentation   |  Wrote this list. Not even done gotta add links.  |
+
+</details>
+
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
