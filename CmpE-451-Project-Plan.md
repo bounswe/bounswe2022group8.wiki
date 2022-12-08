@@ -1,1 +1,2 @@
-* Here you can find an outline of the [project plan](https://github.com/bounswe/bounswe2022group8/files/9944229/ProjectPlan_v3.pdf) for CmpE 451.
+* Here you can find an outline of the [project plan](https://github.com/bounswe/bounswe2022group8/files/10186630/ProjectPlan_v4.pdf) for CmpE 451.
+
