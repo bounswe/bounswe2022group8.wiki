@@ -78,6 +78,7 @@
 * [Week4 - Meeting #4 (25.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-4--Meeting-Notes-4)
 * [Week5 - Meeting #5 (02.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-5-Meeting-Notes-5)
 * [Week9 - Meeting #6 (29.11.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%236-(29.11.2022))
+* [Week10 - Meeting #7 (07.12.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-10-Meeting-%237-(07.12.2022))
 
 ### Frontend Meetings
 * [Week 3- FE Meeting #1 (18.10.2022)](https://github.com/bounswe/bounswe2022group8/wiki/Week-3-Frontend-Meeting-Notes-1)
