@@ -106,9 +106,9 @@
 
 |  Task Type   | Task Description |  Time Spent    |Related Link(s) |
  |  :----:        |  :----:   |  :----: |  :----: |
- |  Planning |  Attended [Week 9 Meeting #6]().   |  2 hours  |  |
+ |  Planning |  Attended [Week 9 Meeting #6](https://github.com/bounswe/bounswe2022group8/wiki/Week-9-Meeting-%236-(29.11.2022)).   |  2 hours  |  |
  |  Implementation |  Added an extension to generate class diagram of our Django models. |  15 minutes  | [#293](https://github.com/bounswe/bounswe2022group8/issues/293), [PR](https://github.com/bounswe/bounswe2022group8/pull/294)|
- |  Review |  Reviewed CI/CD pr, tested the Github packages and our docker-compose file. |  30 minutes  | [#209](https://github.com/bounswe/bounswe2022group8/issues/209), [PR](https://github.com/bounswe/bounswe2022group8/pull/215)|
+ |  Review |  Reviewed CI/CD PR, tested the Github packages and our docker-compose file. |  30 minutes  | [#209](https://github.com/bounswe/bounswe2022group8/issues/209), [PR](https://github.com/bounswe/bounswe2022group8/pull/215)|
  |  Implementation | Upon requests, updated the profile related GET APIs to return number of followers/followings. |  30 minutes  | [PR](https://github.com/bounswe/bounswe2022group8/pull/291)|
 
 </details>
@@ -118,6 +118,23 @@
 
 |  Task Type   | Task Description |  Time Spent    |Related Link(s) |
  |  :----:        |  :----:   |  :----: |  :----: |
+ |  Meeting - BE |  Attended Week 9 BE Meeting.   |  2 hours  |  [Week 9 BE Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-9--BE-Meeting-%234-(29.11.2022))|
+ |  Implementation |  Added an extension to generate class diagram of our Django models. |  15 minutes  | [#293](https://github.com/bounswe/bounswe2022group8/issues/293), [PR](https://github.com/bounswe/bounswe2022group8/pull/294)|
+|  Implementation | Upon requests, updated the profile related GET APIs to return number of followers/followings. |  30 minutes  | [PR](https://github.com/bounswe/bounswe2022group8/pull/291)|
+  |  Documentation | Updated our class diagram. |  30 minutes | [#303](https://github.com/bounswe/bounswe2022group8/issues/303)|
+  |  Documentation | Created necessary folders for the Milestone II. <br> Separated the markdown file into sections and filled up the `API` section. |  1 hour | [#295](https://github.com/bounswe/bounswe2022group8/issues/295)|
+  |  Implementation | Updated existing APIs and serializers to return requested information to frontend and mobile. | 30 minutes | [#321](https://github.com/bounswe/bounswe2022group8/issues/321), [PR](https://github.com/bounswe/bounswe2022group8/pull/320)|
+   |  Review | Reviewed a PR related to like/unlike APIs. |  ? |  [PR](https://github.com/bounswe/bounswe2022group8/pull/315)|
+  |  Documentation |Create a tag for the second pre-release. |  15 minutes | [#335](https://github.com/bounswe/bounswe2022group8/issues/335)|
+</details>
+<details>
+    
+<summary> Week 10 (07.12.22 - 14.12.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+ |  Meeting - BE |  Attended Week 9 BE Meeting.   |  2 hours  |  [Week 9 BE Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-9--BE-Meeting-%234-(29.11.2022))|
+| Implementation | Implemenation of Exhibition related APIs along with minor fixes on existing features. | ~6 hours | [#343](https://github.com/bounswe/bounswe2022group8/issues/343), [PR](https://github.com/bounswe/bounswe2022group8/pull/344) |
 
 </details>
 
