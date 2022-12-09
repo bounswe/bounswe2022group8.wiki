@@ -75,10 +75,10 @@
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
 |  1 hour 15 minutes  |  review   |  Reviewed the Swagger PR. [feature/BE-14](https://github.com/bounswe/bounswe2022group8/pull/245) |
-|   5 hours      |  research/coding   |  Researched for and coded the Reset Password APIs. Researched for sending automated emails through the app. Tested through the terminal. |
+|   5 hours      |  research/coding   |  Researched for and coded the Reset Password APIs. Researched for sending automated emails through the app. Tested through the terminal. [PR:Feature/be 19 ](https://github.com/bounswe/bounswe2022group8/pull/259), [Issue:#254](https://github.com/bounswe/bounswe2022group8/issues/254) |
 |   20 minutes      |  review   |  Reviewed the hotfix PR. [hotfix/BE-14](https://github.com/bounswe/bounswe2022group8/pull/255)  |
-|   5 hours      |  research/coding   |  Researched alternative ways for Reset Password APIs (django-otp), implemented password update API.  |
-|   4 hours      |  research/coding   |  Updated comment model using django-mptt. Implemented Comment APIs .  |
+|   5 hours      |  research/coding   |  Researched alternative ways for Reset Password APIs (django-otp), implemented password update API. [PR:Feature/be 19 ](https://github.com/bounswe/bounswe2022group8/pull/259)  |
+|   4 hours      |  research/coding   |  Updated comment model using django-mptt. Implemented Comment APIs. [PR:Feature/be 20](https://github.com/bounswe/bounswe2022group8/pull/262), [Issue:#261](https://github.com/bounswe/bounswe2022group8/issues/261)  |
 |   1 hour      |  coding/documentation   |  Added swagger documentaton for comment APIs.  |
 
 </details>
@@ -88,7 +88,7 @@
 
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
-|  2.5 hours   |  coding   |  Updated comment get APIs to not require login.  |
+|  2.5 hours   |  coding   |  Updated comment get APIs to not require login.  [related comment](https://github.com/bounswe/bounswe2022group8/pull/262#issuecomment-1318972368) |
 
 </details>
 
@@ -97,8 +97,8 @@
 
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
-|  1h+ hour   |  coding   |  Configured production email settings, solved merge conflicts and and merged.  |
-|  6.5 hours   |  devops/coding   |  Created Github Workflow for building and pushing docker images to Github Packages.  |
+|  1h+ hour   |  coding   |  Configured production email settings, solved merge conflicts and and merged. [related comment](https://github.com/bounswe/bounswe2022group8/pull/259#issuecomment-1319093869)  |
+|  6.5 hours   |  devops/coding   |  Created Github Workflow for building and pushing docker images to Github Packages. [PR:Feature/BE11](https://github.com/bounswe/bounswe2022group8/pull/215), [issue](https://github.com/bounswe/bounswe2022group8/issues/209) |
 |  2 hours   |  research   |  Researched annotation.  |
 
 </details>
@@ -108,7 +108,7 @@
 
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
-|  1 hour   |  review   |  Reviewed,fixed account deletion API PR.  |
+|  1 hour   |  review   |  Reviewed,fixed account deletion API PR. [PR:feature/BE-27 Account deletion API](https://github.com/bounswe/bounswe2022group8/pull/319)  |
 |  1 hour   |  research   |  Researched annotation.  |
 |  0.5 hour   |  research/upkeep   |  Investigated frontend code to add quasi-static content for milestone demo.  |
 
@@ -118,8 +118,8 @@
 
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
-|  2 hours   |  documentation   |  Wrote executive summary for milestone2 report.  |
-|  1.5 hours   |  documentation   |  Wrote this list. Not even done gotta add links.  |
+|  2 hours   |  documentation   |  Wrote executive summary for milestone2 report. [#295](https://github.com/bounswe/bounswe2022group8/issues/295) |
+|  2 hours   |  documentation   |  Wrote the timesheet.  |
 
 </details>
 
