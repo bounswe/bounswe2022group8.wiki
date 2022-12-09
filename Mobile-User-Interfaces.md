@@ -1,3 +1,5 @@
+* [Editing Profile](https://github.com/bounswe/bounswe2022group8/blob/master/App/mobile/lib/settings_page.dart)
+
 ![WhatsApp Image 2022-12-08 at 17 02 24 (1)](https://user-images.githubusercontent.com/63647591/206468755-0e058571-7d0e-429f-89ed-99805534b118.jpeg)
 
 * [Art Item Page Code](https://github.com/bounswe/bounswe2022group8/blob/master/App/mobile/lib/artitem_page.dart)
@@ -24,10 +26,12 @@
 
 ![WhatsApp Image 2022-12-08 at 17 02 22 (1)](https://user-images.githubusercontent.com/63647591/206469155-4dd0b650-80de-4a0a-af7e-deea3cd879da.jpeg)
 
-10
+* [Uploading an art item](https://github.com/bounswe/bounswe2022group8/blob/master/App/mobile/lib/art_item_upload.dart)
 
 ![WhatsApp Image 2022-12-08 at 17 02 23](https://user-images.githubusercontent.com/63647591/206470476-c5052cae-bae4-42e4-af34-96adc1dfbaf9.jpeg)
-11
+
+* [Changing Password](https://github.com/bounswe/bounswe2022group8/blob/master/App/mobile/lib/change_password.dart)
+
 ![WhatsApp Image 2022-12-08 at 17 02 24 (2)](https://user-images.githubusercontent.com/63647591/206470543-919bc932-28e3-484d-88ab-d229083fc049.jpeg)
 
 * [Confirm Password Page Code](https://github.com/bounswe/bounswe2022group8/blob/master/App/mobile/lib/confirm_password.dart)
