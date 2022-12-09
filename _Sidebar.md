@@ -1,4 +1,4 @@
-## [Home](https://github.com/bounswe/bounswe2022group8/wiki) 🏠 
+## [Home](https://github.com/bounswe/bounswe2022group8/wiki/Welcome-to-CmpE-352-451---Group-8-Wiki!) 🏠 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group8/wiki/Communication-Plan)
 * [Markdown Guide](https://github.com/bounswe/bounswe2022group8/wiki/Markdown-Guide)
 * [Work Summary](https://github.com/bounswe/bounswe2022group8/wiki/Work-Summary-by-Each-Member)
