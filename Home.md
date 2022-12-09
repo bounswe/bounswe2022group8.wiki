@@ -1,7 +1,7 @@
 <img src="https://github.com/bounswe/bounswe2022group8/blob/master/App/artopia.jpg" width="400"/>
 
 # artopia
-We are developing an online art community platform where users can share their art items, comment and discuss about them and make exhibitions solo or collaboratively. Our motivation is to provide both collaborative and single user activity. More details can be found here: [Art Community Platform Project](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
+Welcome to CmpE 352/451 Group 8 Wiki! We are developing an online art community platform called "artopia" where users can share their art items, comment and discuss about them and make exhibitions solo or collaboratively. Our motivation is to provide both collaborative and single user activity. More details can be found here: [Art Community Platform Project](https://github.com/bounswe/bounswe2022group8/blob/master/Project3-ACP.pdf)
 
 ## Who We Are 🎒
 We are Computer Engineering students in Boğaziçi University who are taking CMPE 352 course in Spring 2022 semester and are planning to take its follow-up course CMPE 451 in Fall 2022. This repository is expected to be composed of the Goup 8's work in [Cmpe 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [Cmpe 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451).
