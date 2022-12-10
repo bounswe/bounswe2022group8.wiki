@@ -9,7 +9,6 @@
 - [x] Sena Mumcu
 - [x] Karahan Sarıtaş
 - [x] Elif Bayraktar
-- [x] Metehan Dündar
 - [ ] Serdar Akol
 
 # Agenda
