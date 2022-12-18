@@ -23,7 +23,7 @@
 | 2 | Developing API endpoints for bidding system | Elif Bayraktar | 25.12.2022 @23.59|
 | 3 | Improvement on the artitem type system (switching to class structure) | Elif Bayraktar | 25.12.2022 @23.59|
 | 4 | Developing API endpoints for recommendation system | Elif Bayraktar | 25.12.2022 @23.59
-| 5 | Implementation of verification system | Elif Bayraktar | 25.12.2022 @23.59|
+| 5 | Implementation of verification and level systems | Elif Bayraktar | 25.12.2022 @23.59|
 | 6 | Developing API endpoints for copyright | Serdar Akol| 25.12.2022 @23.59|
 | 7 | Developing API endpoints for ticket system | Serdar Akol| 25.12.2022 @23.59|
 
