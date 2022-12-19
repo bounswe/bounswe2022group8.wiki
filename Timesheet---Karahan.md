@@ -134,7 +134,24 @@
 |  Task Type   | Task Description |  Time Spent    |Related Link(s) |
  |  :----:        |  :----:   |  :----: |  :----: |
  |  Meeting - BE |  Attended Week 9 BE Meeting.   |  2 hours  |  [Week 9 BE Meeting](https://github.com/bounswe/bounswe2022group8/wiki/Week-9--BE-Meeting-%234-(29.11.2022))|
-| Implementation | Implemenation of Exhibition related APIs along with minor fixes on existing features. | ~6 hours | [#343](https://github.com/bounswe/bounswe2022group8/issues/343), [PR](https://github.com/bounswe/bounswe2022group8/pull/344) |
+| Implementation | Implementation of Exhibition related APIs along with minor fixes on existing features. | ~6 hours | [#343](https://github.com/bounswe/bounswe2022group8/issues/343), [PR](https://github.com/bounswe/bounswe2022group8/pull/344) |
+
+</details>
+<details>
+    
+<summary>  Week 11 (15.12.22 - 14.12.22) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
+
+
+</details>
+<details>
+    
+<summary> Week 12 (27.12.22 - 03.01.23) </summary>
+
+|  Task Type   | Task Description |  Time Spent    |Related Link(s) |
+ |  :----:        |  :----:   |  :----: |  :----: |
 
 </details>
 
