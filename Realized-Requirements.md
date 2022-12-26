@@ -155,11 +155,12 @@ gallery or uploading a new art item.
 * **1.2.3.7.** The platform shall recommend different art items based on the activity history and the interests of the registered user, and the popularity of art items. Recommended art items shall be displayed on the discover of the registered user.
 * **1.2.3.8.** The platform shall recommend different users based on the activity history and the interests of the registered user along with popularity of the recommended user. Recommended users shall be displayed on the discover page of the registered user.
 * **1.2.3.9.** The platform shall decide on the interests of the user, based on interaction of the user in specific categories.
-* **1.2.3.8.** The platform shall decide on the interaction of the user with a specific category, based on number of viewed, liked and shared art items in that category.
-* **1.2.3.8.** The platform shall decide on the popularity of the art items based on the number of views and likes of the art item.
-* **1.2.3.8.** The platform shall also take into account the creation date of the art item, to apply aging when calculating popularity.
-* **1.2.3.8.** 
-* **1.2.3.8.** 
+* **1.2.3.10.** The platform shall decide on the interaction of the user with a specific category, based on number of viewed, liked and shared art items in that category.
+* **1.2.3.11.** The platform shall decide on the popularity of the art items based on the number of views and likes of the art item.
+* **1.2.3.12.** The platform shall also take into account the creation date of the art item, to apply aging when calculating popularity.
+* **1.2.3.13.** The platform shall decide on the popularity of exhibitions based on the number of views.
+* **1.2.3.14.** The platform shall also take into account the creation date of the exhibition, to apply aging when calculating popularity.
+* **1.2.3.15.** The platform shall decide on user's popularity based on nuumber of views their profile page has, number of art items and exhibitions they create.
 
 </details>
 
@@ -167,40 +168,25 @@ gallery or uploading a new art item.
 <summary> 1.2.4. Bidding System </summary>
 
 * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
-* 1.2.4.2. The system shall provide the regisered(level 1) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
-* 1.2.4.3. The system shall automatically close item to sale, when the deadline specified by the seller (active user) is reached.
-* 1.2.4.4. The system shall provide registered users the opportunity to open item for sale, in the item addition stage.
+* **1.2.4.2.** The system shall provide the regisered(level 1) users the option to open their (unsold) items for sale; by specifying minimum price.
+_* 1.2.4.4. The system shall provide registered users the opportunity to open item for sale, in the item addition stage._
 * 1.2.4.5. Registered users shall be able to receive offers for their art items that are open for sale.
-* 1.2.4.6. Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
-* 1.2.4.7. Provided that their notifications are on, registered users that have bid on a specific item, shall receive notifications, whenever that item receives an offer.
+_* **1.2.4.6.** The owner shall receive a popup message whenever they visit their profile page and there is a new offer for one of their art items._
 * 1.2.4.8. The system shall provide the registered user with the opportunity to either accept or decline an offer for their art item.
 * 1.2.4.9. In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
 * 1.2.4.10. Registered users shall have the option to bid (make an offer) on art items, via specifying amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
-* 1.2.4.11. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
-* 1.2.4.12. In case of a conflict, the system shall provide both parties of the sale (seller and the bidder), with the ability to submit a ticket to a moderator specifying the problem.
-* 1.2.4.13. A moderator shall be able to receive tickets about sale conflicts.
 * 1.2.4.14. The system should keep records of all the bids on an item.
-* 1.2.4.15. The system should provide the seller with the ability to view a list of previous bids on a specific art item that is (or was) on sale, with sorting options according to date and price.
-* 1.2.4.16. The system shall provide sellers (registered user), with the ability to change the deadline and the minimum price for an art item that is for sale.
-* 1.2.4.17. The system should provide the seller and the buyer, a medium of communication via private messages (1.1.4.10).
+* **1.2.4.15.** The system should provide the seller with the ability to view a list of previous bids on a specific art item that is (or was) on sale, with sorting options according to date.
+* **1.2.4.16.** The system shall provide sellers (registered user), with the ability to change the minimum price for an art item that is for sale.
+* **1.2.4.17.** The system should provide the seller and the buyer, a medium of communication via comments.
 * 1.2.4.18. The transaction should take place out of the system as specified in the glossary and with the help of communication channels provided by the system (1.2.4.17). 
 </details>
 
-<details>
-<summary> 1.2.5. Verification </summary> 
-
-* 1.2.5.1. _Popularity_ shall be measured according to the number of followers they have, number of copyrighted items, number of partaken art exhibitions and number of comments on their art item.
-* 1.2.5.2. Active users shall be able to apply for an account verification.
-* 1.2.5.3. Moderators shall be responsible for account verification requests. They shall accept the requests if the _popularity_ criteria is satisfied, otherwise they shall reject.  
-
-
-</details>
 
 <details>
 <summary> 1.2.6. Location </summary> 
 
-* 1.2.6.1. The system shall be able to keep a record of users' locations when they share by using geotagging.
-* 1.2.6.2. The system should be able to keep and process users' location history.
+_* **1.2.6.1.** The system shall be able to keep a record of offline exhibitions' locations when they share by using geotagging._
 </details>
 
 <details>
@@ -213,11 +199,11 @@ gallery or uploading a new art item.
 <summary>  1.2.8. Level System </summary>
 
 * 1.2.8.1. System shall provide a level-based system to users according to their _interaction_ with the community.
-* 1.2.8.2. System shall measure the interaction of a user based on the _number of art items_ shared by the user and _number of comments_ made by him.
+* **1.2.8.2.** System shall measure the interaction of a user based on the _number of art items_ shared by the user, _number of comments_ made by them and the nmuber of profile and art item pages they visit.
 * 1.2.8.3. Users shall obtain extra abilities according to their level (available actions are listed below, please refer to the related requirements articles for details)
-  * 1.2.8.3.1. Level 0, guest user, shall search and view comments, art items, and user profiles. 
-  * 1.2.8.3.2. Level 1, registered user, shall comment, post an art item, follow, like, send a private message, delete his/her art item, attend exhibition, hold exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item, demand verification and edit profile in addition to actions of guest user. 
-  * 1.2.8.3.3. Level 2, active user, shall add new custom tags, get copyright for art items, sell art items and submit a ticket to the system regarding a copyright issue in addition to actions of registered user.
+  * **1.2.8.3.1.** Level 0, guest user, shall view comments, art items, and user profiles. 
+  * **1.2.8.3.2.** Level 1, registered user, shall comment, post an art item, follow, like,  delete his/her art item, attend exhibition, hold exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item and edit profile in addition to actions of guest user. 
+  * **1.2.8.3.3.** Level 2, active user, shall add new custom tags, sell art items in addition to actions of registered user.
 
 </details>
 
@@ -233,8 +219,8 @@ gallery or uploading a new art item.
 <details>
     <summary> 2.2. Performance</summary>
     
-* 2.2.1. The system shall respond to requests within 2 seconds.
-* 2.2.2. The system should support up to 5000 requests per second.
+_* 2.2.1. The system shall respond to requests within 2 seconds._
+_* 2.2.2. The system should support up to 5000 requests per second._
 
 </details>
 <details>
@@ -244,36 +230,34 @@ gallery or uploading a new art item.
 * 2.3.2. The system shall be compatible with popular Android Platforms and popular web platforms.
 * 2.3.3. The systems UI shall be accessible by any user regardless of any disability.
    * 2.3.3.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
-   * 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy.
+_   * 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy._
    * 2.3.3.3. The interface should resize itself automatically according to the screen size of users' devices.
-   * 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness.
+_   * 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness._
 
 </details>
 <details>
     <summary> 2.4. Availability</summary>
 
 * 2.4.1. The project shall be available in English. 
-* 2.4.2. The project shall support Chrome, Safari, Firefox browsers.
+_* 2.4.2. The project shall support Chrome, Safari, Firefox browsers._
 * 2.4.3. The mobile application shall be available for Android KitKat and later (99.4%).
-* 2.4.4. The system shall have 99% of uptime.
-* 2.4.5. In the case of an unexpected error, the system should recover in under 1 hour.
+_* 2.4.4. The system shall have 99% of uptime._
+_* 2.4.5. In the case of an unexpected error, the system should recover in under 1 hour._
 
 </details>
 <details>
     <summary> 2.5. Privacy</summary>
 
 * 2.5.1. The project shall follow the rules defined by GDPR/KVKK.
-* 2.5.2. The system shall secure the private data of users, such as their contact information, according to the law of the protection of personal data.
-* 2.5.3. The copyright of artwork published should be protected. 
+_* 2.5.2. The system shall secure the private data of users, such as their contact information, according to the law of the protection of personal data._
 </details>
 <details>
     <summary> 2.6. Security</summary>
 
 * 2.6.1. User passwords shall be at least 10 characters long and cannot consist entirely of letters.
 * 2.6.2. User passwords shall be stored in a database using PBKDF2 algorithm with a SHA256 hash.
-* 2.6.3. The system shall run frequent and regular backups.
-* 2.6.4. The system should be secure against malicious attacks. 
-* 2.6.5. The website shall be able to work with up to date softwares.
+_* 2.6.4. The system should be secure against malicious attacks. _
+_* 2.6.5. The website shall be able to work with up to date softwares._
 </details>
 
 <details>
