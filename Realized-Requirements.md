@@ -1,7 +1,7 @@
 # Table of Contents
-* [Glossary](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#glossary)
-* [1. Functional Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#1-functional-requirements)
-     * [1.1 User Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#11-user-requirements)
+* [Glossary](https://github.com/bounswe/bounswe2022group8/wiki/Realized-Requirements#glossary)
+* [1. Functional Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Realized-Requirements#1-functional-requirements)
+     * [1.1 User Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Realized-Requirements#11-user-requirements)
        * 1.1.1. Registration/Login 
        * 1.1.2. Guest Users 
        * 1.1.3. Profile Management
@@ -9,7 +9,7 @@
        * 1.1.5. Copyright Infringement
        * 1.1.6. Exhibitions
        * 1.1.7. Annotations
-     * [1.2 System Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#12-system-requirements)
+     * [1.2 System Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Realized-Requirements#12-system-requirements)
        * 1.2.1. Notification
        * 1.2.2. Search
        * 1.2.3. Recommendation System
@@ -18,7 +18,7 @@
        * 1.2.6. Location
        * 1.2.7. Annotation
        * 1.2.8. Level System
-* [2. Non-Functional Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements#2-non-functional-requirements)
+* [2. Non-Functional Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Realized-Requirements#2-non-functional-requirements)
    * 2.1. Portability
    * 2.2. Performance
    * 2.3. Accessibility
