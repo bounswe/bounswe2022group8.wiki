@@ -29,9 +29,9 @@
    * 2.8. Capacity
 
 
-# Requirements
+## Requirements
 
-# 1. Functional Requirements
+### 1. Functional Requirements
  ### 1.1. User Requirements
    
 <details>
@@ -70,10 +70,10 @@
 * **1.1.3.2.** Registered users shall be able to see their personal attributes provided by the platform according to their activities.
      * **1.1.3.2.1.** Registered users shall be able to see their level based on their _interaction_ in the application. _Interaction_ shall be measured 
      according to the number of comments and shares they did on the platform in addition to number of user's visits to other art items and user profiles. 
-    _ * 1.1.3.2.2._ Registered users shall be able to see their _popularity_ in the application. _Popularity_ metrics are listed in (1.2.5.1).
+    * _1.1.3.2.2. Registered users shall be able to see their _popularity_ in the application. _Popularity_ metrics are listed in (1.2.5.1)_.
 * 1.1.3.3. Registered users shall be able to change settings on the profile.
 * 1.1.3.4. Active users shall be able to perform advanced operations on their profile page.
-     _* 1.1.3.4.1. Active users shall be able to create new tags for the art items._
+     * _1.1.3.4.1. Active users shall be able to create new tags for the art items._
 
 
 </details>
@@ -90,7 +90,7 @@
    * 1.1.4.3.5. Registered users shall be able to add a description to the art item they upload. 
 * 1.1.4.4. Registered users shall be able to like an art item. 
 * 1.1.4.5. Registered users shall be able to make comments on art items. 
-_* 1.1.4.7. Registered users shall be able to reply to a comment. Reply is also considered as a comment._ 
+* _1.1.4.7. Registered users shall be able to reply to a comment. Reply is also considered as a comment._ 
 * 1.1.4.9. Registered users shall be able to attend an online exhibition as an attendee.
 * 1.1.4.10. Registered users shall be able to mark themselves as attendee to an offline exhibition by giving their location.
 * 1.1.4.12. Registered users shall be able to bid on art items put for sale. (refer to 1.2.4.)
@@ -120,13 +120,19 @@ gallery or uploading a new art item.
 <details>
 <summary> 1.1.7. Annotations </summary>
 
-* 1.1.7.1. Registered users shall be able to annotate the text content with semantic tags, text or image. Text may be a URL that serves as a hyperlink.
-   * 1.1.7.1.1. Registered users shall be able to annotate content in the comments/replies. 
-   * 1.1.7.1.2 Registered users shall be able to annotate content in the descriptions of the art items.
-   * 1.1.7.1.3 Registered users shall be able to annotate content in the titles of the art items.
-   * 1.1.7.1.4. Registered users shall be able to annotate content in the descriptions of the online/offline exhibitions.
-   * 1.1.7.1.5. Registered users shall be able to annotate content in the titles of the online/offline exhibitions.
-
+* 1.1.7.1. _Registered users shall be able to annotate the text content with semantic tags, text or image. Text may be a URL that serves as a hyperlink._
+   * 1.1.7.1.2  Registered users shall be able to annotate content in the descriptions of the art items.
+   * 1.1.7.1.3  Registered users shall be able to annotate content in the titles of the art items.
+   * 1.1.7.1.6. Registered users shall be able to change the body of the text annotations they have.
+   * 1.1.7.1.7. Registered users shall be able to delete their annotations.
+   * 1.1.7.1.8. Registered users shall be able to view text annotations made by other users. 
+   * 1.1.7.1.9. Registered users shall be able to see by whom a text annotation is made.
+* 1.1.7.2. Registered users shall be able to annotate the art items with text using rectangular boxes. 
+   * 1.1.7.2.1. Registered users shall be able to change the body of the image annotations they have.
+   * 1.1.7.2.2. Registered users shall be able to delete their annotations.
+   * 1.1.7.2.3. Registered users shall be able to view image annotations made by other users.
+   * 1.1.7.2.4. Registered users shall be able to see by whom an image annotation is made.
+   * 1.1.7.2.5. Registered users shall be able to hide image annotations via a single button to view the art item clearly.
 
 </details>
 
@@ -136,12 +142,10 @@ gallery or uploading a new art item.
 <details>
 <summary> 1.2.2. Search </summary>
 
-* 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
-* 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
-* 1.2.2.3. The system shall support searching for users by their username.
-* 1.2.2.4. The system shall support searching for art items by their type.
-* 1.2.2.5. The system shall support searching for art items by their title.
-* 1.2.2.6. The system shall support searching for art items by their tags.
+* 1.2.2.3. The system shall support lexical search for users by their username, name and surname.
+* 1.2.2.4. The system shall support lexical search for art items by their title, description, owner's name, owner's surname, tag's name.
+* 1.2.2.5. The system shall support lexical search for offline exhibitions by their title and descriptions.
+* 1.2.2.6. The system shall support lexical search for online exhibitions by their title and descriptions.
 </details>
 
 <details>
@@ -152,15 +156,15 @@ gallery or uploading a new art item.
 * **1.2.3.3.** _Activity history_ also includes art items and profile pages viewed by the user.
 * **1.2.3.5.** The platform shall recommend physical exhibitions according to the user's activity and popularity of the exhibitions.
 * **1.2.3.6.** The platform shall recommend online exhibitions to the user, according to  user’s activity and popularity of the exhibitions.
-* **1.2.3.7.** The platform shall recommend different art items based on the activity history and the interests of the registered user, and the popularity of art items. Recommended art items shall be displayed on the discover of the registered user.
+* **1.2.3.7.** The platform shall recommend different art items based on the activity history and the interests of the registered user, and the popularity of art items. Recommended art items shall be displayed on the discover page of the registered user.
 * **1.2.3.8.** The platform shall recommend different users based on the activity history and the interests of the registered user along with popularity of the recommended user. Recommended users shall be displayed on the discover page of the registered user.
-* **1.2.3.9.** The platform shall decide on the interests of the user, based on interaction of the user in specific categories.
+* **1.2.3.9.** The platform shall decide on the interests of the user, based on interaction of the user with specific categories.
 * **1.2.3.10.** The platform shall decide on the interaction of the user with a specific category, based on number of viewed, liked and shared art items in that category.
 * **1.2.3.11.** The platform shall decide on the popularity of the art items based on the number of views and likes of the art item.
 * **1.2.3.12.** The platform shall also take into account the creation date of the art item, to apply aging when calculating popularity.
 * **1.2.3.13.** The platform shall decide on the popularity of exhibitions based on the number of views.
 * **1.2.3.14.** The platform shall also take into account the creation date of the exhibition, to apply aging when calculating popularity.
-* **1.2.3.15.** The platform shall decide on user's popularity based on nuumber of views their profile page has, number of art items and exhibitions they create.
+* **1.2.3.15.** The platform shall decide on user's popularity based on number of views their profile page has, number of art items and exhibitions they create.
 
 </details>
 
@@ -169,9 +173,9 @@ gallery or uploading a new art item.
 
 * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
 * **1.2.4.2.** The system shall provide the regisered(level 1) users the option to open their (unsold) items for sale; by specifying minimum price.
-_* 1.2.4.4. The system shall provide registered users the opportunity to open item for sale, in the item addition stage._
+* _1.2.4.4. The system shall provide registered users the opportunity to open item for sale, in the item addition stage._
 * 1.2.4.5. Registered users shall be able to receive offers for their art items that are open for sale.
-_* **1.2.4.6.** The owner shall receive a popup message whenever they visit their profile page and there is a new offer for one of their art items._
+ *_1.2.4.6. The owner shall receive a popup message whenever they visit their profile page and there is a new offer for one of their art items._
 * 1.2.4.8. The system shall provide the registered user with the opportunity to either accept or decline an offer for their art item.
 * 1.2.4.9. In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
 * 1.2.4.10. Registered users shall have the option to bid (make an offer) on art items, via specifying amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
@@ -186,7 +190,7 @@ _* **1.2.4.6.** The owner shall receive a popup message whenever they visit thei
 <details>
 <summary> 1.2.6. Location </summary> 
 
-_* **1.2.6.1.** The system shall be able to keep a record of offline exhibitions' locations when they share by using geotagging._
+* 1.2.6.3. The system should be able to keep and process location of the offline exhibition.
 </details>
 
 <details>
@@ -199,7 +203,7 @@ _* **1.2.6.1.** The system shall be able to keep a record of offline exhibitions
 <summary>  1.2.8. Level System </summary>
 
 * 1.2.8.1. System shall provide a level-based system to users according to their _interaction_ with the community.
-* **1.2.8.2.** System shall measure the interaction of a user based on the _number of art items_ shared by the user, _number of comments_ made by them and the nmuber of profile and art item pages they visit.
+* **1.2.8.2.** System shall measure the interaction of a user based on the _number of art items_ shared by the user, _number of comments_ made by them and the number of profile and art item pages they visit.
 * 1.2.8.3. Users shall obtain extra abilities according to their level (available actions are listed below, please refer to the related requirements articles for details)
   * **1.2.8.3.1.** Level 0, guest user, shall view comments, art items, and user profiles. 
   * **1.2.8.3.2.** Level 1, registered user, shall comment, post an art item, follow, like,  delete his/her art item, attend exhibition, hold exhibition, mark geographic location in exhibition, get recommendations based on activity, buy art item and edit profile in addition to actions of guest user. 
@@ -208,7 +212,7 @@ _* **1.2.6.1.** The system shall be able to keep a record of offline exhibitions
 </details>
 
 
-# 2. Non-Functional Requirements
+### 2. Non-Functional Requirements
 <details>
     <summary> 2.1. Portability</summary>
     
@@ -219,8 +223,8 @@ _* **1.2.6.1.** The system shall be able to keep a record of offline exhibitions
 <details>
     <summary> 2.2. Performance</summary>
     
-_* 2.2.1. The system shall respond to requests within 2 seconds._
-_* 2.2.2. The system should support up to 5000 requests per second._
+* _2.2.1. The system shall respond to requests within 2 seconds._
+* _2.2.2. The system should support up to 5000 requests per second._
 
 </details>
 <details>
@@ -230,34 +234,34 @@ _* 2.2.2. The system should support up to 5000 requests per second._
 * 2.3.2. The system shall be compatible with popular Android Platforms and popular web platforms.
 * 2.3.3. The systems UI shall be accessible by any user regardless of any disability.
    * 2.3.3.1. The interface of the system should have clear layouts with distinct buttons, menus, and calls to action.
-_   * 2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy._
+* _2.3.3.2. The interface should take maximum advantage of the available accessibility features such as leverage color, contrast, and visual hierarchy._
    * 2.3.3.3. The interface should resize itself automatically according to the screen size of users' devices.
-_   * 2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness._
+* _2.3.3.4. The interface should support accessibility options for colorblind users such as filters for different types of colorblindness._
 
 </details>
 <details>
     <summary> 2.4. Availability</summary>
 
 * 2.4.1. The project shall be available in English. 
-_* 2.4.2. The project shall support Chrome, Safari, Firefox browsers._
+* _2.4.2. The project shall support Chrome, Safari, Firefox browsers._
 * 2.4.3. The mobile application shall be available for Android KitKat and later (99.4%).
-_* 2.4.4. The system shall have 99% of uptime._
-_* 2.4.5. In the case of an unexpected error, the system should recover in under 1 hour._
+* _2.4.4. The system shall have 99% of uptime._
+* _2.4.5. In the case of an unexpected error, the system should recover in under 1 hour._
 
 </details>
 <details>
     <summary> 2.5. Privacy</summary>
 
 * 2.5.1. The project shall follow the rules defined by GDPR/KVKK.
-_* 2.5.2. The system shall secure the private data of users, such as their contact information, according to the law of the protection of personal data._
+* _2.5.2. The system shall secure the private data of users, such as their contact information, according to the law of the protection of personal data._
 </details>
 <details>
     <summary> 2.6. Security</summary>
 
 * 2.6.1. User passwords shall be at least 10 characters long and cannot consist entirely of letters.
 * 2.6.2. User passwords shall be stored in a database using PBKDF2 algorithm with a SHA256 hash.
-_* 2.6.4. The system should be secure against malicious attacks. _
-_* 2.6.5. The website shall be able to work with up to date softwares._
+* _2.6.4. The system should be secure against malicious attacks. _
+* _2.6.5. The website shall be able to work with up to date softwares._
 </details>
 
 <details>
@@ -275,10 +279,3 @@ standards](https://www.w3.org/standards/).
 * 2.8.2. One photo can be uploaded per art item.
 
 </details>
-
-
-
-
-
-
-
