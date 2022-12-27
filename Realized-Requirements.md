@@ -120,7 +120,7 @@ gallery or uploading a new art item.
 <details>
 <summary> 1.1.7. Annotations </summary>
 
-* 1.1.7.1. _Registered users shall be able to annotate the text content with semantic tags, text or image. Text may be a URL that serves as a hyperlink._
+* 1.1.7.1. _Registered users shall be able to annotate the text content with text or image. Text may be a URL that serves as a hyperlink._
    * 1.1.7.1.2  Registered users shall be able to annotate content in the descriptions of the art items.
    * 1.1.7.1.3  Registered users shall be able to annotate content in the titles of the art items.
    * 1.1.7.1.6. Registered users shall be able to change the body of the text annotations they have.
@@ -181,8 +181,7 @@ gallery or uploading a new art item.
 * 1.2.4.10. Registered users shall have the option to bid (make an offer) on art items, via specifying amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
 * 1.2.4.14. The system should keep records of all the bids on an item.
 * **1.2.4.15.** The system should provide the seller with the ability to view a list of previous bids on a specific art item that is (or was) on sale, with sorting options according to date.
-* **1.2.4.16.** The system shall provide sellers (registered user), with the ability to change the minimum price for an art item that is for sale.
-* **1.2.4.17.** The system should provide the seller and the buyer, a medium of communication via comments.
+* **1.2.4.16.** The system should provide the seller and the buyer, a medium of communication via comments.
 * 1.2.4.18. The transaction should take place out of the system as specified in the glossary and with the help of communication channels provided by the system (1.2.4.17). 
 </details>
 
