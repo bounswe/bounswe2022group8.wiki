@@ -167,7 +167,7 @@
 <details>
 <summary> 1.1.6. Exhibitions </summary>
 
-* 1.1.6.1. Registered users shall be able to organize online or physical exhibitions.
+* 1.1.6.1. Registered users shall be able to organize online or offline exhibitions.
     * 1.1.6.1.1. Exhibition organizers shall be able to add other users to the exhibition as collaborators.
     * 1.1.6.1.2. Exhibition organizers shall be able to add art items to the online exhibition either by adding an existing art item from their 
 gallery or uploading a new art item.
@@ -179,6 +179,7 @@ gallery or uploading a new art item.
 * 1.1.6.2. Registered users shall collaborate on an exhibition by accepting the invitation of exhibition organizers.
     * 1.1.6.2.1. Participants shall be able to add art items to the online exhibition either by adding an existing art item from their gallery or uploading a new art item.
     * 1.1.6.2.2. Each art item added by a collaborator must be approved by an organizer in order to be visible (properly included) in the exhibition.
+    * 1.1.6.2.3. In order to add someone as a collaborator, that user must be following the organizer.
 * 1.1.6.3. Registered users shall be able to attend an exhibition as an attendee. This type of involvement only grants viewing rights, no ability to make any changes.
     * 1.1.6.3.1. Attendees of a physical exhibition shall be able to share their geographical location using geotagging on the platform.
 
@@ -189,11 +190,20 @@ gallery or uploading a new art item.
 
 * 1.1.7.1. Registered users shall be able to annotate the text content with semantic tags, text or image. Text may be a URL that serves as a hyperlink.
    * 1.1.7.1.1. Registered users shall be able to annotate content in the comments/replies. 
-   * 1.1.7.1.2 Registered users shall be able to annotate content in the descriptions of the art items.
-   * 1.1.7.1.3 Registered users shall be able to annotate content in the titles of the art items.
+   * 1.1.7.1.2  Registered users shall be able to annotate content in the descriptions of the art items.
+   * 1.1.7.1.3  Registered users shall be able to annotate content in the titles of the art items.
    * 1.1.7.1.4. Registered users shall be able to annotate content in the descriptions of the online/offline exhibitions.
    * 1.1.7.1.5. Registered users shall be able to annotate content in the titles of the online/offline exhibitions.
-
+   * 1.1.7.1.6. Registered users shall be able to change the body of the text annotations they have.
+   * 1.1.7.1.7. Registered users shall be able to delete their annotations.
+   * 1.1.7.1.8. Registered users shall be able to view text annotations made by other users. 
+   * 1.1.7.1.9. Registered users shall be able to see when a text annotation is made by whom.
+* 1.1.7.2. Registered users shall be able to annotate the art items with text using rectangular boxes. 
+   * 1.1.7.2.1. Registered users shall be able to change the body of the image annotations they have.
+   * 1.1.7.2.2. Registered users shall be able to delete their annotations.
+   * 1.1.7.2.3. Registered users shall be able to view image annotations made by other users.
+   * 1.1.7.2.4. Registered users shall be able to see when an image annotation is made by whom.
+   * 1.1.7.2.5. Registered users shall be able to hide image annotations to view the art item clearly.
 
 </details>
 
@@ -222,10 +232,10 @@ gallery or uploading a new art item.
 
 * 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
 * 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
-* 1.2.2.3. The system shall support searching for users by their username.
-* 1.2.2.4. The system shall support searching for art items by their type.
-* 1.2.2.5. The system shall support searching for art items by their title.
-* 1.2.2.6. The system shall support searching for art items by their tags.
+* 1.2.2.3. The system shall support lexical search for users by their username, name and surname.
+* 1.2.2.4. The system shall support lexical search for art items by their title, description, owner's name, owner's surname, tag's name.
+* 1.2.2.5. The system shall support lexical search for offline exhibitions by their title and descriptions.
+* 1.2.2.6. The system shall support lexical search for online exhibitions by their title and descriptions.
 </details>
 
 <details>
@@ -280,6 +290,7 @@ gallery or uploading a new art item.
 
 * 1.2.6.1. The system shall be able to keep a record of users' locations when they share by using geotagging.
 * 1.2.6.2. The system should be able to keep and process users' location history.
+* 1.2.6.3. The system should be able to keep and process location of the offline exhibition.
 </details>
 
 <details>
