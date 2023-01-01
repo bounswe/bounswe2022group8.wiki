@@ -1,81 +1,71 @@
-# Verified User/Artist Scenario
-<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_WNg3DTtD-7UvFQ3fwc2LFDLhL5jKmwyOtBDLzDAVbiYiMXpf" width="350">  
+# Artist Scenario
+![gettyimages-138423973-612x612](https://user-images.githubusercontent.com/98259272/210168336-4695b7b6-4b45-41d5-b02c-edb304989164.jpg)
 
 ## Persona
-* Charles Perenyi is an ex art forger turned original artist.
-* He is known for producing indistinguishable reproductions of artwork by artists like van Gogh.
-* Although he had managed to make quite a fortune by selling his replicas in his day, he insists it was the thrill of conning people that he enjoyed the most.
-* But his greed got the best of him and he got caught selling his latest van Gogh.
-* Nowadays, he claims to create original work exclusively, which he displays and sells through our app.
-* Having to close his atelier/showroom to public due to pandemic, he says he found refuge in our app. 
-* With the help of the controversy surrounding him, he reaches masses through our app, which he never thought possible before.
+* Pam Beasly is a receptionist in Dunder Mifflin Paper Company Inc. 
+* She is interested in drawing and draws in her free time. 
+* She also enrolls in an art school.
+* She wants to be professional in art but doesn't have opportunity to do it. 
+* Her co-worker Jim Halpert discovers Artopia, where people can share her artworks with many people including professional artists and also can make money by selling artworks through this platform. He makes a surprise for her and signs up with her name.
+* By the support of Jim, Pam decides to share her artworks by online this platform.
+
 ## Story
-Being a verified account holder and a constant user of the app, he logs into his account and adds his newest work with detailed information. Then he receives an offer for one of his previous paintings, which he accepts.
+Being a registered user, she logs into her account and adds her newest work with detailed information. Then, she receives an offer for that art item, which she accepts.
+
 ## Preconditions
-* Perenyi already has an account.
-* He is an active user.
-* He has his notifications on.
+* Pam already has an account.
+
 ## Actions  
-**1.** Charles, who wants to leave his past behind and produce original works of art, opens the site he is already a verified member of and is once again enchanted by the beauty of the site's interface.
+**1.** Pam, who wants to leave his boring job behind and focus on original works of art, opens the site she is already a member of and is once again enchanted by the beauty of the site's interface.
+
+![pam1](https://user-images.githubusercontent.com/98259272/210168280-1243e96d-6b1f-46fd-bca3-68f6f15ecbf3.png)
+
+**2.** After logging into the system and navigating to her profile page, she immediately gets to work introducing her latest work of art to her followers. She clicks on "Upload" button on her profile page and starts describing her beautiful artwork. She uploads the item to the system. She enters the title, description, selects category and adds tags to make it easier for people to find her work. Finally, after describing her work with her own words she posts her item to the system.
+
+![pam2](https://user-images.githubusercontent.com/98259272/210168281-4035d6f2-ba0f-4b28-9388-765571209640.png)
+![pam3](https://user-images.githubusercontent.com/98259272/210168283-43a52633-0610-4f21-af31-95adeb953d5a.png)
+![pam4](https://user-images.githubusercontent.com/98259272/210168284-d246d8e8-3d73-460a-b0a4-71e10aadbcd7.png)
 
 
-![1](https://user-images.githubusercontent.com/73854258/159688699-85ea9cdb-c8c7-4bd9-bcdc-618411903bb6.png)
+**3.** She can view the art item just uploaded on her profile. By clicking on it, she goes to the art item page. She clicks on "Put On Sale" button under the art item image in order to get offers from other users. She enters a minimum price and clicks on "Send". Then, she waits for the offers.
 
-**2.** After logging into the system, he immediately gets to work introducing his latest work of art to his followers. He enters "Add Art Item" page and starts describing his beautiful artwork. He enters the title, adds tags to make it easier for people to find his work and fills the fields for the marketing part. Finally, after describing his work with his own words, he uploads the item to the system.
+![pam8](https://user-images.githubusercontent.com/98259272/210168288-90b472b4-f4fe-4ab0-b189-c4ca8ef5ae47.png)
+![pam5](https://user-images.githubusercontent.com/98259272/210168285-92fb06f7-04b8-4eea-b1c6-b7f798953909.png)
+![pam6](https://user-images.githubusercontent.com/98259272/210168286-aaf47c7e-9e98-444d-bd99-63c039fe4e00.png)
 
+**4.** While Pam is surfing on the Artopia, offers from other users are made for the item. Pam enters her profile again to go to the art item to see if any offers are made. There are 3 offers waiting for her answer.
 
-![Inked159691251-7528f454-abf8-4d09-96c1-36984995baae](https://user-images.githubusercontent.com/100690512/198893579-aec64ebc-8447-44a7-a5c9-255ec9da33c6.jpg)
+![pam7](https://user-images.githubusercontent.com/98259272/210168287-4cde601c-40a4-4b18-a8ec-b08771b2102d.png)
+![pam8](https://user-images.githubusercontent.com/98259272/210168288-90b472b4-f4fe-4ab0-b189-c4ca8ef5ae47.png)
+![pam9](https://user-images.githubusercontent.com/98259272/210168289-996dca3e-02ac-4dac-8bc6-72ebd2e17dc4.png)
 
+**5.** User with the username "worldsbestboss",who is also Pam's boss in Dunder Mifflin made the offer with the higher price than the others to her item! Also, left a comment on that art item.
 
-**3.** Since our beloved artist Charles requested copyright, his work is scanned in the system for copyright issues. Then, it is accepted and successfully added to the artist's collection.
+![pam10](https://user-images.githubusercontent.com/98259272/210168278-5f04e00c-3da1-401f-b8ea-7457b9b52544.png)
 
-
-![extra](https://user-images.githubusercontent.com/73854258/159714721-d9b00fca-256b-4a72-a3f4-b97e367f21d9.png)
-
-
-
-**4.** Charles, who has been scrolling from collection to collection on the site for a while, is startled by a notification that comes out of nowhere. Scarlett Johansson made an offer to his item! He immediately clicks on the notification. 
-
-
-![3](https://user-images.githubusercontent.com/73854258/159693260-2629a550-7417-4583-9791-a49075ebe138.png)
-
-
-**5.** Charles' unique work, Magical Smile of the Old Sun, was well liked by the people, and he could clearly see that on its offers page. Moreover, Miss Scarlett has just made an offer that he can't refuse, so he clicked on it to see the details of the offer.
-
-
-![159694968-6dcbf480-5d7a-4174-98dd-50f94c7b8765](https://user-images.githubusercontent.com/100690512/198893767-2d0fe8da-d468-4c3c-8419-a40945b5fa7e.png)
-
-
-**6.** After considering the details of the offer for a while, Charles succumbed to his love of English teachers and immediately accepted the offer.
-
-
-
-![159695418-0ef0bda1-0128-49ca-ac2c-0883bb941e4b](https://user-images.githubusercontent.com/100690512/198893861-70a8dfa4-4749-49bf-bf2c-8fcdcec570a3.png)
-
-
+**6.** Pam is touched by the comment of his boss and accepts his offer directly.
+![pam11](https://user-images.githubusercontent.com/98259272/210168294-d38897eb-b43d-42b9-a9f3-7e4e8a488c0b.png)
 
 ## Acceptance Criteria
-* He manages to log into his account. (**Requirement 1.1.1.2**)
-* User manages to add a new art item with his specific requirements such as being for sale. (**Requirement 1.2.4.4, Requirement 1.2.4.2, Requirement 1.2.4.1, Requirement 1.1.3.4.1.**)
-* He makes a copyright request during item addition. (**Requirement 1.1.5.1**)
-* He gets notification for the received offer.(**Requirement 1.2.4.6, Requirement 1.2.4.5, Requirement 1.1.3.3.1., Requirement 1.2.1.2.1.**)
-* He manages to accept the offer. (**Requirement 1.2.4.8, Requirement 1.2.4.9, Requirement 1.2.4.11**)
-* Users having bid on that painting receive a notification, to have a chance to raise the current offer. (**Requirement 1.2.4.7, Requirement 1.2.1.2.4., Requirement 1.1.3.3.1.**)
+* She manages to log into her account. (**Requirement 1.1.1.2.**)
+* User manages to upload a new art item with her specific requirements which are title, description, category and tags. (**Requirement 1.1.4.3.x.**)
+* After uploaded the art item, she puts on sale the item by providing minimum price. (**Requirement 1.2.4.2.**)
+* She views the comments of bidders if there are any and the offers under the art item image and manages to accept the offer. Status of artitem changes to SOLD. (**Requirement 1.2.4.5., Requirement 1.2.4.8., Requirement 1.2.4.9., Requirement 1.2.4.14., Requirement 1.2.4.15., Requirement 1.2.4.16.**)
+
 
 ### Requirements Mentioned Above
     * 1.1.1.2. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
-    * 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
-    * 1.2.4.2. The system shall provide the registered(level 1) users the option to open their (unsold) items for sale; by specifying minimum price and deadline.
-    * 1.2.4.4. The system shall provide registered users the opportunity to open item for sale, in the item addition stage.
+    * 1.1.4.3. Registered users shall be able to upload and share art items.
+    * 1.1.4.3.1. Registered users shall be able to specify the category of the art item they upload.
+    * 1.1.4.3.2. Registered users shall be able to add a title to the art item they upload.
+    * 1.1.4.3.3. Registered users shall be able to add tag(s) to the art item they upload.
+    * 1.1.4.3.4. Registered users shall be able to add a description to the art item they upload.
+    * 1.2.4.2. The system shall provide the regisered(level 1) users the option to open their (unsold) items for sale; by specifying minimum price.
     * 1.2.4.5. Registered users shall be able to receive offers for their art items that are open for sale.
-    * 1.2.4.6. Provided that the notifications are on, the owner shall receive a notification whenever they receive an offer for one of their art items.
-    * 1.2.4.7. Provided that their notifications are on, registered users that have bid on a specific item, shall receive notifications, whenever that item receives an offer.
     * 1.2.4.8. The system shall provide the registered user with the opportunity to either accept or decline an offer for their art item.
     * 1.2.4.9. In the case that an offer is accepted for an art item, the item's status shall be changed to sold by the system.
-    * 1.2.4.11. Provided that the notifications are on, a bidder shall receive a notification whenever one of their bids are rejected or accepted.
-    * 1.1.3.3.1. Registered users shall be able to mute or enable notifications.
-    * 1.1.3.4.1. Active users shall be able to create new tags for the art items.
-    * 1.1.5.1. Active users shall be able to demand copyright for an art item they created.
-    * 1.2.1.2.1. Seller shall be notified about offers they receive for the art items.
-    * 1.2.1.2.4. Users making an offer on an art item shall be notified when the art item receives a new offer.
+    * 1.2.4.14. The system should keep records of all the bids on an item.
+    * 1.2.4.15. The system should provide the seller with the ability to view a list of previous bids on a specific art item that is (or was) on sale, with sorting options according to date.
+    * 1.2.4.16. The system should provide the seller and the buyer, a medium of communication via comments.
+
  
