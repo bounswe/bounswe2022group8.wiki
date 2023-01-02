@@ -58,35 +58,21 @@ When the emulator is started, flutter run command automatically directs to the e
 
 ### Requirements
 
-Docker (available [here](https://docs.docker.com/get-docker/))
-
-The provided .env file of the backend.
-
-git (available [here](https://git-scm.com/downloads))
-
-docker-compose (available [here](https://docs.docker.com/compose/install/))
+* Docker (available [here](https://docs.docker.com/get-docker/))
+* The provided `.env` file of the backend.
+* git (available [here](https://git-scm.com/downloads))
+* docker-compose (available [here](https://docs.docker.com/compose/install/))
 
 ### Steps to Build and Run
 
-Run the following on the command line:
 
-Clone the repo if not cloned already
+* Clone the repo if not cloned already: `git clone https://github.com/bounswe//bounswe2022group8`
+* Navigate to the backend folder: `cd App/backend`.
+* Copy the provided `.env` file of the backend to the `backend/settings` directory.
+* As the next step, you should run the docker-compose.yml file with the following command: `docker-compose up -d --build`
+* To apply the migrations for backend server, open a shell in the web container and run the following command: `python manage.py migrate --settings=backend.settings.production`
+* To apply the migrations for backend server, open a shell in the web container and run the following command: `python manage.py migrate --settings=annotations.settings.production`
+* After performing these steps, backend server will be available at: http://localhost:8000/. Annotation server will be available at: http://localhost:7000/
+* Swagger documentations will be available at http://localhost:8000/api/v1/swagger/schema/ and http://localhost:7000/api/v1/swagger/schema/ respectively.
 
-`git clone https://github.com/bounswe//bounswe2022group8`
-
-`cd App/backend`
-
-Copy the provided .env file of the backend to the backend directory 
-
-As the next step, you should run the docker-compose.yml file with the following command
-
-`docker-compose up -d --build`
-
-Then apply the migrations using the following commands
-
-```
-python manage.py makemigrations --settings=backend.settings.production
-python manage.py migrate --settings=backend.settings.production
-```
-
-You can also refer to the README in the backend folder, see [here](https://github.com/bounswe/bounswe2022group8/tree/master/App/backend)
+For details, you can also refer to the README in the backend folder, see [here](https://github.com/bounswe/bounswe2022group8/tree/master/App/backend)
