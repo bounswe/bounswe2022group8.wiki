@@ -13,9 +13,9 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 1. Zeynep logs in to the platform on the mobile application by entering her username and password.
 2. Zeynep surfs on the home page to explore the platform.
 3. Zeynep clicks on the search bar, types "architecture" and clicks on the search icon.
-4. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the description the art item. 
-5. Zeynep clicks the comment button of the artwork to read the written comments.
-6. Zeynep sends a comment on the artwork and wondering what other users think of this art item.
+4. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the description of the art item. 
+5. Zeynep clicks on the comment button of the artwork to read the written comments.
+6. Zeynep sends a comment to the artwork and wondering what other users think of this art item.
 7. Zeynep realizes another user react on her comment about the art item and her view.
 
 # Acceptance Criteria
@@ -46,11 +46,11 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 <img width="318" alt="description" src="https://user-images.githubusercontent.com/83517793/210241977-281b2929-fb2f-49a6-9313-55040ea387a8.png">
 
 
-5. Zeynep clicks the comment button of the artwork to read the written comments.
+5. Zeynep clicks on the comment button of the artwork to read the written comments.
 <img width="318" alt="comment-1" src="https://user-images.githubusercontent.com/83517793/210243515-a1cd11dd-0123-4f53-9841-c8695f084eda.png">
 
 
-6. Zeynep sends a comment on the artwork and wondering what other users think of this art item. 
+6. Zeynep sends a comment to the artwork and wondering what other users think of this art item.
 <img width="318" alt="comment-2" src="https://user-images.githubusercontent.com/83517793/210243569-ea2e3f43-1f44-40e5-8554-517ee2c5b9a8.png">
 
 
