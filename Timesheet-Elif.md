@@ -123,6 +123,22 @@
 
 </details>
 
+
+<details>
+    <summary> Week 11+ </summary>
+
+| Hours spent | Task Type             | Task Description |
+|  :----:       |  :----:   |  :----: |
+|  6 hours   |  coding   |  Added user history as a separate app, created model, and signals, connected. |
+|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
+|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
+|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
+|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
+
+</details>
+
+
+
 ## CMPE 352
 <details>
     <summary> Week 1 </summary>
