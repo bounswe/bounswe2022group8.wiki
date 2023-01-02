@@ -78,5 +78,15 @@ Clone the repo if not cloned already
 
 Copy the provided .env file of the backend to the backend directory 
 
+As the next step, you should run the docker-compose.yml file with the following command
+
+`docker-compose up -d --build`
+
+Then apply the migrations using the following commands
+
+```
+python manage.py makemigrations --settings=backend.settings.production
+python manage.py migrate --settings=backend.settings.production
+```
 
 You can also refer to the README in the backend folder, see [here](https://github.com/bounswe/bounswe2022group8/tree/master/App/backend)
