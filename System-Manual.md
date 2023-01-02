@@ -77,3 +77,6 @@ Clone the repo if not cloned already
 `cd App/backend`
 
 Copy the provided .env file of the backend to the backend directory 
+
+
+You can also refer to the README in the backend folder, see [here](https://github.com/bounswe/bounswe2022group8/tree/master/App/backend)
