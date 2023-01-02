@@ -31,15 +31,13 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 
 # Mockup
 1. Zeynep logs in to the platform on the mobile application by entering her username and password.
-
 <img width="318" alt="login" src="https://user-images.githubusercontent.com/83517793/210241102-e55e4011-a697-4cfe-bf85-da92bb399df9.png">
 
 2. Zeynep surfs on the home page to explore the platform.
 <img width="318" alt="explore" src="https://user-images.githubusercontent.com/83517793/210241375-b0f6fe8c-e4bf-4c70-9d0c-cd0b915be588.png">
 
-
-3. Zeynep clicks on the search bar, types "cactus" and clicks on the search icon.
-<img width="165" alt="search1" src="https://user-images.githubusercontent.com/47912616/159567379-d40e4e65-9c7b-4535-83cc-03a438abce88.PNG">
+3. Zeynep clicks on the search bar, types "architecture" and clicks on the search icon.
+<img width="318" alt="search1" src="https://user-images.githubusercontent.com/83517793/210241719-557dd9c7-aee8-4e2a-b12c-ae66edcfdb76.png">
 
 
 4. On the search result, Zeynep selects the "#cactus" tag and surfs on the search result page of the tag.
