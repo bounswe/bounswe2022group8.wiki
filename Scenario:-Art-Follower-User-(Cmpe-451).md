@@ -33,23 +33,30 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 1. Zeynep logs in to the platform on the mobile application by entering her username and password.
 <img width="318" alt="login" src="https://user-images.githubusercontent.com/83517793/210241102-e55e4011-a697-4cfe-bf85-da92bb399df9.png">
 
+
 2. Zeynep surfs on the home page to explore the platform.
 <img width="318" alt="explore" src="https://user-images.githubusercontent.com/83517793/210241375-b0f6fe8c-e4bf-4c70-9d0c-cd0b915be588.png">
+
 
 3. Zeynep clicks on the search bar, types "architecture" and clicks on the search icon.
 <img width="318" alt="architecture-search" src="https://user-images.githubusercontent.com/83517793/210241719-557dd9c7-aee8-4e2a-b12c-ae66edcfdb76.png">
 
+
 4. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the description the art item. 
 <img width="318" alt="description" src="https://user-images.githubusercontent.com/83517793/210241977-281b2929-fb2f-49a6-9313-55040ea387a8.png">
+
 
 5. Zeynep clicks the comment button of the artwork to read the written comments.
 <img width="318" alt="comment-1" src="https://user-images.githubusercontent.com/83517793/210243515-a1cd11dd-0123-4f53-9841-c8695f084eda.png">
 
+
 6. Zeynep sends a comment on the artwork and wondering what other users think of this art item. 
 <img width="318" alt="comment-2" src="https://user-images.githubusercontent.com/83517793/210243569-ea2e3f43-1f44-40e5-8554-517ee2c5b9a8.png">
+
 
 7. Zeynep realizes another user react on her comment about the art item and her view.
 <img width="318" alt="comment-3" src="https://user-images.githubusercontent.com/83517793/210244537-c4ac4e23-0a0f-46b8-809b-a3ccf13869d3.png">
 
+
 8. Now, she is dreaming about to create and share her own artworks.
-<img width="285" alt="women-dreaming" src="https://user-images.githubusercontent.com/47912616/159568038-fb1b460c-2493-4fa3-8b46-171b2cd31e5f.png">
+<img width="318" alt="women-dreaming" src="https://user-images.githubusercontent.com/83517793/210245662-295be206-540c-41b7-8dbb-39d80c5578bf.png">
