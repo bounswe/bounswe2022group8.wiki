@@ -13,9 +13,9 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 1. Zeynep logs in to the platform on the mobile application by entering her email address and password.
 2. Zeynep surfs on the explore page of the platform.
 3. Zeynep clicks on the search, types "autumn" and clicks on the search icon.
-5. Zeynep clicks on one of the results and reading the written comments
+5. Zeynep clicks on one of the results and reading the written comments.
 6. Zeynep sends a comment on the artwork and wondering what other users think of this art item.
-6. Zeynep realizes another user react on her comment about the art item.
+6. Zeynep realizes another user react on her comment about the art item and her view.
 
 # Acceptance Criteria
 * 1.1.1.2. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
