@@ -64,6 +64,8 @@ The provided .env file of the backend.
 
 git (available [here](https://git-scm.com/downloads))
 
+docker-compose (available [here](https://docs.docker.com/compose/install/))
+
 ### Steps to Build and Run
 
 Run the following on the command line:
