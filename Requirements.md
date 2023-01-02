@@ -379,7 +379,7 @@ standards](https://www.w3.org/standards/). (Completed)
 <details>
     <summary> 2.8. Capacity </summary>
 
-* 2.8.1. Each photo uploaded by a registered user, for an art item shall not exceed 10 MB in size. (Completed)
+* 2.8.1. Each photo uploaded by a registered user, for an art item shall not exceed 10 MB in size. (Partially Completed, size limit for profile picture and compression on photos for web and mobile.)
 * 2.8.2. One photo can be uploaded per art item. (Completed)
 
 </details>
