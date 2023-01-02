@@ -12,7 +12,8 @@
     * [Cmpe 352 Project Plan](https://github.com/bounswe/bounswe2022group8/wiki/CmpE-352-Project-Plan)
     * [Cmpe 451 Project Plan](https://github.com/bounswe/bounswe2022group8/wiki/CmpE-451-Project-Plan)
 * Scenarios and Mockups
-    * [Art Follower](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User)
+    * [Art Follower (Cmpe 352)](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User)
+    * [Art Follower (Cmpe 451)](https://github.com/bounswe/bounswe2022group8/wiki/Scenario:-Art-Follower-User)
     * [Artist](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-2)
     * [Collaboration](https://github.com/bounswe/bounswe2022group8/wiki/Scenario-3)
 * [Requirements](https://github.com/bounswe/bounswe2022group8/wiki/Requirements)
