@@ -4,8 +4,7 @@
 * [v1.1.0](https://github.com/bounswe/bounswe2022group8/wiki/Class-Diagram): This is the final version of our class diagram after Milestone III in CmpE451. (2 January 2023)
 
 
-
-![Spring-2022-Group8-Class Diagram (1)](https://user-images.githubusercontent.com/44376034/210265072-662024d0-1cb3-473f-ac10-6ed607d94de5.png)
+![Spring-2022-Group8-Class Diagram](https://user-images.githubusercontent.com/44376034/210265751-b51a37f0-c2b2-48c1-8681-ead4766e5a35.png)
 
 
 You can open our diagram on Lucidchart from [here](https://lucid.app/lucidchart/0fa019db-5e53-4f30-931e-52a72f862d21/edit?viewport_loc=987%2C2181%2C5024%2C2336%2CHWEp-vi-RSFO&invitationId=inv_ba75c72b-869e-4e43-928f-7893169d29cd).
