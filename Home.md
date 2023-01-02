@@ -7,7 +7,7 @@ Welcome to CmpE 352/451 Group 8 Wiki! We are developing an online art community 
 We are Computer Engineering students in Boğaziçi University who are taking CMPE 352 course in Spring 2022 semester and are planning to take its follow-up course CMPE 451 in Fall 2022. This repository is expected to be composed of the Goup 8's work in [Cmpe 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [Cmpe 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451).
 
 ## Group Members 👨‍💻
-![Screenshot 2022-03-09 200748](https://user-images.githubusercontent.com/71488784/157839805-ce97b7ee-57a4-47dd-8f38-d0176a2354ff.jpg)
+![Screenshot 2022-03-09 200748](https://user-images.githubusercontent.com/83517793/210260468-d39c51fd-b9e2-4ec8-ab0c-e6dffef6350a.jpg)
 
 * [Sena Mumcu](https://github.com/bounswe/bounswe2022group8/wiki/Sena-Mumcu)
 * [Serdar Akol](https://github.com/bounswe/bounswe2022group8/wiki/Serdar-Akol)
