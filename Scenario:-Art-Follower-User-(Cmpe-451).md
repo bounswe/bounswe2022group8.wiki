@@ -10,7 +10,7 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 * Zeynep wants to send a comment on the artworks that she is interested in to interact with other art followers .
 
 # Actions
-1. Zeynep logs in to the platform on the mobile application by entering her email address and password.
+1. Zeynep logs in to the platform on the mobile application by entering her username and password.
 2. Zeynep surfs on the home page to explore the platform.
 3. Zeynep clicks on the search bar, types "architecture" and clicks on the search icon.
 4. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the description the art item. 
