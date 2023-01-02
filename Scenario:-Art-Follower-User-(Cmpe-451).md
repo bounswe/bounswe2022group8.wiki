@@ -37,16 +37,10 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 <img width="318" alt="explore" src="https://user-images.githubusercontent.com/83517793/210241375-b0f6fe8c-e4bf-4c70-9d0c-cd0b915be588.png">
 
 3. Zeynep clicks on the search bar, types "architecture" and clicks on the search icon.
-<img width="318" alt="search1" src="https://user-images.githubusercontent.com/83517793/210241719-557dd9c7-aee8-4e2a-b12c-ae66edcfdb76.png">
+<img width="318" alt="search" src="https://user-images.githubusercontent.com/83517793/210241719-557dd9c7-aee8-4e2a-b12c-ae66edcfdb76.png">
 
-
-4. On the search result, Zeynep selects the "#cactus" tag and surfs on the search result page of the tag.
-<img width="166" alt="search2" src="https://user-images.githubusercontent.com/47912616/159567407-84927395-f651-48a3-8290-c04e1f157ef4.PNG">
-
-
-5. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the comments and discussions about the art item. 
-<img width="167" alt="cactuse-search" src="https://user-images.githubusercontent.com/47912616/159567437-83275a36-5296-4435-b215-9363c84a12d1.PNG">
-
+4. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the description the art item. 
+<img width="318" alt="architecture-search" src="https://user-images.githubusercontent.com/83517793/210241977-281b2929-fb2f-49a6-9313-55040ea387a8.png">
 
 6. Zeynep clicks the name of one of the comments and goes to the user's profile. Here, she sees the artwork of the user. Zeynep follows the user.
 
