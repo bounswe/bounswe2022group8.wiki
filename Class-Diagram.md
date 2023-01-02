@@ -1,4 +1,4 @@
-## Class Diagram
+## Class Diagram Status Report
 * [v1.0.0](https://github.com/bounswe/bounswe2022group8/wiki/Class-Diagram/101a2f046c48ee3cd6707b4295cf0ece70e6373d): This is the final version of our class diagram from CmpE352. (15 April 2022)
 * [v1.0.1](https://github.com/bounswe/bounswe2022group8/wiki/Class-Diagram/7077104cf1bcc3d42be9310cf5c7f607a56c41bf): This is the updated version of our class diagram after Milestone II in CmpE451. (30 November 2022)
 * [v1.1.0](https://github.com/bounswe/bounswe2022group8/wiki/Class-Diagram): This is the final version of our class diagram after Milestone III in CmpE451. (2 January 2023)
