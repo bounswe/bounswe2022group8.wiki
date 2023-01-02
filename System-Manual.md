@@ -54,3 +54,24 @@ If you want to run on emulator, you can create and start and emulator by proceed
 
 When the emulator is started, flutter run command automatically directs to the emulator. Else you can select the emulator after you ran the mobile app.
 
+# Backend
+
+### Requirements
+
+Docker (available [here](https://docs.docker.com/get-docker/))
+
+The provided .env file of the backend.
+
+git (available [here](https://git-scm.com/downloads))
+
+### Steps to Build and Run
+
+Run the following on the command line:
+
+Clone the repo if not cloned already
+
+`git clone https://github.com/bounswe//bounswe2022group8`
+
+`cd App/backend`
+
+Copy the provided .env file of the backend to the backend directory 
