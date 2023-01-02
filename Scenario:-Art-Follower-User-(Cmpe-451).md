@@ -50,3 +50,6 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 
 7. Zeynep realizes another user react on her comment about the art item and her view.
 <img width="318" alt="comment-3" src="https://user-images.githubusercontent.com/83517793/210244537-c4ac4e23-0a0f-46b8-809b-a3ccf13869d3.png">
+
+8. Now, she is dreaming about to create and share her own artworks.
+<img width="285" alt="women-dreaming" src="https://user-images.githubusercontent.com/47912616/159568038-fb1b460c-2493-4fa3-8b46-171b2cd31e5f.png">
