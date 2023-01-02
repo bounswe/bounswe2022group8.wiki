@@ -32,7 +32,7 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 # Mockup
 1. Zeynep logs in to the platform on the mobile application by entering her email address and password.
 
-<img width="159" alt="login" src="https://user-images.githubusercontent.com/83517793/210241102-e55e4011-a697-4cfe-bf85-da92bb399df9.png">
+<img width="330" alt="login" src="https://user-images.githubusercontent.com/83517793/210241102-e55e4011-a697-4cfe-bf85-da92bb399df9.png">
 
 2. Zeynep surfs on the explore page of the platform.
 <img width="165" alt="explore" src="https://user-images.githubusercontent.com/47912616/159567310-537eb66d-8ec7-4168-baad-66a94bef8f20.PNG">
