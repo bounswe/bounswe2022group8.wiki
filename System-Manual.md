@@ -26,3 +26,31 @@ Copy the provided .env file of the frontend to the frontend directory (bounswe20
 After running these commands, the frontend will be available at: http://localhost. 
 
 You can also access the readme file at https://github.com/bounswe/bounswe2022group8/tree/master/App/frontend.
+
+# Mobile
+
+### Requirements
+Flutter (available [here](https://docs.flutter.dev/get-started/install))
+
+Android Studio (available [here](https://developer.android.com/studio))
+
+git (available [here](https://git-scm.com/downloads))
+
+### Steps to Build and Run
+
+Run the following on the command line:
+
+Clone the repo if not cloned already
+
+`git clone https://github.com/bounswe//bounswe2022group8`
+
+`cd App/mobile`
+
+`flutter run flutter run --dart-define=AWS_ACCESS_KEY_ID={Provided by our team}  --dart-define=AWS_SECRET_ACCESS_KEY={Provided by our team}`
+
+You can find the APK [here](https://drive.google.com/drive/folders/1NaEdDko7TS6xYg-C_MleVoO33yP-qhrz)
+
+If you want to run on emulator, you can create and start and emulator by proceeding this [steps](https://developer.android.com/studio/run/emulator)
+
+When the emulator is started, flutter run command automatically directs to the emulator. Else you can select the emulator after you ran the mobile app.
+
