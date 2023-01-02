@@ -130,12 +130,28 @@
 | Hours spent | Task Type             | Task Description |
 |  :----:       |  :----:   |  :----: |
 |  6 hours   |  coding   |  Added user history as a separate app, created model, and signals, connected. |
-|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
-|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
-|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
-|  1 hour 45 minutes   |  review   |  Reviewed PR BE-30.  |
+|  5 hours   |  review   |  Reviewed [PR BE-30](https://github.com/bounswe/bounswe2022group8/pull/354).  |
+|  2 hours   |  coding   |  Updated art item category, predefined choices.  |
+|  1 hour 30 minutes   |  research   |  Researched for recommendation system.  |
+|  4 hour 30 minutes   |  coding   |  Created level system.  |
+|  2 hours   |  coding   |  Created models for bidding system.  |
+|  4 hours   |  coding   |  APIs for the bidding system.  |
+|  4 hours   |  coding   |  Created APIs for updating art item sale status, list of newly bidded art items in profile page.  |
+|  12 hours   |  coding   |  Created recommendation system.  |
+|  30 minutes   |  review   |  Reviewed unittest PR.  |
+|  30 minutes   |  coding   |  Bugfix PR.  |
+|  8 hours   |  testing/coding/learning   |  Created tests for Recommendation and Bidding systems.  |
+|  8 hours   |  documentation   |  Reviewing updating requirements for release and milestone. Updating use case diagram, part of executive summary, personal reports.  |
+|  ?   |  planning   |  Took part in all of the backend and general meetings.  |
+|  ?   |  learning/planning   |  Attended all of the classes and PSs.  |
 
 </details>
+
+### My PRs
+
+
+
+### PR reviews
 
 
 
