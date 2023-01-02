@@ -11,12 +11,12 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 
 # Actions
 1. Zeynep logs in to the platform on the mobile application by entering her email address and password.
-2. Zeynep surfs on the explore page of the platform.
-3. Zeynep clicks on the search, types "architecture" and clicks on the search icon.
-5. Zeynep clicks on one of the results and reading the description.
+2. Zeynep surfs on the home page to explore the platform.
+3. Zeynep clicks on the search bar, types "architecture" and clicks on the search icon.
+4. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the description the art item. 
 5. Zeynep clicks the comment button of the artwork to read the written comments.
 6. Zeynep sends a comment on the artwork and wondering what other users think of this art item.
-6. Zeynep realizes another user react on her comment about the art item and her view.
+7. Zeynep realizes another user react on her comment about the art item and her view.
 
 # Acceptance Criteria
 * 1.1.1.1. Users shall be able to register to the application providing their e-mail, username and password.
@@ -42,26 +42,14 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 4. Zeynep clicks on one of the results, on the selected artwork page, Zeynep sees the description the art item. 
 <img width="318" alt="architecture-search" src="https://user-images.githubusercontent.com/83517793/210241977-281b2929-fb2f-49a6-9313-55040ea387a8.png">
 
-6. Zeynep clicks the name of one of the comments and goes to the user's profile. Here, she sees the artwork of the user. Zeynep follows the user.
+5. Zeynep clicks the comment button of the artwork to read the written comments.
+<img width="318" alt="architecture-search" src="https://user-images.githubusercontent.com/83517793/210243515-a1cd11dd-0123-4f53-9841-c8695f084eda.png">
 
-<img width="175" alt="comment-profile" src="https://user-images.githubusercontent.com/47912616/159567466-7be97f28-58ff-420d-a2fd-f597149b7795.PNG">
+6. Zeynep sends a comment on the artwork and wondering what other users think of this art item. 
+<img width="318" alt="architecture-search" src="https://user-images.githubusercontent.com/83517793/210243569-ea2e3f43-1f44-40e5-8554-517ee2c5b9a8.png">
 
-7. Zeynep clicks one of the art work and goes to the page of the art work.
-<img width="174" alt="art-item-frozen-memo" src="https://user-images.githubusercontent.com/47912616/159567621-ce55d9a0-b0dc-475b-9654-7ee27cc0aff5.PNG">
-
-
-8. Zeynep clicks on the "send a bid" button and on the new page she types an offer.
-<img width="172" alt="send-offer1" src="https://user-images.githubusercontent.com/47912616/159567649-8a7e33ac-d6ea-47de-b475-edd257d7f4c8.PNG">
+7. Zeynep realizes another user react on her comment about the art item and her view.
+<img width="318" alt="architecture-search" src="https://user-images.githubusercontent.com/83517793/210241977-281b2929-fb2f-49a6-9313-55040ea387a8.png">
 
 
-9. Zeynep sends the offer and sees the pop-up window saying "Your offer has taken".
-<img width="167" alt="send-offer-pop-up" src="https://user-images.githubusercontent.com/47912616/159567672-efca2765-ace0-4b6c-8ec8-836d88c23a9f.PNG">
-
-
-10. Zeynep closes the pop-up window and sees, "send an offer" button has turned into "offer sent" button.
-<img width="170" alt="last-ss" src="https://user-images.githubusercontent.com/47912616/159567701-c9e79248-a955-47bd-b085-eee07c561eb9.PNG">
-
-
-11. Now, she is dreaming about to have the art work on the wall of her loft.
-<img width="285" alt="women-dreaming" src="https://user-images.githubusercontent.com/47912616/159568038-fb1b460c-2493-4fa3-8b46-171b2cd31e5f.PNG">
 
