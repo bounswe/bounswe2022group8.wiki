@@ -12,25 +12,27 @@ Zeynep, age 37, is a cafe owner in Cihangir, Istanbul. She studied art history a
 # Actions
 1. Zeynep logs in to the platform on the mobile application by entering her email address and password.
 2. Zeynep surfs on the explore page of the platform.
-3. Zeynep clicks on the search, types "autumn" and clicks on the search icon.
-5. Zeynep clicks on one of the results and reading the written comments.
+3. Zeynep clicks on the search, types "architecture" and clicks on the search icon.
+5. Zeynep clicks on one of the results and reading the description.
+5. Zeynep clicks the comment button of the artwork to read the written comments.
 6. Zeynep sends a comment on the artwork and wondering what other users think of this art item.
 6. Zeynep realizes another user react on her comment about the art item and her view.
 
 # Acceptance Criteria
+* 1.1.1.1. Users shall be able to register to the application providing their e-mail, username and password.
 * 1.1.1.2. Users shall be able to log in to the application using their credentials, (username or e-mail), and password.
-* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users, follower users shall be able to see the activities of the user followed, such as, art items, exhibitions etc.
-* 1.2.2.1. The system shall allow semantic search which provides/recommends any semantically related context based on the provided semantic tags.
+* 1.1.4.1. Registered users shall be able to follow other users. When a user follows other users, follower users shall be able to see the activities of the user followed, such as, art items and exhibitions on his homepage.
+* 1.1.4.5. Registered users shall be able to make comments on art items.
+* 1.1.4.7. Registered users shall be able to reply to a comment. Reply is also considered as a comment.
 * 1.2.2.2. Text used in titles and the body of the descriptions shall be searchable semantically.
+* 1.2.2.4. The system shall support lexical search for art items by their title, description, owner's name, owner's surname, tag's name.
 * 1.2.3.1. The platform shall track registered users’ activities and store the activity history.
 * 1.2.3.7. The platform shall recommend different art items based on the activity history of the registered user. Recommended art items shall be displayed on the homepage of the registered user.
-* 1.2.4.1. The platform shall offer a bidding system to sell and buy art items via this platform, (for users meeting the criteria specified below).
-* 1.2.4.10. Registered users shall have the option to bid (make an offer) on an art items, via specifying duration and amount, provided that the item is open for sale and that the amount matches or exceeds the minimum price set by the seller.
 
 # Mockup
 1. Zeynep logs in to the platform on the mobile application by entering her email address and password.
 
-<img width="159" alt="login" src="https://user-images.githubusercontent.com/47912616/159566640-5e705823-6fab-4729-b837-9d9ceb98abdc.PNG">
+<img width="159" alt="login" src="https://user-images.githubusercontent.com/83517793/210241102-e55e4011-a697-4cfe-bf85-da92bb399df9.png">
 
 2. Zeynep surfs on the explore page of the platform.
 <img width="165" alt="explore" src="https://user-images.githubusercontent.com/47912616/159567310-537eb66d-8ec7-4168-baad-66a94bef8f20.PNG">
