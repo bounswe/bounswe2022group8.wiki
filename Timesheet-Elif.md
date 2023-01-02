@@ -225,6 +225,22 @@ I listed above my main contributions. I tried to fulfill my responsibilities in 
 
 
 **Unit Tests**
+* `test_open_item_for_sale`
+* `test_bid_on_art_item`
+* `test_bid_on_art_item_fail`
+* `test_get_all_bids_on_art_item`
+* `test_get_bids_on_art_item_fail`
+* `test_reply_to_bid`
+* `test_get_bid`
+* `test_recommendation_artitem`
+* `test_recommendation_artitem_viewed`
+* `test_recommendation_artitem_anonymous`
+* `test_recommendation_exhibition_anonymous`
+* `test_recommendation_user`
+* `test_recommendation_user_following`
+* `test_comment_creation`
+* `test_comment_deletion_cascaded`
+* I also added documentation ofr test in the files.
 
 
 
